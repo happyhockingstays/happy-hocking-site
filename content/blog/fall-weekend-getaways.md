@@ -1,24 +1,46 @@
 ---
-title: 'Fall weekend getaways: a cabin weekend in the Hocking Hills'
-seoTitle: Fall weekend getaways in Hocking Hills | Happy Hocking Stays
+title: "Fall weekend getaways: a cabin weekend in the Hocking Hills"
 draft: false
-description: Planning fall weekend getaways? When the color peaks in the Hocking Hills, how far ahead to book and an hour-by-hour weekend plan from your local hosts.
+description: >-
+  Planning fall weekend getaways? When the color peaks in the Hocking Hills, how
+  far ahead to book and an hour-by-hour weekend plan from your local hosts.
 date: 2026-08-06
-updated: 2026-11-12
 category: Seasonal guides
 cover: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-006.jpg
-coverAlt: Fire pit circle at The Johnny from above, with string lights in the trees, ready for fall weekend getaways
+coverAlt: >-
+  Fire pit circle at The Johnny from above, with string lights in the trees,
+  ready for fall weekend getaways
+seoTitle: Fall weekend getaways in Hocking Hills | Happy Hocking Stays
+updated: 2026-11-12
 faqs:
   - q: When is peak fall color in the Hocking Hills?
-    a: In most years the color peaks in mid to late October, with the deepest color in the last 2 weeks of the month. The first leaves turn in late September, and some years the color and mild weather hold into early November. This is Ohio, so treat late October as your best bet rather than a guarantee. Watch the forecast as your trip gets close.
+    a: >-
+      In most years the color peaks in mid to late October, with the deepest
+      color in the last 2 weeks of the month. The first leaves turn in late
+      September, and some years the color and mild weather hold into early
+      November. This is Ohio, so treat late October as your best bet rather than
+      a guarantee. Watch the forecast as your trip gets close.
   - q: How far ahead should I book a fall weekend?
-    a: Earlier than you think. Fall is the busiest season in the Hocking Hills, and we generally see fall weekends fill 60 to 90 days out, with the peak-color dates in October going first. If you can travel midweek, you'll find more open dates and much quieter trails. Every stay is 2 nights at least, and holiday weekends may need 3.
+    a: >-
+      Earlier than you think. Fall is the busiest season in the Hocking Hills,
+      and we generally see fall weekends fill 60 to 90 days out, with the
+      peak-color dates in October going first. If you can travel midweek, you'll
+      find more open dates and much quieter trails. Every stay is 2 nights at
+      least, and holiday weekends may need 3.
   - q: Can you still swim in the fall?
-    a: At Clouds Reach, yes. Its saltwater pool is heated to about 85°F and open April 15 to November 30, so you can swim while the leaves turn. Our other pools are open May 15 to October 15. Every hot tub is open all year, which is the best seat in the house on a crisp October night.
+    a: >-
+      At Clouds Reach, yes. Its saltwater pool is heated to about 88°F and open
+      April 15 to November 30, so you can swim while the leaves turn. Our other
+      pools are open May 15 to October 15. Every hot tub is open all year, which
+      is the best seat in the house on a crisp October night.
   - q: What are the best fall things to do in Ohio's Hocking Hills?
-    a: Hike to the overlooks while the color is up, spend an afternoon at a local winery, zipline over the canopy or take a scenic drive through the hills. Lake Hope, about 30 minutes east, is worth a half day. End every evening at the fire pit and the hot tub, then do it all again on Sunday at a slower pace.
+    a: >-
+      Hike to the overlooks while the color is up, spend an afternoon at a local
+      winery, zipline over the canopy or take a scenic drive through the hills.
+      Lake Hope, about 30 minutes east, is worth a half day. End every evening
+      at the fire pit and the hot tub, then do it all again on Sunday at a
+      slower pace.
 ---
-
 Fall weekend getaways in the Hocking Hills have a rhythm all their own. You drive in as the hills roll and the color deepens, step out of the cabin into crisp air and deep quiet, and for 2 or 3 days you get to be fully present in the most beautiful season this region has. The hillsides turn gold and crimson and deep orange, and the whole region seems to glow. We're a small family-owned business, and fall is the question we get asked more than any other. Here's our honest, local answer on when to come and what to do while you're here.
 
 ## When are the best fall weekend getaways?
