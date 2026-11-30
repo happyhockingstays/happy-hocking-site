@@ -56,7 +56,8 @@ keyShots:
     alt: Aerial view of the pool beside the stone lower level at Valhalla Hills, a
       cabin near Lancaster, Ohio
   - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-001.jpg
-    alt: Sunroom with green velvet chairs and a wall of windows at Valhalla Hills
+    alt: Green velvet chairs and a wall of windows in the great room at Valhalla
+      Hills
 cardPhotos:
   - image: /images/cabins/valhalla-hills/pool/valhalla-hills-pool-003.jpg
     alt: Private pool with lounge chairs along the stone wall at Valhalla Hills
@@ -300,7 +301,7 @@ extraRules:
   - No outdoor speakers
   - Please stay on the mowed lawn. Beyond it is the neighbors' land
 goodToKnow:
-  - The loft is reached by an open spiral staircase
+  - The only way down to the lower level is an open spiral staircase
   - Parking for 10 to 14 cars
 faqs:
   - q: How many people does Valhalla Hills sleep?
@@ -361,7 +362,7 @@ gallery:
     images:
       - image: /images/cabins/valhalla-hills/exterior/valhalla-hills-exterior-001.jpg
         caption: Exterior
-        alt: Front of the log home at Valhalla Hills
+        alt: Front of Valhalla Hills
       - image: /images/cabins/valhalla-hills/exterior/valhalla-hills-exterior-002.jpg
         caption: Exterior
         alt: Front of Valhalla Hills with the garages and drive
@@ -574,10 +575,11 @@ gallery:
     images:
       - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-001.jpg
         caption: Living room 1
-        alt: Sunroom with green velvet chairs and a wall of windows at Valhalla Hills
+        alt: Green velvet chairs and a wall of windows in the great room at Valhalla
+          Hills
       - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-002.jpg
         caption: Living room 1
-        alt: Great room at Valhalla Hills, looking toward the sunroom
+        alt: Great room at Valhalla Hills, looking toward the wall of windows
       - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-003.jpg
         caption: Living room 1
         alt: Stone fireplace and 2-story windows in the great room at Valhalla Hills
@@ -586,7 +588,8 @@ gallery:
         alt: Great room at Valhalla Hills with a stone fireplace and log beams
       - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-005.jpg
         caption: Living room 1
-        alt: Green velvet chairs in the sunroom at Valhalla Hills, with Kitchen 2 beyond
+        alt: Green velvet chairs in the great room at Valhalla Hills, with Kitchen 2
+          beyond
       - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-006.jpg
         caption: Living room 1
         alt: Great room at Valhalla Hills under a timber ceiling
@@ -643,7 +646,7 @@ gallery:
     images:
       - image: /images/cabins/valhalla-hills/kitchen-2/valhalla-hills-kitchen-2-001.jpg
         caption: Kitchen 2
-        alt: Kitchen 2 at Valhalla Hills with wood cabinets, next to the sunroom
+        alt: Kitchen 2 at Valhalla Hills with wood cabinets, next to the great room
       - image: /images/cabins/valhalla-hills/kitchen-2/valhalla-hills-kitchen-2-002.jpg
         caption: Kitchen 2
         alt: Kitchen 2 island with bar stools at Valhalla Hills
@@ -657,7 +660,7 @@ gallery:
     images:
       - image: /images/cabins/valhalla-hills/pool-table-room/valhalla-hills-pool-table-room-001.jpg
         caption: Pool table room
-        alt: Top of the spiral loft stair at Valhalla Hills
+        alt: Top of the spiral stair at Valhalla Hills
       - image: /images/cabins/valhalla-hills/pool-table-room/valhalla-hills-pool-table-room-002.jpg
         caption: Pool table room
         alt: Spiral log stair at Valhalla Hills, from above
