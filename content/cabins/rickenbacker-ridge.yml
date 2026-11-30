@@ -292,223 +292,234 @@ gallery:
   - name: Pool
     images:
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-001.jpg
-        caption: Pool
+        caption: Pool · Deck with loungers and a dining table, woods all around
         alt: Pool deck at Rickenbacker Ridge with loungers, a dining table and the woods
           beyond
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-002.jpg
-        caption: Pool
+        caption: Pool · Heated to about 82°F
         alt: Rickenbacker Ridge and its heated pool seen from above the patio
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-003.jpg
-        caption: Pool
+        caption: Pool · Heated pool and loungers
         alt: Heated pool and loungers behind Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-004.jpg
-        caption: Pool
+        caption: Pool · Covered porch right above the pool
         alt: Heated pool at Rickenbacker Ridge with the covered porch above
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-005.jpg
-        caption: Pool
+        caption: Pool · Lounge chairs by the water
         alt: Lounge chairs beside the heated pool at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-006.jpg
-        caption: Pool
+        caption: Pool · Open May 15 to October 15, surrounded by woods
         alt: Heated pool at Rickenbacker Ridge surrounded by woods
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-007.jpg
-        caption: Pool
+        caption: Aerial view · House, pool and patio
         alt: Aerial view of the house, pool and patio at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-008.jpg
-        caption: Pool
+        caption: Aerial view · Pool and patio from above
         alt: Top-down view of the heated pool and patio at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-009.jpg
-        caption: Pool
+        caption: Aerial view · Pool, hot tub and loungers
         alt: Aerial view of the pool, hot tub and loungers at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-010.jpg
-        caption: Pool
+        caption: Aerial view · 20 private wooded acres
         alt: Rickenbacker Ridge from above, with the pool and hot tub behind the house
   - name: Exterior
     images:
       - image: /images/cabins/rickenbacker-ridge/exterior/rickenbacker-ridge-exterior-001.jpg
-        caption: Exterior
+        caption: Front · Tucked into the trees at the end of a gravel drive
         alt: Front of Rickenbacker Ridge with its gravel drive and surrounding trees
       - image: /images/cabins/rickenbacker-ridge/exterior/rickenbacker-ridge-exterior-002.jpg
-        caption: Exterior
+        caption: Driveway · Gravel drive through the meadow
         alt: Gravel driveway through the meadow at Rickenbacker Ridge
   - name: Bedrooms
     images:
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and TV, ensuite bath, first floor
         alt: King bed in the first-floor primary suite at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and TV, ensuite bath, first floor
         alt: Primary suite at Rickenbacker Ridge with a king bed and windows onto the
           woods
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and TV, ensuite bath, first floor
         alt: King bed and wall-mounted TV in the primary suite at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-2-001.jpg
-        caption: Bedroom 2 · King and twin
+        caption: Bedroom 2 · King bed, TV and a twin in a closet nook, sleeps 3,
+          upstairs, shares the hallway bath with Bedroom 3
         alt: King bed under a wood ceiling in Bedroom 2 at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-2-002.jpg
-        caption: Bedroom 2 · King and twin
+        caption: Bedroom 2 · King bed, TV and a twin in a closet nook, sleeps 3,
+          upstairs, shares the hallway bath with Bedroom 3
         alt: Bedroom 2 at Rickenbacker Ridge with a king bed and TV
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-2-003.jpg
-        caption: Bedroom 2 · King and twin
+        caption: Bedroom 2 · King bed, TV and a twin in a closet nook, sleeps 3,
+          upstairs, shares the hallway bath with Bedroom 3
         alt: Twin bed in Bedroom 2 at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-3-001.jpg
-        caption: Bedroom 3 · 2 twin-over-queen bunks
+        caption: Bedroom 3 · Bunk room with 2 twin-over-queen bunks, sleeps 6, upstairs,
+          ladder up to a reading loft, shares the hallway bath with Bedroom 2
         alt: Twin-over-queen bunk beds in the bunk room at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-3-002.jpg
-        caption: Bedroom 3 · 2 twin-over-queen bunks
+        caption: Bedroom 3 · Bunk room with 2 twin-over-queen bunks, sleeps 6, upstairs,
+          ladder up to a reading loft, shares the hallway bath with Bedroom 2
         alt: Bunk beds and the ladder to the loft in the bunk room at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-3-003.jpg
-        caption: Bedroom 3 · 2 twin-over-queen bunks
+        caption: Bedroom 3 · Bunk room with 2 twin-over-queen bunks, sleeps 6, upstairs,
+          ladder up to a reading loft, shares the hallway bath with Bedroom 2
         alt: Reading loft with floor cushions above the bunk room at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-4-001.jpg
-        caption: Bedroom 4 · Sofa bed
+        caption: Bedroom 4 · Queen sofa bed, main floor, pocket door for privacy, near
+          the hot tub
         alt: Bedroom 4 at Rickenbacker Ridge set up as a sitting room with a sofa
       - image: /images/cabins/rickenbacker-ridge/bedrooms/rickenbacker-ridge-bedroom-4-002.jpg
-        caption: Bedroom 4 · Sofa bed
+        caption: Bedroom 4 · Queen sofa bed, main floor, pocket door for privacy, near
+          the hot tub
         alt: Sofa bed opened up in Bedroom 4 at Rickenbacker Ridge
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Walk-in shower and double vanity, ensuite to Bedroom 1
         alt: Double vanity in Bathroom 1 at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Walk-in shower and double vanity, ensuite to Bedroom 1
         alt: Walk-in shower in Bathroom 1 at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Walk-in shower and double vanity, ensuite to Bedroom 1
         alt: Vanity and sink in Bathroom 1 at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs hallway bath with a tub, shared by Bedrooms 2 and
+          3
         alt: Bathroom 2 at Rickenbacker Ridge with a vanity and bathtub
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-bathroom-2-002.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs hallway bath with a tub, shared by Bedrooms 2 and
+          3
         alt: Bathroom 2 at Rickenbacker Ridge seen from the hall
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-bathrooms-001.jpg
-        caption: Bathroom
+        caption: Bathroom 2 · Upstairs hallway bath with a tub, shared by Bedrooms 2 and
+          3
         alt: Vanity and bathtub with a glass door in the upstairs bathroom at
           Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-half-bath-001.jpg
-        caption: Half bath
+        caption: Half bath · First floor
         alt: Hallway to the half bath at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-half-bath-002.jpg
-        caption: Half bath
+        caption: Half bath · First floor
         alt: Half bath at Rickenbacker Ridge with a wood vanity
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-half-bath-003.jpg
-        caption: Half bath
+        caption: Half bath · First floor
         alt: Wood vanity and toilet in the half bath at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/bathrooms-laundry/rickenbacker-ridge-laundry-001.jpg
-        caption: Laundry
+        caption: Laundry · Washer and dryer in the basement, detergent provided
         alt: Washer and dryer in the basement at Rickenbacker Ridge
   - name: Living room
     images:
       - image: /images/cabins/rickenbacker-ridge/living-room/rickenbacker-ridge-living-room-001.jpg
-        caption: Living room
+        caption: Living room · Brick fireplace and big windows
         alt: Living room at Rickenbacker Ridge with a brick fireplace and big windows
       - image: /images/cabins/rickenbacker-ridge/living-room/rickenbacker-ridge-living-room-002.jpg
-        caption: Living room
+        caption: Living room · Room for morning coffee or movie night
         alt: Sofas around a stone coffee table in the living room at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/living-room/rickenbacker-ridge-living-room-003.jpg
-        caption: Living room
+        caption: Living room · TV over the brick fireplace
         alt: Living room at Rickenbacker Ridge with a TV over the brick fireplace
   - name: Kitchen and dining
     images:
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-001.jpg
-        caption: Kitchen
+        caption: Kitchen · Island with room to spread out snacks
         alt: Kitchen island set with snacks at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-002.jpg
-        caption: Kitchen
+        caption: Kitchen · Fully equipped, with pendant lights over the island
         alt: White kitchen at Rickenbacker Ridge with an island and pendant lights
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-003.jpg
-        caption: Kitchen
+        caption: Kitchen · Breakfast at the island
         alt: Breakfast spread on the kitchen island at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-004.jpg
-        caption: Kitchen
+        caption: Kitchen · Open to the sitting area
         alt: Kitchen at Rickenbacker Ridge looking toward the sitting area
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-005.jpg
-        caption: Kitchen
+        caption: Sitting area · Cozy seating next to the kitchen
         alt: Sitting area with a wood stove beside the kitchen at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-006.jpg
-        caption: Kitchen
+        caption: Coffee bar · Coffee provided, plus a beverage fridge
         alt: Coffee bar and beverage fridge at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-007.jpg
-        caption: Kitchen
+        caption: Coffee bar · By the back door
         alt: Coffee bar by the back door at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-008.jpg
-        caption: Kitchen
+        caption: Wet bar · Open shelves
         alt: Wet bar with open shelves at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-009.jpg
-        caption: Kitchen
+        caption: Coffee bar · Specialty syrups
         alt: Coffee mugs and syrups at the Rickenbacker Ridge coffee bar
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-010.jpg
-        caption: Kitchen
+        caption: Kitchen · Coffee and counter space
         alt: Coffee, pastries and flowers on the counter at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-011.jpg
-        caption: Kitchen
+        caption: Dining · Round table
         alt: Round dining table set for a meal at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/kitchen-dining/rickenbacker-ridge-kitchen-012.jpg
-        caption: Kitchen
+        caption: Dining · Table by the windows
         alt: Dining table by the windows at Rickenbacker Ridge
   - name: Backyard and fire pit
     images:
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-001.jpg
-        caption: Backyard and fire pit
+        caption: Covered porch · Bench swing
         alt: Bench swing on the covered porch at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-002.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · Stone fire pit with Adirondack chairs, firewood included
         alt: Stone fire pit with Adirondack chairs at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-003.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · String lights in the woods
         alt: Fire pit patio in the woods at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-004.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · S'mores night
         alt: S'mores at the fire pit at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-005.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · Bring the marshmallows
         alt: S'mores tray at the fire pit at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-006.jpg
-        caption: Backyard and fire pit
+        caption: Hot tub · Seats 6, open all year
         alt: Hot tub on the patio beside the house at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-007.jpg
-        caption: Backyard and fire pit
+        caption: Hot tub · Seats 6, open all year
         alt: Hot tub at Rickenbacker Ridge with the cover open
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-008.jpg
-        caption: Backyard and fire pit
+        caption: Hot tub · Seats 6, open all year
         alt: Hot tub at Rickenbacker Ridge with the fire pit in the background
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-009.jpg
-        caption: Backyard and fire pit
+        caption: Covered porch · Seating with a view of the woods
         alt: Covered porch at Rickenbacker Ridge with seating and a view of the woods
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-010.jpg
-        caption: Backyard and fire pit
+        caption: Covered porch · A favorite spot for a nap or a crossword
         alt: Bench swing and seating on the covered porch at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-011.jpg
-        caption: Backyard and fire pit
+        caption: Deck · Outdoor dining
         alt: Outdoor dining table set for a meal on the deck at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-012.jpg
-        caption: Backyard and fire pit
+        caption: Grill · Propane grill on the deck
         alt: Propane grill on the deck at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-013.jpg
-        caption: Backyard and fire pit
+        caption: Patio · Cornhole
         alt: Cornhole board on the patio at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-014.jpg
-        caption: Backyard and fire pit
+        caption: Grounds · The house and fire pit from the yard
         alt: Rickenbacker Ridge and its fire pit patio from the yard
   - name: Basement game room
     images:
       - image: /images/cabins/rickenbacker-ridge/basement-game-room/rickenbacker-ridge-basement-game-room-001.jpg
-        caption: Basement game room
+        caption: Game room · Basement, with a poker and card table
         alt: Basement game room at Rickenbacker Ridge with a card table
       - image: /images/cabins/rickenbacker-ridge/basement-game-room/rickenbacker-ridge-basement-game-room-002.jpg
-        caption: Basement game room
+        caption: Game room · Foosball
         alt: Foosball table in the basement game room at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/basement-game-room/rickenbacker-ridge-basement-game-room-003.jpg
-        caption: Basement game room
+        caption: Game room · Poker table for card nights
         alt: Card game on the poker table at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/basement-game-room/rickenbacker-ridge-basement-game-room-004.jpg
-        caption: Basement game room
+        caption: Game room · Sectional and a big TV
         alt: Sectional sofa in the basement lounge at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/basement-game-room/rickenbacker-ridge-basement-game-room-005.jpg
-        caption: Basement game room
+        caption: Game room · Air hockey and a big TV
         alt: TV and air hockey table in the basement at Rickenbacker Ridge
       - image: /images/cabins/rickenbacker-ridge/basement-game-room/rickenbacker-ridge-basement-game-room-006.jpg
-        caption: Basement game room
+        caption: Game room · Foosball for kids and adults
         alt: Close-up of the foosball table at Rickenbacker Ridge
