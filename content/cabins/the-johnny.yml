@@ -1,7 +1,7 @@
 name: The Johnny
 shortName: The Johnny
-order: 5
 hidden: false
+order: 5
 isNew: false
 tagline: A place to recharge
 cardLine: Private pond. Kayaks. A little Johnny Cash.
@@ -9,25 +9,34 @@ town: Laurelville
 sleeps: 16
 bedrooms: 6
 beds: 11
-baths: '2.5'
+baths: "2.5"
 gamesAndSports: false
 chips:
   - Private pond
   - Kayaks
   - Pool
   - Hot tub
-seoTitle: 'The Johnny: Hocking Hills cabin in Laurelville, Ohio'
-seoDescription: Looking at cabins in Laurelville, Ohio? The Johnny is a Johnny Cash-inspired log cabin for 16 with a private 2-acre pond, kayaks, a pool and a hot tub.
-blurb: A Johnny Cash-inspired log cabin for 16 with a private 2-acre pond. Kayak in the morning, swim in the afternoon and end the day at the fire pit.
+blurb: A Johnny Cash-inspired log cabin for 16 with a private 2-acre pond. Kayak
+  in the morning, swim in the afternoon and end the day at the fire pit.
 aboutHeading: A Laurelville, Ohio cabin with a private pond
-about: |-
-  The Johnny is a Hocking Hills cabin in Laurelville, Ohio, inspired by music legend Johnny Cash. It sleeps 16 across 6 bedrooms, 20 to 30 minutes from the trails.
+about: >-
+  The Johnny is a Hocking Hills cabin in Laurelville, Ohio, inspired by music
+  legend Johnny Cash. It sleeps 16 across 6 bedrooms, 20 to 30 minutes from the
+  trails.
 
-  The back deck looks over a private 2-acre pond, and the kayaks are yours to use. Add a hot tub, a seasonal pool and a fire pit, and it's easy to recharge here.
-aboutMore: |-
-  The cabin sits on 3.5 wooded acres, with a huge open yard and a covered front porch for morning coffee. Fall is a favorite: the trees around the pond put on a show.
 
-  Inside, the kitchen and living room share an open layout under log beams, with an indoor gas fireplace and fast Starlink Wi-Fi. 4 bedrooms are on the first floor, and 2 open lofts sleep 8 more.
+  The back deck looks over a private 2-acre pond, and the kayaks are yours to
+  use. Add a hot tub, a seasonal pool and a fire pit, and it's easy to recharge
+  here.
+aboutMore: >-
+  The cabin sits on 3.5 wooded acres, with a huge open yard and a covered front
+  porch for morning coffee. Fall is a favorite: the trees around the pond put on
+  a show.
+
+
+  Inside, the kitchen and living room share an open layout under log beams, with
+  an indoor gas fireplace and fast Starlink Wi-Fi. 4 bedrooms are on the first
+  floor, and 2 open lofts sleep 8 more.
 bookingWidget: |-
   <script
     src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
@@ -103,12 +112,10 @@ rooms:
     floor: Open loft
     beds: King bed
     sleeps: 2
-    note: ''
   - name: Bedroom 6
     floor: Open loft
     beds: 6 twin beds
     sleeps: 6
-    note: ''
 amenities:
   - group: Outdoors
     items:
@@ -242,8 +249,8 @@ driveTimes:
     time: 40 min
   - place: Lake Logan
     time: 40 min
-areaNote: 3.5 wooded acres in Laurelville, 20 to 30 minutes from the Hocking Hills trails.
-checkOut: ''
+areaNote: 3.5 wooded acres in Laurelville, 20 to 30 minutes from the Hocking
+  Hills trails.
 quietHours: 10:00 pm to 8:00 am
 cancellation: standard
 extraRules:
@@ -253,258 +260,282 @@ goodToKnow:
   - We send the kayak waiver about 7 days before check-in
 faqs:
   - q: Can we use the pond?
-    a: Yes. The 2-acre pond is private to the cabin, and kayaks are provided. We send a short waiver about 7 days before check-in.
+    a: Yes. The 2-acre pond is private to the cabin, and kayaks are provided. We
+      send a short waiver about 7 days before check-in.
   - q: Why is it called The Johnny?
-    a: The cabin is inspired by music legend Johnny Cash, and you'll spot him in the decor.
+    a: The cabin is inspired by music legend Johnny Cash, and you'll spot him in the
+      decor.
   - q: How many people does The Johnny sleep?
-    a: '16 guests across 6 bedrooms: a king and 3 queens on the first floor, plus 2 open lofts with a king bed and 6 twin beds. There are 2.5 baths.'
+    a: "16 guests across 6 bedrooms: a king and 3 queens on the first floor, plus 2
+      open lofts with a king bed and 6 twin beds. There are 2.5 baths."
   - q: Is the pool heated?
     a: No. The pool is open May 15 to October 15. The hot tub is open all year.
   - q: Where is The Johnny?
-    a: On 3.5 wooded acres in Laurelville, Ohio. Ash Cave is about 25 minutes away, and Old Man's Cave and Cedar Falls are about 30.
+    a: On 3.5 wooded acres in Laurelville, Ohio. Ash Cave is about 25 minutes away,
+      and Old Man's Cave and Cedar Falls are about 30.
   - q: What time are check-in and check-out?
     a: Check-in is 4:00 pm and check-out is 11:00 am.
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After that, stays are non-refundable.
+    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After
+      that, stays are non-refundable.
 similar:
   - content/cabins/clouds-reach.yml
   - content/cabins/rickenbacker-ridge.yml
-airbnbRating: '4.94'
+airbnbRating: "4.94"
 airbnbReviews: 51
 permit: Hocking County ID 00995
+seoTitle: "The Johnny: Hocking Hills cabin in Laurelville, Ohio"
+seoDescription: Looking at cabins in Laurelville, Ohio? The Johnny is a Johnny
+  Cash-inspired log cabin for 16 with a private 2-acre pond, kayaks, a pool and
+  a hot tub.
 gallery:
   - name: Backyard and fire pit
     images:
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-001.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · Adirondack chairs under the pines
         alt: Fire pit with Adirondack chairs under the pines at The Johnny
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-002.jpg
-        caption: Backyard and fire pit
+        caption: Hot tub · Seats 5 to 6, open all year
         alt: Hot tub on the lawn beside the cabin at The Johnny
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-003.jpg
-        caption: Backyard and fire pit
+        caption: Hot tub · Seats 5 to 6, open all year
         alt: Hot tub next to the log cabin and back deck at The Johnny
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-004.jpg
-        caption: Backyard and fire pit
+        caption: Deck · Grill on the back deck, with the fire pit beyond
         alt: Grill on the back deck at The Johnny, with the fire pit beyond
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-005.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · A ring of Adirondack chairs
         alt: Ring of Adirondack chairs around the fire pit at The Johnny
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-006.jpg
-        caption: Backyard and fire pit
+        caption: Fire pit · String lights in the trees
         alt: Fire pit circle at The Johnny from above, with string lights in the trees
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-007.jpg
-        caption: Backyard and fire pit
+        caption: Hammock · Under the trees
         alt: Hammock under the trees at The Johnny
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-008.jpg
-        caption: Backyard and fire pit
+        caption: Hot tub · Seats 5 to 6, open all year
         alt: Hot tub at The Johnny with string lights at dusk
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-009.jpg
-        caption: Backyard and fire pit
+        caption: Patio · Outdoor dining table
         alt: Outdoor dining table on the patio at The Johnny
       - image: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-010.jpg
-        caption: Backyard and fire pit
+        caption: Back of the cabin · Log cabin and back deck
         alt: Log cabin and back deck at The Johnny from the yard
   - name: Pool
     images:
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-001.jpg
-        caption: Pool
+        caption: Pool · Right in front of the log cabin
         alt: Pool in front of the log cabin at The Johnny
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-002.jpg
-        caption: Pool
+        caption: Pool · Loungers with the cabin behind
         alt: Pool and loungers at The Johnny with the cabin behind
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-003.jpg
-        caption: Pool
+        caption: Pool · View from the covered porch
         alt: Pool at The Johnny seen from the covered porch
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-004.jpg
-        caption: Pool
+        caption: Pool · Loungers along the water
         alt: Loungers along the pool at The Johnny
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-005.jpg
-        caption: Pool
+        caption: Pool · Fenced, across the lawn from the cabin
         alt: The Johnny log cabin and fenced pool from across the lawn
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-006.jpg
-        caption: Pool
+        caption: Pool · Sun loungers
         alt: Pool loungers at The Johnny with the cabin behind
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-007.jpg
-        caption: Pool
+        caption: Pool · Open May 15 to October 15, with a view across the meadow
         alt: Pool at The Johnny with a view across the meadow
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-008.jpg
-        caption: Pool
+        caption: Covered porch · Dining table beside the pool
         alt: Covered porch with a dining table beside the pool at The Johnny
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-009.jpg
-        caption: Pool
+        caption: Covered porch · Morning coffee next to the pool
         alt: Covered porch and pool gate at The Johnny
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-010.jpg
-        caption: Pool
+        caption: Pool · Floats ready to go
         alt: Pool floats at The Johnny, with the log cabin behind
       - image: /images/cabins/the-johnny/pool/the-johnny-pool-011.jpg
-        caption: Pool
+        caption: Aerial view · Cabin, pool and pond
         alt: Aerial view of the cabin, pool and pond at The Johnny
   - name: Pond
     images:
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-001.jpg
-        caption: Pond
+        caption: Pond · Paddleboards under the pines
         alt: Paddleboards under the pines at The Johnny
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-002.jpg
-        caption: Pond
+        caption: Pond · Kayaks and life jackets provided
         alt: Kayaks with life jackets beside the pond at The Johnny
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-003.jpg
-        caption: Pond
+        caption: Pond · Dock for launching kayaks or casting a line
         alt: Dock on the private pond at The Johnny
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-004.jpg
-        caption: Pond
+        caption: Pond · Private 2-acre pond
         alt: Private pond and pines at The Johnny
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-005.jpg
-        caption: Pond
+        caption: Pond · Kayaks on the bank, ready to go
         alt: Kayaks on the bank of the pond at The Johnny
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-006.jpg
-        caption: Pond
+        caption: Pond · Dock and pond from above
         alt: Dock and private pond at The Johnny from above
       - image: /images/cabins/the-johnny/pond/the-johnny-pond-007.jpg
-        caption: Pond
+        caption: Pond · Calm water, all yours
         alt: Calm water on the private pond at The Johnny
   - name: Living room and kitchen
     images:
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-001.jpg
-        caption: Living room and kitchen
+        caption: Kitchen · Open kitchen and dining under log beams
         alt: Open kitchen and dining area under log beams at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-002.jpg
-        caption: Living room and kitchen
+        caption: Dining · Long table seats 12
         alt: Long dining table with records on the wall at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-003.jpg
-        caption: Living room and kitchen
-        alt: Living room at The Johnny with a leather sofa, stone fireplace and guitars on the wall
+        caption: Living room · Johnny Cash-inspired, with a gas fireplace
+        alt: Living room at The Johnny with a leather sofa, stone fireplace and guitars
+          on the wall
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-004.jpg
-        caption: Living room and kitchen
+        caption: Living room · Spiral staircase up to the lofts
         alt: Living room at The Johnny with the spiral staircase to the lofts
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-005.jpg
-        caption: Living room and kitchen
+        caption: Living room · Gas fireplace for cozy evenings
         alt: Stone fireplace at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-006.jpg
-        caption: Living room and kitchen
+        caption: Kitchen · Island seats 6
         alt: Kitchen island with bar stools at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-007.jpg
-        caption: Living room and kitchen
+        caption: Kitchen · Open layout under the log beams
         alt: Kitchen and island under the log beams at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-008.jpg
-        caption: Living room and kitchen
+        caption: Kitchen · Induction stovetop, microwave and coffee maker
         alt: Kitchen at The Johnny with stainless appliances
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-009.jpg
-        caption: Living room and kitchen
+        caption: Kitchen · Coffee and filters provided
         alt: Kitchen sink and stove at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-010.jpg
-        caption: Living room and kitchen
+        caption: Great room · Spiral staircase and loft above
         alt: Great room at The Johnny with the spiral staircase and loft above
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-012.jpg
-        caption: Living room and kitchen
+        caption: Great room · Looking up to the loft
         alt: Great room at The Johnny looking toward the loft
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-013.jpg
-        caption: Living room and kitchen
+        caption: Hallway · Guitars on the wall
         alt: Hallway with guitars on the wall at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-014.jpg
-        caption: Living room and kitchen
+        caption: Dining · Vinyl records on the wall
         alt: Vinyl records on the wall beside the dining table at The Johnny
       - image: /images/cabins/the-johnny/living-room-kitchen/the-johnny-living-room-kitchen-015.jpg
-        caption: Living room and kitchen
+        caption: Living room · Leather sofa
         alt: Leather sofa in the living room at The Johnny
   - name: Bedrooms
     images:
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and TV, ensuite bath, first floor
         alt: King bed in Bedroom 1 at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and TV, ensuite bath, first floor
         alt: Bedroom 1 at The Johnny with a king bed and log walls
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and TV, ensuite bath, first floor
         alt: King bed and TV in Bedroom 1 at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-2-001.jpg
-        caption: Bedroom 2 · Queen
+        caption: Bedroom 2 · Queen bed, first floor, shares the hallway bath with
+          Bedrooms 3 and 4
         alt: Queen bed in Bedroom 2 at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-2-002.jpg
-        caption: Bedroom 2 · Queen
+        caption: Bedroom 2 · Queen bed, first floor, shares the hallway bath with
+          Bedrooms 3 and 4
         alt: Bedroom 2 at The Johnny with a queen bed and framed prints
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-3-001.jpg
-        caption: Bedroom 3 · Queen
+        caption: Bedroom 3 · Queen bed with pond views, first floor, shares the hallway
+          bath with Bedrooms 2 and 4
         alt: Queen bed in Bedroom 3 at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-3-002.jpg
-        caption: Bedroom 3 · Queen
+        caption: Bedroom 3 · Queen bed with pond views, first floor, shares the hallway
+          bath with Bedrooms 2 and 4
         alt: Bedroom 3 at The Johnny with a queen bed and tall windows
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-4-001.jpg
-        caption: Bedroom 4 · Queen
+        caption: Bedroom 4 · Queen bed with pond views, first floor, shares the hallway
+          bath with Bedrooms 2 and 3
         alt: Queen bed in Bedroom 4 at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-4-002.jpg
-        caption: Bedroom 4 · Queen
+        caption: Bedroom 4 · Queen bed with pond views, first floor, shares the hallway
+          bath with Bedrooms 2 and 3
         alt: Bedroom 4 at The Johnny with a queen bed and a floor mirror
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-4-003.jpg
-        caption: Bedroom 4 · Queen
+        caption: Bedroom 4 · Queen bed with pond views, first floor, shares the hallway
+          bath with Bedrooms 2 and 3
         alt: Queen bed with a tufted headboard in Bedroom 4 at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-5-001.jpg
-        caption: Bedroom 5 · King
+        caption: Bedroom 5 · King bed in an open loft, up a spiral staircase
         alt: King bed in the open loft at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-5-002.jpg
-        caption: Bedroom 5 · King
+        caption: Bedroom 5 · King bed in an open loft, up a spiral staircase
         alt: Loft bedroom with a king bed and sitting area at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-5-003.jpg
-        caption: Bedroom 5 · King
+        caption: Bedroom 5 · King bed in an open loft, up a spiral staircase
         alt: Open loft at The Johnny overlooking the great room
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-6-001.jpg
-        caption: Bedroom 6 · 6 twins
+        caption: Bedroom 6 · 6 twin beds in an open loft, sleeps 6, up a spiral
+          staircase
         alt: 6 twin beds in the open loft at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-6-002.jpg
-        caption: Bedroom 6 · 6 twins
+        caption: Bedroom 6 · 6 twin beds in an open loft, sleeps 6, up a spiral
+          staircase
         alt: Twin beds under the log rafters in the loft at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-6-003.jpg
-        caption: Bedroom 6 · 6 twins
+        caption: Bedroom 6 · 6 twin beds in an open loft, sleeps 6, up a spiral
+          staircase
         alt: Twin beds with Cash throws in the loft at The Johnny
       - image: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-6-004.jpg
-        caption: Bedroom 6 · 6 twins
+        caption: Bedroom 6 · 6 twin beds in an open loft, sleeps 6, up a spiral
+          staircase
         alt: View from the loft down to the living room at The Johnny
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Tub, shower and double sinks, ensuite to Bedroom 1
         alt: Bathroom 1 at The Johnny with a soaking tub and vanity
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Tub, shower and double sinks, ensuite to Bedroom 1
         alt: Corner soaking tub in Bathroom 1 at The Johnny
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Tub, shower and double sinks, ensuite to Bedroom 1
         alt: Soaking tub and shower in Bathroom 1 at The Johnny
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-1-004.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Tub, shower and double sinks, ensuite to Bedroom 1
         alt: Vanity, shower and soaking tub in Bathroom 1 at The Johnny
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Hallway bath with tub and shower, shared by Bedrooms 2, 3
+          and 4
         alt: Bathroom 2 at The Johnny with a vanity and tub shower
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-2-002.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Hallway bath with tub and shower, shared by Bedrooms 2, 3
+          and 4
         alt: Tub shower and towels in Bathroom 2 at The Johnny
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-bathroom-2-003.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Hallway bath with tub and shower, shared by Bedrooms 2, 3
+          and 4
         alt: Bathroom 2 at The Johnny from the doorway
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-half-bath-001.jpg
-        caption: Half bath
+        caption: Half bath · Near the kitchen and laundry room
         alt: Half bath at The Johnny
       - image: /images/cabins/the-johnny/bathrooms-laundry/the-johnny-laundry-001.jpg
-        caption: Laundry
+        caption: Laundry · 2 washers and 2 dryers, detergent provided
         alt: Stacked washers and dryers at The Johnny
   - name: Exterior
     images:
       - image: /images/cabins/the-johnny/exterior/the-johnny-exterior-001.jpg
-        caption: Exterior
+        caption: Barn · Johnny Cash mural
         alt: Johnny Cash mural on the barn at The Johnny
       - image: /images/cabins/the-johnny/exterior/the-johnny-exterior-002.jpg
-        caption: Exterior
+        caption: Pond · Ringed by trees, beautiful in the fall
         alt: Private pond ringed by trees at The Johnny
       - image: /images/cabins/the-johnny/exterior/the-johnny-exterior-003.jpg
-        caption: Exterior
+        caption: Front porch · Adirondack chairs
         alt: Adirondack chairs on the front porch at The Johnny
       - image: /images/cabins/the-johnny/exterior/the-johnny-exterior-004.jpg
-        caption: Exterior
+        caption: Grounds · Wide open lawn on 3.5 acres
         alt: Wide lawn in front of The Johnny
       - image: /images/cabins/the-johnny/exterior/the-johnny-exterior-005.jpg
-        caption: Exterior
+        caption: Aerial view · Cabin, pool, pond and barn
         alt: Aerial view of The Johnny with its pool, pond and barn
