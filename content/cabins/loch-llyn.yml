@@ -1,7 +1,7 @@
 name: Loch Llyn
 shortName: Loch Llyn
-order: 2
 hidden: false
+order: 2
 isNew: false
 tagline: A place to retreat
 cardLine: 130 acres. Private lake. Room for everyone.
@@ -9,25 +9,34 @@ town: Logan
 sleeps: 29
 bedrooms: 10
 beds: 21
-baths: '6'
+baths: "6"
 gamesAndSports: false
 chips:
   - Private lake
   - Pool
   - Hot tub
   - 130 acres
-seoTitle: 'Loch Llyn: Hocking Hills lakefront cabin rental for 29'
-seoDescription: 'Loch Llyn is a Hocking Hills lakefront cabin rental in Logan, Ohio: 130 acres and a private 2-acre lake stocked with fish, plus a pool and hot tub. Sleeps 29.'
-blurb: 130 acres, a private 2-acre lake and 11,000 square feet for your group of 29. Paddle out in the morning, hike your own trails, then meet at the hot tub.
+blurb: 130 acres, a private 2-acre lake and 11,000 square feet for your group of
+  29. Paddle out in the morning, hike your own trails, then meet at the hot tub.
 aboutHeading: A Hocking Hills lakefront cabin for 29
-about: |-
-  Loch Llyn is a Hocking Hills lakefront cabin rental on 130 acres in Logan, Ohio, and one of the largest private homes in the region. It sleeps 29 across 10 bedrooms, about 30 minutes from Old Man's Cave.
+about: >-
+  Loch Llyn is a Hocking Hills lakefront cabin rental on 130 acres in Logan,
+  Ohio, and one of the largest private homes in the region. It sleeps 29 across
+  10 bedrooms, about 30 minutes from Old Man's Cave.
 
-  It's really 2 homes in 1: a log cabin side and a renovated newer side, joined by a hallway. Your group gets both, plus the lake, the trails and the pool.
-aboutMore: |-
-  Looking for Hocking Hills cabins with a fishing pond? Loch Llyn has a private 2-acre lake, stocked with fish, with kayaks and paddleboards ready to go. It's about 75 steps down from the house, and worth every one.
 
-  Back up top there's a new pool, an 8-person hot tub, a huge patio deck and a propane grill. Inside you'll find 3 living rooms, 2 full kitchens, a dining table that seats 20, a pool table, ping pong and an Xbox. There's parking for 12 to 15 cars.
+  It's really 2 homes in 1: a log cabin side and a renovated newer side, joined
+  by a hallway. Your group gets both, plus the lake, the trails and the pool.
+aboutMore: >-
+  Looking for Hocking Hills cabins with a fishing pond? Loch Llyn has a private
+  2-acre lake, stocked with fish, with kayaks and paddleboards ready to go. It's
+  about 75 steps down from the house, and worth every one.
+
+
+  Back up top there's a new pool, an 8-person hot tub, a huge patio deck and a
+  propane grill. Inside you'll find 3 living rooms, 2 full kitchens, a dining
+  table that seats 20, a pool table, ping pong and an Xbox. There's parking for
+  12 to 15 cars.
 bookingWidget: |-
   <script
     src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
@@ -39,7 +48,8 @@ heroImage: /images/cabins/loch-llyn/lake/loch-llyn-lake-001.jpg
 heroAlt: Dock on the private lake at Loch Llyn, a Hocking Hills lakefront cabin
 keyShots:
   - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-001.jpg
-    alt: Aerial view of Loch Llyn showing the log cabin side and the newer side of the house
+    alt: Aerial view of Loch Llyn showing the log cabin side and the newer side of
+      the house
   - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-001.jpg
     alt: Private pool at Loch Llyn with the log cabin side of the house behind
   - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-001.jpg
@@ -48,7 +58,8 @@ keyShots:
     alt: King bed against a green wall in the primary suite at Loch Llyn
 cardPhotos:
   - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-001.jpg
-    alt: Aerial view of Loch Llyn showing the log cabin side and the newer side of the house
+    alt: Aerial view of Loch Llyn showing the log cabin side and the newer side of
+      the house
   - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-001.jpg
     alt: Private pool at Loch Llyn with the log cabin side of the house behind
   - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-001.jpg
@@ -103,12 +114,10 @@ rooms:
     floor: Newer side, basement
     beds: 5 bunk beds
     sleeps: 10
-    note: ''
   - name: Bedroom 6
     floor: Newer side, basement
     beds: King bed
     sleeps: 2
-    note: ''
   - name: Bedroom 7
     floor: Cabin side
     beds: King bed
@@ -275,370 +284,402 @@ driveTimes:
     time: 35 min
 areaNote: 130 acres of your own, 20 to 30 minutes from the main Hocking Hills trails.
 checkOut: 10:00 am
-quietHours: ''
 cancellation: extended
 extraRules:
   - The indoor gas fireplaces are decorative only
 goodToKnow:
   - The lake is about 75 steps down from the house
-  - The home has a cabin side and a newer side, joined by a hallway. Message us if you want help planning who sleeps where
+  - The home has a cabin side and a newer side, joined by a hallway. Message us
+    if you want help planning who sleeps where
   - Parking for 12 to 15 cars
 faqs:
   - q: How many people does Loch Llyn sleep?
-    a: '29 guests across 10 bedrooms: 8 with king beds, a kids bunk room that sleeps 10 and a loft that sleeps 3. There are 5 full baths and 2 half baths.'
+    a: "29 guests across 10 bedrooms: 8 with king beds, a kids bunk room that sleeps
+      10 and a loft that sleeps 3. There are 5 full baths and 2 half baths."
   - q: Can we fish and paddle on the lake?
-    a: Yes. The 2-acre lake is private to your group and stocked with fish, and kayaks and paddleboards are provided. It's about 75 steps down from the house.
+    a: Yes. The 2-acre lake is private to your group and stocked with fish, and
+      kayaks and paddleboards are provided. It's about 75 steps down from the
+      house.
   - q: Is the pool heated?
-    a: No. The pool is open May 15 to October 15. The 8-person hot tub is open all year.
+    a: No. The pool is open May 15 to October 15. The 8-person hot tub is open all
+      year.
   - q: How far is Loch Llyn from the Hocking Hills trails?
-    a: About 30 minutes to Old Man's Cave and 35 minutes to Cedar Falls and Ash Cave, and there are hiking trails on the property too.
+    a: About 30 minutes to Old Man's Cave and 35 minutes to Cedar Falls and Ash
+      Cave, and there are hiking trails on the property too.
   - q: What time are check-in and check-out?
     a: Check-in is 4:00 pm and check-out is 10:00 am.
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 90 days before check-in and 50% up to 60 days before. After that, stays are non-refundable.
+    a: Full refund up to 90 days before check-in and 50% up to 60 days before. After
+      that, stays are non-refundable.
 similar:
   - content/cabins/valhalla-hills.yml
   - content/cabins/the-farm-at-nickel-plate.yml
-airbnbRating: '4.92'
+airbnbRating: "4.92"
 airbnbReviews: 90
 permit: Hocking County ID 00637
+seoTitle: "Loch Llyn: Hocking Hills lakefront cabin rental for 29"
+seoDescription: "Loch Llyn is a Hocking Hills lakefront cabin rental in Logan,
+  Ohio: 130 acres and a private 2-acre lake stocked with fish, plus a pool and
+  hot tub. Sleeps 29."
 gallery:
   - name: Pool
     images:
       - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-001.jpg
-        caption: Pool
+        caption: Pool · Private pool, about 3 to 4.5 feet deep
         alt: Private pool at Loch Llyn with the log cabin side of the house behind
       - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-002.jpg
-        caption: Pool
+        caption: Pool · Sun loungers on the concrete deck
         alt: Lounge chairs by the pool at Loch Llyn
       - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-003.jpg
-        caption: Pool
+        caption: Pool · Tucked into the woods, open May 15 to October 15
         alt: Pool deck with lounge chairs in the woods at Loch Llyn
       - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-004.jpg
-        caption: Pool
+        caption: Pool · Fenced, with wide steps into the water
         alt: Fenced pool with wide steps at Loch Llyn
       - image: /images/cabins/loch-llyn/pool/loch-llyn-pool-005.jpg
-        caption: Pool
+        caption: Pool · Surrounded by trees for privacy
         alt: Pool at Loch Llyn, ringed by trees
   - name: Exterior
     images:
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-001.jpg
-        caption: Exterior
-        alt: Aerial view of Loch Llyn showing the log cabin side and the newer side of the house
+        caption: "Aerial view · 2 homes in 1: the log cabin side and the newer side"
+        alt: Aerial view of Loch Llyn showing the log cabin side and the newer side of
+          the house
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-002.jpg
-        caption: Exterior
+        caption: Hot tub · Seats 8, under cover and open all year
         alt: Hot tub under the covered patio at Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-003.jpg
-        caption: Exterior
+        caption: Patio · 4 hanging chairs facing the lake, next to the hot tub
         alt: Covered patio with hanging chairs facing the lake at Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-004.jpg
-        caption: Exterior
+        caption: Patio · Covered brick patio with lake views
         alt: Covered brick patio at Loch Llyn with a view of the lake
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-005.jpg
-        caption: Exterior
+        caption: Patio · Swing and relax while you look out over the lake
         alt: Hanging chair on the patio overlooking the lake at Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-006.jpg
-        caption: Exterior
+        caption: Deck · Outdoor dining on the newer side
         alt: Deck with a dining table on the newer side of Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-007.jpg
-        caption: Exterior
+        caption: Deck · Lounge seating up in the trees
         alt: Deck with lounge seating in the trees at Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-008.jpg
-        caption: Exterior
+        caption: Deck · Room for the whole group to eat outside
         alt: Outdoor dining table on the deck at Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-009.jpg
-        caption: Exterior
+        caption: Back of the house · Decks above the lawn on the newer side
         alt: Back of the newer side of Loch Llyn, with decks above the lawn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-010.jpg
-        caption: Exterior
+        caption: Grounds · Mirrored dome beside the log cabin side
         alt: Mirrored dome beside the log cabin side of Loch Llyn
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-011.jpg
-        caption: Exterior
+        caption: Front drive · Parking for 12 to 15 cars
         alt: Front of Loch Llyn from the gravel drive
       - image: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-012.jpg
-        caption: Exterior
+        caption: Aerial view · 130 private acres with hiking trails
         alt: Top-down aerial view of Loch Llyn in the woods
   - name: Bedrooms, newer side
     images:
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, main floor with no stairs
         alt: King bed against a green wall in the primary suite at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, main floor with no stairs
         alt: Primary suite at Loch Llyn with a king bed and sofa
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, main floor with no stairs
         alt: King bed and sitting area in Bedroom 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-1-004.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, main floor with no stairs
         alt: Sofa and king bed in the primary suite at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-2-001.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, 1 set of stairs up to the top floor, shares the
+          hallway bath with Bedrooms 3 and 4
         alt: Stairs up to Bedroom 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-2-002.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, 1 set of stairs up to the top floor, shares the
+          hallway bath with Bedrooms 3 and 4
         alt: Upstairs hallway outside Bedroom 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-2-003.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, 1 set of stairs up to the top floor, shares the
+          hallway bath with Bedrooms 3 and 4
         alt: Desk nook leading into Bedroom 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-2-004.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, 1 set of stairs up to the top floor, shares the
+          hallway bath with Bedrooms 3 and 4
         alt: King bed under a sloped ceiling in Bedroom 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-2-005.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, 1 set of stairs up to the top floor, shares the
+          hallway bath with Bedrooms 3 and 4
         alt: Bedroom 2 at Loch Llyn with a king bed and desk
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-3-001.jpg
-        caption: Bedroom 3 · King
+        caption: Bedroom 3 · King bed, top floor, shares the hallway bath with Bedrooms
+          2 and 4
         alt: King bed against a plaid wall in Bedroom 3 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-3-002.jpg
-        caption: Bedroom 3 · King
+        caption: Bedroom 3 · King bed, top floor, shares the hallway bath with Bedrooms
+          2 and 4
         alt: Bedroom 3 at Loch Llyn with a king bed and closets
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-4-001.jpg
-        caption: Bedroom 4 · Bunk bed and twin
+        caption: Bedroom 4 · Open sleeping area in the loft above the living room, with
+          a bunk bed and a twin, sleeps 3, shares the hallway bath
         alt: Bunk bed and twin bed in the Bedroom 4 loft at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-4-002.jpg
-        caption: Bedroom 4 · Bunk bed and twin
+        caption: Bedroom 4 · Open sleeping area in the loft above the living room, with
+          a bunk bed and a twin, sleeps 3, shares the hallway bath
         alt: Twin bed by the loft railing in Bedroom 4 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-5-001.jpg
-        caption: Bedroom 5 · 5 bunk beds
+        caption: Bedroom 5 · Kids bunk room in the basement, sleeps 10
         alt: Kids bunk room at Loch Llyn with a checkered floor, by the stairs
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-5-002.jpg
-        caption: Bedroom 5 · 5 bunk beds
+        caption: Bedroom 5 · Kids bunk room in the basement, sleeps 10
         alt: Bunk beds and bean bag chairs in Bedroom 5 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-5-003.jpg
-        caption: Bedroom 5 · 5 bunk beds
+        caption: Bedroom 5 · Kids bunk room in the basement, sleeps 10
         alt: 5 bunk beds and a TV in the kids bunk room at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-5-004.jpg
-        caption: Bedroom 5 · 5 bunk beds
+        caption: Bedroom 5 · Kids bunk room in the basement, sleeps 10
         alt: Bunk beds and a bean bag chair in Bedroom 5 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-6-001.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, basement level
         alt: Stairs down to Bedroom 6 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-6-002.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, basement level
         alt: Doorway into Bedroom 6 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-6-003.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, basement level
         alt: King bed and desk in Bedroom 6 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-newer-side/loch-llyn-newer-bedroom-6-004.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, basement level
         alt: Bedroom 6 at Loch Llyn with a king bed
   - name: Bedrooms, cabin side
     images:
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-bedrooms-cabin-side-001.jpg
-        caption: Bedroom, cabin side
+        caption: Cabin side · A long hallway joins the cabin side to the newer side
         alt: Hallway window on the cabin side of Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-10-001.jpg
-        caption: Bedroom 10 · King
+        caption: Bedroom 10 · King bed, access to the laundry room, shares an entryway
+          with Bedroom 9
         alt: King bed in Bedroom 10 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-10-002.jpg
-        caption: Bedroom 10 · King
+        caption: Bedroom 10 · King bed, access to the laundry room, shares an entryway
+          with Bedroom 9
         alt: Bedroom 10 at Loch Llyn with a king bed and built-in shelves
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-10-003.jpg
-        caption: Bedroom 10 · King
+        caption: Bedroom 10 · King bed, access to the laundry room, shares an entryway
+          with Bedroom 9
         alt: King bed and floor mirror in Bedroom 10 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-10-004.jpg
-        caption: Bedroom 10 · King
+        caption: Bedroom 10 · King bed, access to the laundry room, shares an entryway
+          with Bedroom 9
         alt: Bedroom 10 at Loch Llyn with a king bed and bench
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-7-001.jpg
-        caption: Bedroom 7 · King
+        caption: Bedroom 7 · King bed, cabin side, full bath across the hall, no stairs
         alt: King bed and desk between log walls in Bedroom 7 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-7-002.jpg
-        caption: Bedroom 7 · King
+        caption: Bedroom 7 · King bed, cabin side, full bath across the hall, no stairs
         alt: Bedroom 7 at Loch Llyn with a king bed and log beams
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-7-003.jpg
-        caption: Bedroom 7 · King
+        caption: Bedroom 7 · King bed, cabin side, full bath across the hall, no stairs
         alt: King bed by the window in Bedroom 7 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-8-001.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, ensuite bath, upstairs on the cabin side
         alt: Timber-frame loft landing outside Bedroom 8 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-8-002.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, ensuite bath, upstairs on the cabin side
         alt: King bed under a wood ceiling in Bedroom 8 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-8-003.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, ensuite bath, upstairs on the cabin side
         alt: Bedroom 8 at Loch Llyn with a king bed and log walls
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-8-004.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, ensuite bath, upstairs on the cabin side
         alt: Desk and ensuite bath door in Bedroom 8 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-9-001.jpg
-        caption: Bedroom 9 · King
+        caption: Bedroom 9 · King bed, French doors out to the hot tub, shares an
+          entryway with Bedroom 10
         alt: King bed and built-in bookshelves in Bedroom 9 at Loch Llyn
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-9-002.jpg
-        caption: Bedroom 9 · King
+        caption: Bedroom 9 · King bed, French doors out to the hot tub, shares an
+          entryway with Bedroom 10
         alt: Bedroom 9 at Loch Llyn with a king bed, sofa and French doors
       - image: /images/cabins/loch-llyn/bedrooms-cabin-side/loch-llyn-cabin-bedroom-9-003.jpg
-        caption: Bedroom 9 · King
+        caption: Bedroom 9 · King bed, French doors out to the hot tub, shares an
+          entryway with Bedroom 10
         alt: King bed and sitting area in Bedroom 9 at Loch Llyn
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Walk-in shower and soaking tub, ensuite to Bedroom 1
         alt: Walk-in shower and soaking tub in Bathroom 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Walk-in shower and soaking tub, ensuite to Bedroom 1
         alt: Double vanity with wood cabinets in Bathroom 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Walk-in shower and soaking tub, ensuite to Bedroom 1
         alt: Soaking tub by the window in Bathroom 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Full bath off the kitchen, handy for basement bedrooms
         alt: White vanity in Bathroom 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-3-001.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · Upstairs full bath, shared by Bedrooms 2, 3 and 4
         alt: Bathroom 3 at Loch Llyn with a round mirror and tub shower
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-4-001.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Full bath on the cabin side, shared by Bedrooms 7, 9 and
+          10
         alt: Vanity between log walls in Bathroom 4 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-4-002.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Tub and shower
         alt: Tub shower in Bathroom 4 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-5-001.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Ensuite to Bedroom 8, upstairs on the cabin side
         alt: Vanity in Bathroom 5 at Loch Llyn, with Bedroom 8 through the door
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-bathroom-5-002.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Ensuite to Bedroom 8, upstairs on the cabin side
         alt: Tub shower and log walls in Bathroom 5 at Loch Llyn
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-half-bath-1-001.jpg
-        caption: Half bath 1
+        caption: Half bath 1 · Off the entryway and main living room
         alt: Half bath at Loch Llyn with a long vanity
       - image: /images/cabins/loch-llyn/bathrooms-laundry/loch-llyn-half-bath-2-001.jpg
-        caption: Half bath 2
+        caption: Half bath 2 · Off the entertainment room
         alt: Half bath at Loch Llyn with a wood vanity
   - name: Living room
     images:
       - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-001.jpg
-        caption: Living room
+        caption: Living room · Soaring ceilings and views of the lake
         alt: Living room at Loch Llyn with a 2-story stone fireplace
       - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-002.jpg
-        caption: Living room
+        caption: Living room · Open to the kitchen, next to the front entry
         alt: Living room at Loch Llyn looking toward the kitchen
       - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-003.jpg
-        caption: Living room
+        caption: Living room · Main floor, with the stairs up to Bedrooms 2, 3 and 4
         alt: Staircase and living room at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-004.jpg
-        caption: Living room
+        caption: Living room · Tall windows looking out over the lake
         alt: Stone fireplace and tall windows in the living room at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room/loch-llyn-living-room-005.jpg
-        caption: Living room
+        caption: Living room · Plenty of seating for the group
         alt: Sofa and leather chairs in the living room at Loch Llyn
   - name: Kitchen 1
     images:
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-001.jpg
-        caption: Kitchen 1
+        caption: Kitchen 1 · Pass-through from the living room
         alt: Pass-through from the living room to Kitchen 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-002.jpg
-        caption: Kitchen 1
+        caption: Kitchen 1 · Big island for cooking together
         alt: Kitchen 1 at Loch Llyn with an island and white cabinets
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-003.jpg
-        caption: Kitchen 1
+        caption: Kitchen 1 · Open to the living room, main floor
         alt: Kitchen 1 at Loch Llyn, open to the living room
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-004.jpg
-        caption: Kitchen 1
+        caption: Kitchen 1 · Lake views from the sink
         alt: Sink under the windows in Kitchen 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-005.jpg
-        caption: Kitchen 1
+        caption: Kitchen 1 · 6-burner gas range
         alt: 6-burner gas range in Kitchen 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-006.jpg
-        caption: Kitchen 1
+        caption: Kitchen 1 · 2 ovens, 2 dishwashers and an industrial fridge
         alt: Sink and wall ovens in Kitchen 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-007.jpg
-        caption: Kitchen 1
+        caption: Breakfast nook · Seats 4, off the kitchen
         alt: Round breakfast table beside Kitchen 1 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-008.jpg
-        caption: Kitchen 1
+        caption: Breakfast nook · Morning coffee by the windows
         alt: Breakfast table by the windows at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-009.jpg
-        caption: Kitchen 1
+        caption: Dining room · Long table, with extra folding tables and chairs on hand
         alt: Long dining table at Loch Llyn with green botanical wallpaper
       - image: /images/cabins/loch-llyn/kitchen-1/loch-llyn-kitchen-1-010.jpg
-        caption: Kitchen 1
+        caption: Dining room · Dinner for the whole group
         alt: Dining table with 10 chairs at Loch Llyn
   - name: Kitchen 2
     images:
       - image: /images/cabins/loch-llyn/kitchen-2/loch-llyn-kitchen-2-001.jpg
-        caption: Kitchen 2
-        alt: Kitchen 2 on the cabin side of Loch Llyn, with a farmhouse table and benches
+        caption: Kitchen 2 · Second full kitchen on the cabin side
+        alt: Kitchen 2 on the cabin side of Loch Llyn, with a farmhouse table and
+          benches
       - image: /images/cabins/loch-llyn/kitchen-2/loch-llyn-kitchen-2-002.jpg
-        caption: Kitchen 2
+        caption: Kitchen 2 · Fridge, oven, coffee maker and dishwasher
         alt: Wood cabinets and log walls in Kitchen 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-2/loch-llyn-kitchen-2-003.jpg
-        caption: Kitchen 2
+        caption: Kitchen 2 · Cooktop and counter space for a second cook crew
         alt: Cooktop and counter in Kitchen 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/kitchen-2/loch-llyn-kitchen-2-004.jpg
-        caption: Kitchen 2
+        caption: Kitchen 2 · Cabin dining table with benches, seats 6
         alt: Dining table with benches in Kitchen 2 at Loch Llyn
   - name: Lake
     images:
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-001.jpg
-        caption: Lake
+        caption: Lake · Private 2-acre lake, stocked with fish
         alt: Dock on the private lake at Loch Llyn
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-002.jpg
-        caption: Lake
+        caption: Lake · Kayaks and stand-up paddleboards provided
         alt: Private lake at Loch Llyn from the shore
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-003.jpg
-        caption: Lake
+        caption: Lake · Picnic shelter by the water
         alt: Picnic shelter beside the lake at Loch Llyn
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-004.jpg
-        caption: Lake
+        caption: Lake · Quiet mornings on the water
         alt: Trees reflected in the private lake at Loch Llyn
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-005.jpg
-        caption: Lake
+        caption: Lake · About 75 steps down the hill from the house
         alt: Lake seen through the trees at Loch Llyn
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-006.jpg
-        caption: Lake
+        caption: Aerial view · The house above its private lake
         alt: Aerial view of the private lake and the house at Loch Llyn
       - image: /images/cabins/loch-llyn/lake/loch-llyn-lake-007.jpg
-        caption: Lake
+        caption: Aerial view · Lake and woods, all yours for the stay
         alt: Aerial view of the private lake in the woods at Loch Llyn
   - name: Living room 2
     images:
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-001.jpg
-        caption: Living room 2
-        alt: Green sectional facing the stone fireplace and TV in Living room 2 at Loch Llyn
+        caption: Entertainment room · Big TV and a sectional, one floor down from the
+          main level
+        alt: Green sectional facing the stone fireplace and TV in Living room 2 at Loch
+          Llyn
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-002.jpg
-        caption: Living room 2
+        caption: Entertainment room · Opens onto the big back patio
         alt: Living room 2 at Loch Llyn with a green sectional and fireplace
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-003.jpg
-        caption: Living room 2
+        caption: Entertainment room · Swivel chairs and room to spread out
         alt: White swivel chairs and French doors in Living room 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-004.jpg
-        caption: Living room 2
+        caption: Entertainment room · A long room lined with French doors
         alt: Living room 2 at Loch Llyn, a long room lined with French doors
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-005.jpg
-        caption: Living room 2
+        caption: Entertainment room · Wet bar with its own coffee maker and fridge
         alt: Swivel chairs and the kitchenette in Living room 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-006.jpg
-        caption: Living room 2
+        caption: Entertainment room · Kitchenette with a sink and dishes
         alt: Kitchenette with wood cabinets in Living room 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-007.jpg
-        caption: Living room 2
+        caption: Entertainment room · Pool table that converts to ping pong
         alt: Pool table in Living room 2 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-008.jpg
-        caption: Living room 2
-        alt: Kitchenette with a coffee maker and refrigerator in Living room 2 at Loch Llyn
+        caption: Entertainment room · Snacks and drinks without going upstairs
+        alt: Kitchenette with a coffee maker and refrigerator in Living room 2 at Loch
+          Llyn
       - image: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-009.jpg
-        caption: Living room 2
+        caption: Entertainment room · Pool table next to the kitchenette
         alt: Pool table and kitchenette in Living room 2 at Loch Llyn
   - name: Living room 3, cabin side
     images:
       - image: /images/cabins/loch-llyn/living-room-3-cabin/loch-llyn-living-room-3-cabin-001.jpg
-        caption: Living room 3, cabin side
+        caption: Living room 3 · Log great room on the cabin side
         alt: Log great room with a wood stove on the cabin side of Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-3-cabin/loch-llyn-living-room-3-cabin-002.jpg
-        caption: Living room 3, cabin side
+        caption: Living room 3 · Cozy cabin feel with the comforts of a newer home
         alt: Sofas around the wood stove in Living room 3 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-3-cabin/loch-llyn-living-room-3-cabin-003.jpg
-        caption: Living room 3, cabin side
+        caption: Living room 3 · Vaulted log ceiling
         alt: Vaulted log ceiling over Living room 3 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-3-cabin/loch-llyn-living-room-3-cabin-004.jpg
-        caption: Living room 3, cabin side
+        caption: Living room 3 · Loft above, Bedroom 8 at the top of the stairs
         alt: Living room 3 at Loch Llyn with the loft above
       - image: /images/cabins/loch-llyn/living-room-3-cabin/loch-llyn-living-room-3-cabin-005.jpg
-        caption: Living room 3, cabin side
+        caption: Living room 3 · Log staircase up to Bedroom 8
         alt: Log staircase beside Living room 3 at Loch Llyn
       - image: /images/cabins/loch-llyn/living-room-3-cabin/loch-llyn-living-room-3-cabin-006.jpg
-        caption: Living room 3, cabin side
+        caption: Living room 3 · Timber trusses overhead
         alt: Timber trusses above Living room 3 at Loch Llyn
