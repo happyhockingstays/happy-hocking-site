@@ -1,7 +1,7 @@
 name: Pickle Hill
 shortName: Pickle Hill
-order: 7
 hidden: false
+order: 7
 isNew: false
 tagline: A place to play
 cardLine: Regulation court. Indoor barn. Game on.
@@ -9,25 +9,35 @@ town: Logan
 sleeps: 10
 bedrooms: 5
 beds: 6
-baths: '2'
+baths: "2"
 gamesAndSports: true
 chips:
   - Pickleball barn
   - Saltwater pool
   - Hot tub
   - Sauna
-seoTitle: 'Pickle Hill: Hocking Hills cabin with a pickleball court'
-seoDescription: 'Pickle Hill is a Hocking Hills cabin with a pickleball court: a regulation court in its own barn, 5 minutes from Logan, Ohio. Sleeps 10, with a pool and sauna.'
-blurb: A regulation pickleball court in its own barn, 5 minutes from downtown Logan. Play a few games, jump in the saltwater pool, then warm up in the sauna.
+blurb: A regulation pickleball court in its own barn, 5 minutes from downtown
+  Logan. Play a few games, jump in the saltwater pool, then warm up in the
+  sauna.
 aboutHeading: A cabin with a pickleball court, rain or shine
-about: |-
-  Pickle Hill is a Hocking Hills cabin with a pickleball court, and not just any court: it's one of the only regulation-size courts in the area. It sleeps 10 across 5 bedrooms in Logan, Ohio, 5 minutes from downtown and 20 to 30 minutes from the trails.
+about: >-
+  Pickle Hill is a Hocking Hills cabin with a pickleball court, and not just any
+  court: it's one of the only regulation-size courts in the area. It sleeps 10
+  across 5 bedrooms in Logan, Ohio, 5 minutes from downtown and 20 to 30 minutes
+  from the trails.
 
-  The court sits in its own enclosed barn on 3 acres, so the game goes on rain or shine. Paddles down, the saltwater pool and hot tub are waiting.
-aboutMore: |-
-  There's more to play: ping pong, a basketball hoop, cornhole, Spikeball and KanJam. When it's time to slow down, there's an infrared sauna, a fire pit with firewood provided and a finished basement with a TV.
 
-  The kitchen has a coffee bar with specialty syrups and to-go cups, plus an air fryer and everything you need to cook for 10. The barn is covered but not heated or cooled, so dress for the season.
+  The court sits in its own enclosed barn on 3 acres, so the game goes on rain
+  or shine. Paddles down, the saltwater pool and hot tub are waiting.
+aboutMore: >-
+  There's more to play: ping pong, a basketball hoop, cornhole, Spikeball and
+  KanJam. When it's time to slow down, there's an infrared sauna, a fire pit
+  with firewood provided and a finished basement with a TV.
+
+
+  The kitchen has a coffee bar with specialty syrups and to-go cups, plus an air
+  fryer and everything you need to cook for 10. The barn is covered but not
+  heated or cooled, so dress for the season.
 bookingWidget: |-
   <script
     src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
@@ -233,7 +243,6 @@ driveTimes:
   - place: Ash Cave
     time: 30 min
 areaNote: 3 acres just outside Logan, with shops and restaurants 5 minutes away.
-checkOut: ''
 quietHours: 10:00 pm to 8:00 am
 cancellation: standard
 extraRules:
@@ -243,11 +252,14 @@ goodToKnow:
   - The pickleball barn is covered but not heated or cooled
 faqs:
   - q: Is the pickleball court indoors?
-    a: Yes. It's a full-size regulation court inside an enclosed barn, so you can play in any weather. The barn isn't heated or cooled.
+    a: Yes. It's a full-size regulation court inside an enclosed barn, so you can
+      play in any weather. The barn isn't heated or cooled.
   - q: How many people does Pickle Hill sleep?
-    a: 10 guests across 5 bedrooms, with 2 king beds, 2 queen beds and a pair of twins. There are 2 full baths.
+    a: 10 guests across 5 bedrooms, with 2 king beds, 2 queen beds and a pair of
+      twins. There are 2 full baths.
   - q: Is the pool heated?
-    a: No. The saltwater pool is open May 15 to October 15. The hot tub and infrared sauna are there all year.
+    a: No. The saltwater pool is open May 15 to October 15. The hot tub and infrared
+      sauna are there all year.
   - q: How far is Pickle Hill from the Hocking Hills trails?
     a: About 20 to 30 minutes. Downtown Logan is 5 minutes away.
   - q: What time are check-in and check-out?
@@ -255,191 +267,207 @@ faqs:
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After that, stays are non-refundable.
+    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After
+      that, stays are non-refundable.
 similar:
   - content/cabins/lazy-deer-retreat.yml
   - content/cabins/the-farm-at-nickel-plate.yml
-airbnbRating: '4.98'
+airbnbRating: "4.98"
 airbnbReviews: 125
 permit: Hocking County ID 00767
+seoTitle: "Pickle Hill: Hocking Hills cabin with a pickleball court"
+seoDescription: "Pickle Hill is a Hocking Hills cabin with a pickleball court: a
+  regulation court in its own barn, 5 minutes from Logan, Ohio. Sleeps 10, with
+  a pool and sauna."
 gallery:
   - name: Pool
     images:
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-001.jpg
-        caption: Pool
+        caption: Aerial view · Pickle Hill with its saltwater pool
         alt: Aerial view of Pickle Hill with its saltwater pool and red-roofed house
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-002.jpg
-        caption: Pool
+        caption: Pool · Sun loungers lined up along the water
         alt: Aerial view of the pool, loungers and house at Pickle Hill
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-003.jpg
-        caption: Pool
+        caption: Pool · Saltwater pool with loungers along the patio
         alt: Saltwater pool at Pickle Hill with loungers along the patio
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-004.jpg
-        caption: Pool
+        caption: Pool · Steps from the house
         alt: Saltwater pool in front of the red-roofed house at Pickle Hill
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-005.jpg
-        caption: Pool
+        caption: Pool · Fenced, with a view of the hills
         alt: Fenced saltwater pool at Pickle Hill with a view of the hills
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-006.jpg
-        caption: Pool
+        caption: Pool · Covered back deck for shade
         alt: Pool and back deck at Pickle Hill from above
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-007.jpg
-        caption: Pool
+        caption: Grill · Natural gas grill, with the pickleball barn beyond
         alt: Gas grill on the patio at Pickle Hill, with the pickleball barn beyond
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-008.jpg
-        caption: Pool
+        caption: Pool · Saltwater, open May 15 to October 15
         alt: Saltwater pool and patio at Pickle Hill under a blue sky
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-009.jpg
-        caption: Pool
+        caption: Hot tub · Seats 5 to 6, open all year, looking out over Logan
         alt: Hot tub on the deck at Pickle Hill
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-010.jpg
-        caption: Pool
+        caption: Hot tub · Seats 5 to 6, open all year, looking out over Logan
         alt: Hot tub beside the house at Pickle Hill
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-011.jpg
-        caption: Pool
+        caption: Aerial view · House, pool and pickleball barn on 3 acres
         alt: Aerial view of Pickle Hill showing the house, pool and barn
       - image: /images/cabins/pickle-hill/pool/pickle-hill-pool-012.jpg
-        caption: Pool
+        caption: Aerial view · The house and pool from above
         alt: Top-down view of the house and pool at Pickle Hill
   - name: Bedrooms
     images:
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and walk-in closet, first floor, shares the
+          main-floor bath with Bedroom 2
         alt: King bed in Bedroom 1 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and walk-in closet, first floor, shares the
+          main-floor bath with Bedroom 2
         alt: Bedroom 1 at Pickle Hill with a king bed and windows on 2 sides
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed and walk-in closet, first floor, shares the
+          main-floor bath with Bedroom 2
         alt: Dresser and king bed in Bedroom 1 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-2-001.jpg
-        caption: Bedroom 2 · Queen
+        caption: Bedroom 2 · Queen bed with lots of light and great views, first floor,
+          shares the main-floor bath with Bedroom 1
         alt: Queen bed in Bedroom 2 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-3-001.jpg
-        caption: Bedroom 3 · King
+        caption: Bedroom 3 · King bed, upstairs, with a desk outside the door
         alt: Stairs up to Bedroom 3 at Pickle Hill, beside the kitchen
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-3-002.jpg
-        caption: Bedroom 3 · King
+        caption: Bedroom 3 · King bed, upstairs, with a desk outside the door
         alt: Upstairs landing outside Bedroom 3 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-3-003.jpg
-        caption: Bedroom 3 · King
+        caption: Bedroom 3 · King bed, upstairs, with a desk outside the door
         alt: King bed in the upstairs Bedroom 3 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-3-004.jpg
-        caption: Bedroom 3 · King
+        caption: Bedroom 3 · King bed, upstairs, with a desk outside the door
         alt: Bedroom 3 at Pickle Hill with a king bed under a window
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-4-001.jpg
-        caption: Bedroom 4 · Queen
+        caption: Bedroom 4 · Queen bed in an open area of the basement living room, near
+          the sauna
         alt: Queen bed in the basement Bedroom 4 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-4-002.jpg
-        caption: Bedroom 4 · Queen
+        caption: Bedroom 4 · Queen bed in an open area of the basement living room, near
+          the sauna
         alt: Bedroom 4 at Pickle Hill with a queen bed and bean bag chairs
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-4-003.jpg
-        caption: Bedroom 4 · Queen
+        caption: Bedroom 4 · Queen bed in an open area of the basement living room, near
+          the sauna
         alt: Basement Bedroom 4 at Pickle Hill with a queen bed
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-5-001.jpg
-        caption: Bedroom 5 · 2 twins
+        caption: Bedroom 5 · 2 twin beds, basement, near the sauna
         alt: 2 twin beds in Bedroom 5 at Pickle Hill
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-5-002.jpg
-        caption: Bedroom 5 · 2 twins
+        caption: Bedroom 5 · 2 twin beds, basement, near the sauna
         alt: Bedroom 5 at Pickle Hill with 2 twin beds
       - image: /images/cabins/pickle-hill/bedrooms/pickle-hill-bedroom-5-003.jpg
-        caption: Bedroom 5 · 2 twins
+        caption: Bedroom 5 · 2 twin beds, basement, near the sauna
         alt: Twin beds and a nightstand in Bedroom 5 at Pickle Hill
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/pickle-hill/bathrooms-laundry/pickle-hill-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Main floor, walk-in shower and double vanity, shared by
+          Bedrooms 1 and 2
         alt: Bathroom 1 at Pickle Hill with a green double vanity
       - image: /images/cabins/pickle-hill/bathrooms-laundry/pickle-hill-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Main floor, walk-in shower and double vanity, shared by
+          Bedrooms 1 and 2
         alt: Tiled walk-in shower in Bathroom 1 at Pickle Hill
       - image: /images/cabins/pickle-hill/bathrooms-laundry/pickle-hill-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Main floor, walk-in shower and double vanity, shared by
+          Bedrooms 1 and 2
         alt: Green double vanity with 2 mirrors in Bathroom 1 at Pickle Hill
       - image: /images/cabins/pickle-hill/bathrooms-laundry/pickle-hill-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Basement, shower, off the basement living room
         alt: Bathroom 2 in the basement at Pickle Hill
       - image: /images/cabins/pickle-hill/bathrooms-laundry/pickle-hill-bathroom-2-002.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Basement, shower, off the basement living room
         alt: Vanity and mirror in Bathroom 2 at Pickle Hill
       - image: /images/cabins/pickle-hill/bathrooms-laundry/pickle-hill-bathroom-2-003.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Basement, shower, off the basement living room
         alt: Glass-door shower in Bathroom 2 at Pickle Hill
   - name: Living room
     images:
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-1-001.jpg
-        caption: Living room 1
+        caption: Living room · 65-inch TV for movie night and the big game
         alt: Living room at Pickle Hill with leather sofas and a TV over the fireplace
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-1-002.jpg
-        caption: Living room 1
+        caption: Living room · Open to the kitchen
         alt: Living room at Pickle Hill looking toward the kitchen
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-1-003.jpg
-        caption: Living room 1
+        caption: Living room · Room for the whole group to relax
         alt: Sofas and leather chairs in the living room at Pickle Hill
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-2-001.jpg
-        caption: Living room 2
+        caption: Basement lounge · Big sectional and a 65-inch TV
         alt: Basement lounge at Pickle Hill with a large sectional and TV
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-2-002.jpg
-        caption: Living room 2
+        caption: Basement lounge · Bean bags for the kids
         alt: Sectional sofa and bean bag chairs in the basement at Pickle Hill
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-2-003.jpg
-        caption: Living room 2
+        caption: Basement lounge · Movie nights downstairs
         alt: Basement lounge at Pickle Hill with a sectional sofa
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-2-004.jpg
-        caption: Living room 2
+        caption: Sauna · Infrared sauna in the basement, open all year
         alt: Infrared sauna in the basement at Pickle Hill
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-2-005.jpg
-        caption: Living room 2
+        caption: Sauna · Infrared sauna in the basement, open all year
         alt: Infrared sauna at Pickle Hill
       - image: /images/cabins/pickle-hill/living-room/pickle-hill-living-room-2-006.jpg
-        caption: Living room 2
+        caption: Basement lounge · Board games for rainy days
         alt: Board games on the table in the basement lounge at Pickle Hill
   - name: Kitchen
     images:
       - image: /images/cabins/pickle-hill/kitchen/pickle-hill-kitchen-001.jpg
-        caption: Kitchen
+        caption: Kitchen · Island with 4 bar stools
         alt: Kitchen at Pickle Hill with an island and bar stools
       - image: /images/cabins/pickle-hill/kitchen/pickle-hill-kitchen-002.jpg
-        caption: Kitchen
+        caption: Kitchen · Gas range and a dining table for 6
         alt: Kitchen at Pickle Hill with a gas range and dining table
       - image: /images/cabins/pickle-hill/kitchen/pickle-hill-kitchen-003.jpg
-        caption: Kitchen
+        caption: Kitchen · Fully stocked, with an air fryer and crock pot
         alt: Kitchen island and stainless refrigerator at Pickle Hill
       - image: /images/cabins/pickle-hill/kitchen/pickle-hill-kitchen-004.jpg
-        caption: Kitchen
+        caption: Dining · Table seats 6, open to the kitchen
         alt: Dining table at Pickle Hill with the kitchen behind
       - image: /images/cabins/pickle-hill/kitchen/pickle-hill-kitchen-005.jpg
-        caption: Kitchen
+        caption: Coffee bar · Specialty syrups and to-go cups, coffee provided
         alt: Coffee bar with syrups at Pickle Hill
   - name: Pickleball barn
     images:
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-001.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Regulation-size court, one of the only ones in the
+          area
         alt: Regulation pickleball court inside the barn at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-002.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Play rain or shine on the indoor court
         alt: Friends playing pickleball on the indoor court at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-003.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Covered court inside a 6,000 sq ft barn
         alt: Indoor pickleball court at Pickle Hill from above
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-004.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Cornhole for between games
         alt: Guests playing cornhole in the barn at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-005.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Cornhole, ping pong, Spikeball and KanJam too
         alt: Cornhole and pickleball in the barn at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-006.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Room for doubles
         alt: Doubles game on the indoor pickleball court at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-007.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Not heated or cooled, so dress for the season
         alt: Pickleball game in the barn at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-008.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Paddles and balls provided
         alt: Pickleball paddles and balls on a shelf in the barn at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-009.jpg
-        caption: Pickleball barn
+        caption: Pickleball barn · Bring your own paddle or use ours
         alt: Close-up of pickleball paddles and balls at Pickle Hill
       - image: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-010.jpg
-        caption: Pickleball barn
+        caption: Yard games · Lawn games with a view of the hills
         alt: Yard games on the lawn at Pickle Hill with a view of the hills
