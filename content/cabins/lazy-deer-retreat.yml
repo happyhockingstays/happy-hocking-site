@@ -1,7 +1,7 @@
 name: Lazy Deer Retreat
 shortName: Lazy Deer
-order: 8
 hidden: false
+order: 8
 isNew: true
 tagline: A place to unwind
 cardLine: 5 minutes to Old Man's Cave. Sauna included.
@@ -9,25 +9,34 @@ town: Logan
 sleeps: 8
 bedrooms: 3
 beds: 6
-baths: '2'
+baths: "2"
 gamesAndSports: true
 chips:
   - Private sauna
   - Sport court
   - Pool
   - Hot tub
-seoTitle: 'Lazy Deer Retreat: Hocking Hills cabin near Old Man''s Cave'
-seoDescription: Looking for Hocking Hills cabins close to Old Man's Cave? Lazy Deer Retreat is 5 minutes away in Logan, Ohio. Sleeps 8, with a pool, hot tub and sauna.
-blurb: 'Our newest Hocking Hills cabin close to Old Man''s Cave, about 5 minutes away. Hike in the morning, then pick your way to unwind: the pool, the hot tub or the private sauna.'
+blurb: "Our newest Hocking Hills cabin close to Old Man's Cave, about 5 minutes
+  away. Hike in the morning, then pick your way to unwind: the pool, the hot tub
+  or the private sauna."
 aboutHeading: A Hocking Hills cabin 5 minutes from Old Man's Cave
-about: |-
-  Lazy Deer Retreat is the closest of our Hocking Hills cabins to the trails: about 5 minutes from Old Man's Cave, in Logan, Ohio. It sleeps 8 across 3 bedrooms and 2 baths.
+about: >-
+  Lazy Deer Retreat is the closest of our Hocking Hills cabins to the trails:
+  about 5 minutes from Old Man's Cave, in Logan, Ohio. It sleeps 8 across 3
+  bedrooms and 2 baths.
 
-  After a day on the trails, there's a pool with a big deck, a hot tub for 5 to 6 and a private 2-person sauna in the primary suite.
-aboutMore: |-
-  The sport court is ready for pickleball and basketball, and the game room has a 75-inch TV, shuffleboard, arcade games and a chess set. Outside, Adirondack chairs circle the fire pit and the propane grill is ready to go.
 
-  The kitchen and living room share an open layout, with an induction stovetop and both Keurig and drip coffee. Starlink Wi-Fi is fast, and there's an EV charger on site.
+  After a day on the trails, there's a pool with a big deck, a hot tub for 5 to
+  6 and a private 2-person sauna in the primary suite.
+aboutMore: >-
+  The sport court is ready for pickleball and basketball, and the game room has
+  a 75-inch TV, shuffleboard, arcade games and a chess set. Outside, Adirondack
+  chairs circle the fire pit and the propane grill is ready to go.
+
+
+  The kitchen and living room share an open layout, with an induction stovetop
+  and both Keurig and drip coffee. Starlink Wi-Fi is fast, and there's an EV
+  charger on site.
 bookingWidget: |-
   <script
     src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
@@ -36,7 +45,8 @@ bookingWidget: |-
     data-theme="default">
   </script>
 heroImage: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-002.jpg
-heroAlt: Pool and deck with shade sails at Lazy Deer Retreat, 5 minutes from Old Man's Cave
+heroAlt: Pool and deck with shade sails at Lazy Deer Retreat, 5 minutes from Old
+  Man's Cave
 keyShots:
   - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-011.jpg
     alt: Bar seating under blue umbrellas by the pool at Lazy Deer Retreat
@@ -235,259 +245,275 @@ driveTimes:
     time: 20 min
   - place: Lake Logan
     time: 25 min
-areaNote: The closest of our cabins to the trails. Be at Old Man's Cave before the crowds.
-checkOut: ''
+areaNote: The closest of our cabins to the trails. Be at Old Man's Cave before
+  the crowds.
 quietHours: 10:00 pm to 8:00 am
 cancellation: standard
-extraRules: []
-goodToKnow: []
 faqs:
   - q: How close is Lazy Deer to Old Man's Cave?
-    a: About 5 minutes, so you can be on the trails early and back for the hot tub by afternoon.
+    a: About 5 minutes, so you can be on the trails early and back for the hot tub
+      by afternoon.
   - q: Is there a sauna?
     a: Yes, a private 2-person sauna in the primary suite.
   - q: Is the pool heated?
-    a: No. The pool is open May 15 to October 15. The hot tub and sauna are there all year.
+    a: No. The pool is open May 15 to October 15. The hot tub and sauna are there
+      all year.
   - q: How many people does Lazy Deer sleep?
-    a: '8 guests across 3 bedrooms: a king suite, a queen bedroom and a bunk room with 2 bunk beds. There are 2 full baths.'
+    a: "8 guests across 3 bedrooms: a king suite, a queen bedroom and a bunk room
+      with 2 bunk beds. There are 2 full baths."
   - q: What time are check-in and check-out?
     a: Check-in is 4:00 pm and check-out is 11:00 am.
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After that, stays are non-refundable.
+    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After
+      that, stays are non-refundable.
 similar:
   - content/cabins/pickle-hill.yml
   - content/cabins/dunkle-creek.yml
-airbnbRating: '5.0'
+airbnbRating: "5.0"
 airbnbReviews: 5
 permit: Hocking County ID 00868
+seoTitle: "Lazy Deer Retreat: Hocking Hills cabin near Old Man's Cave"
+seoDescription: Looking for Hocking Hills cabins close to Old Man's Cave? Lazy
+  Deer Retreat is 5 minutes away in Logan, Ohio. Sleeps 8, with a pool, hot tub
+  and sauna.
 gallery:
   - name: Pool
     images:
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-001.jpg
-        caption: Pool
+        caption: Pool · Big deck with plenty of seating and shade
         alt: Lazy Deer Retreat with its pool, deck and blue umbrellas
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-002.jpg
-        caption: Pool
+        caption: Pool · Shade sails and lounge chairs
         alt: Pool and deck at Lazy Deer Retreat with shade sails and lounge chairs
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-003.jpg
-        caption: Pool
+        caption: Aerial view · Pool, hot tub and deck
         alt: Aerial view of the pool, hot tub and deck at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-004.jpg
-        caption: Pool
+        caption: Aerial view · Shaded deck around the pool
         alt: Top-down view of the pool, hot tub and shaded deck at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-005.jpg
-        caption: Pool
+        caption: Deck · Outdoor sofa and fire table under a shade sail
         alt: Outdoor sofa and fire table under a shade sail at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-006.jpg
-        caption: Pool
+        caption: Pool · Umbrellas and a view of the trees
         alt: Pool at Lazy Deer Retreat with umbrellas and a view of the trees
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-007.jpg
-        caption: Pool
+        caption: Pool · Lounge chairs on the deck
         alt: Lounge chairs on the pool deck at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-008.jpg
-        caption: Pool
+        caption: Hot tub · Seats 5 to 6, open all year
         alt: Hot tub on the deck at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-009.jpg
-        caption: Pool
+        caption: Pool · Pool, hot tub and deck all together
         alt: Pool, hot tub and deck behind Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-010.jpg
-        caption: Pool
+        caption: Grill · Propane grill on the deck, propane included
         alt: Propane grill on the deck at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-011.jpg
-        caption: Pool
+        caption: Pool · Bar-height seating under the umbrellas
         alt: Bar seating under blue umbrellas by the pool at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-012.jpg
-        caption: Pool
+        caption: Deck · Outdoor dining under an umbrella
         alt: Outdoor dining table under an umbrella at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-013.jpg
-        caption: Pool
+        caption: Hot tub · Seats 5 to 6, open all year
         alt: Hot tub with a privacy screen at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-014.jpg
-        caption: Pool
+        caption: Aerial view · The pool deck and hot tub
         alt: Aerial view of the pool deck and hot tub at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-015.jpg
-        caption: Pool
+        caption: Aerial view · Pool deck and fire pit
         alt: Aerial view of Lazy Deer Retreat with its pool deck and fire pit
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-016.jpg
-        caption: Pool
+        caption: Aerial view · Pool, deck and sport court
         alt: Aerial view of the pool, deck and sport court at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-017.jpg
-        caption: Pool
+        caption: Pool · Open May 15 to October 15
         alt: Pool and hot tub deck at Lazy Deer Retreat from above
   - name: Exterior
     images:
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-001.jpg
-        caption: Exterior
+        caption: Front · Covered porch and a big lawn
         alt: Front of Lazy Deer Retreat with its covered porch and lawn
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-002.jpg
-        caption: Exterior
+        caption: Front porch · Morning coffee on the covered porch
         alt: Covered front porch at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-003.jpg
-        caption: Exterior
+        caption: EV charger · Level 2 charger with a J1772 connector and Tesla adapter
         alt: EV charger on the side of Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-004.jpg
-        caption: Exterior
+        caption: Fire pit · Steps from the pool deck
         alt: Fire pit and pool deck behind Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-005.jpg
-        caption: Exterior
+        caption: Fire pit · Adirondack chairs for the whole crew
         alt: Fire pit with blue Adirondack chairs at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-006.jpg
-        caption: Exterior
+        caption: Fire pit · S'mores encouraged
         alt: Fire pit and Adirondack chairs at Lazy Deer Retreat from above
       - image: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-007.jpg
-        caption: Exterior
+        caption: Aerial view · In the woods, about 5 minutes from Old Man's Cave
         alt: Aerial view of Lazy Deer Retreat and the surrounding woods
   - name: Bedrooms
     images:
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, upstairs, ensuite bath and a private 2-person
+          sauna
         alt: King bed in the upstairs primary suite at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, upstairs, ensuite bath and a private 2-person
+          sauna
         alt: Primary suite at Lazy Deer Retreat with a king bed under a wood ceiling
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, upstairs, ensuite bath and a private 2-person
+          sauna
         alt: King bed and dresser in the primary suite at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-2-001.jpg
-        caption: Bedroom 2 · Queen
+        caption: Bedroom 2 · Queen bed, main floor, shares the hallway bath with Bedroom
+          3
         alt: Hallway and closet outside Bedroom 2 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-2-002.jpg
-        caption: Bedroom 2 · Queen
+        caption: Bedroom 2 · Queen bed, main floor, shares the hallway bath with Bedroom
+          3
         alt: Queen bed in Bedroom 2 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-2-003.jpg
-        caption: Bedroom 2 · Queen
+        caption: Bedroom 2 · Queen bed, main floor, shares the hallway bath with Bedroom
+          3
         alt: Bedroom 2 at Lazy Deer Retreat with a queen bed and dresser
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-3-001.jpg
-        caption: Bedroom 3 · 2 bunk beds
+        caption: Bedroom 3 · Bunk room with 2 bunk beds and a TV, sleeps 4, main floor,
+          shares the hallway bath with Bedroom 2
         alt: Bunk room at Lazy Deer Retreat with 2 bunk beds
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-3-002.jpg
-        caption: Bedroom 3 · 2 bunk beds
+        caption: Bedroom 3 · Bunk room with 2 bunk beds and a TV, sleeps 4, main floor,
+          shares the hallway bath with Bedroom 2
         alt: Entry to the bunk room at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bedrooms/lazy-deer-retreat-bedroom-3-003.jpg
-        caption: Bedroom 3 · 2 bunk beds
+        caption: Bedroom 3 · Bunk room with 2 bunk beds and a TV, sleeps 4, main floor,
+          shares the hallway bath with Bedroom 2
         alt: Bunk beds, a dresser and a TV in the bunk room at Lazy Deer Retreat
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Upstairs, walk-in shower, ensuite to Bedroom 1
         alt: Vanity in Bathroom 1 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Upstairs, walk-in shower, ensuite to Bedroom 1
         alt: Double vanity and walk-in shower in Bathroom 1 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Upstairs, walk-in shower, ensuite to Bedroom 1
         alt: Walk-in shower in Bathroom 1 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-1-004.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Upstairs, walk-in shower, ensuite to Bedroom 1
         alt: Shower and toilet in Bathroom 1 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Main-floor hallway bath, shared by Bedrooms 2 and 3
         alt: Bathroom 2 at Lazy Deer Retreat with a glass-door shower
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-2-002.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Main-floor hallway bath, shared by Bedrooms 2 and 3
         alt: Vanity and shower in Bathroom 2 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-bathroom-2-003.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Main-floor hallway bath, shared by Bedrooms 2 and 3
         alt: Vanity and mirror in Bathroom 2 at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/bathrooms-laundry/lazy-deer-retreat-laundry-001.jpg
-        caption: Laundry
+        caption: Laundry · Washer and dryer
         alt: Washer and dryer at Lazy Deer Retreat
   - name: Living room
     images:
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-001.jpg
-        caption: Living room
+        caption: Living room · Open to the kitchen, seen from the loft
         alt: Living room at Lazy Deer Retreat seen from the loft
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-002.jpg
-        caption: Living room
+        caption: Living room · TV and fireplace, open to the kitchen
         alt: Living room at Lazy Deer Retreat with a TV, fireplace and open kitchen
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-003.jpg
-        caption: Living room
+        caption: Living room · Open layout, so everyone stays together while dinner
+          cooks
         alt: Open living room and kitchen at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-004.jpg
-        caption: Living room
+        caption: Living room · Stairs up to the loft and primary suite
         alt: Living room at Lazy Deer Retreat with a sofa and stairs to the loft
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-005.jpg
-        caption: Living room
+        caption: Living room · Made for movie nights
         alt: Sofa, TV and fireplace in the living room at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-006.jpg
-        caption: Living room
+        caption: Loft · Upstairs lounge with a sectional
         alt: Loft lounge at Lazy Deer Retreat with a sectional sofa
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-007.jpg
-        caption: Living room
+        caption: Loft · Overlooking the living room
         alt: Loft seating at Lazy Deer Retreat overlooking the living room
       - image: /images/cabins/lazy-deer-retreat/living-room/lazy-deer-retreat-living-room-008.jpg
-        caption: Living room
+        caption: Loft · Sectional under a wood ceiling
         alt: Loft at Lazy Deer Retreat with a sectional and a wood ceiling
   - name: Kitchen
     images:
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-001.jpg
-        caption: Kitchen
+        caption: Kitchen · Island with bar stools
         alt: Kitchen at Lazy Deer Retreat with an island and bar stools
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-002.jpg
-        caption: Kitchen
+        caption: Kitchen · Extra seating at the island
         alt: Kitchen island with bar stools at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-003.jpg
-        caption: Kitchen
+        caption: Kitchen · Open to the living room
         alt: Kitchen island looking toward the living room at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-004.jpg
-        caption: Kitchen
+        caption: Kitchen · Fully stocked for group meals
         alt: Kitchen and dining area at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-005.jpg
-        caption: Kitchen
+        caption: Kitchen · Induction stove, microwave, and Keurig and drip coffee
         alt: Stove, microwave and coffee station in the Lazy Deer Retreat kitchen
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-006.jpg
-        caption: Kitchen
+        caption: Kitchen · Toaster, blender and basic spices on hand
         alt: Kitchen counters at Lazy Deer Retreat with the dining table beyond
       - image: /images/cabins/lazy-deer-retreat/kitchen/lazy-deer-retreat-kitchen-007.jpg
-        caption: Kitchen
+        caption: Dining · Table by the deck door
         alt: Dining table by the deck door at Lazy Deer Retreat
   - name: Sport court
     images:
       - image: /images/cabins/lazy-deer-retreat/sport-court/lazy-deer-retreat-sport-court-001.jpg
-        caption: Sport court
+        caption: Sport court · Pickleball and basketball, steps from the cabin
         alt: Sport court at Lazy Deer Retreat with the cabin behind
       - image: /images/cabins/lazy-deer-retreat/sport-court/lazy-deer-retreat-sport-court-002.jpg
-        caption: Sport court
+        caption: Sport court · Net, paddles and balls provided
         alt: Sport court with a net at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/sport-court/lazy-deer-retreat-sport-court-003.jpg
-        caption: Sport court
+        caption: Sport court · Pickleball lines painted and ready
         alt: Sport court at Lazy Deer Retreat from above
       - image: /images/cabins/lazy-deer-retreat/sport-court/lazy-deer-retreat-sport-court-004.jpg
-        caption: Sport court
+        caption: Aerial view · Sport court next to the pool deck
         alt: Aerial view of the sport court and pool deck at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/sport-court/lazy-deer-retreat-sport-court-005.jpg
-        caption: Sport court
+        caption: Playground · Swing set next to the court
         alt: Swing set in the yard at Lazy Deer Retreat
   - name: Sauna
     images:
       - image: /images/cabins/lazy-deer-retreat/sauna/lazy-deer-retreat-sauna-001.jpg
-        caption: Sauna
+        caption: Sauna · Private 2-person sauna in the primary suite, open all year
         alt: Door to the private sauna at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/sauna/lazy-deer-retreat-sauna-002.jpg
-        caption: Sauna
+        caption: Sauna · Private 2-person sauna in the primary suite, open all year
         alt: Inside the private sauna at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/sauna/lazy-deer-retreat-sauna-003.jpg
-        caption: Sauna
+        caption: Sauna · Private 2-person sauna in the primary suite, open all year
         alt: Cedar benches in the private sauna at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/sauna/lazy-deer-retreat-sauna-004.jpg
-        caption: Sauna
+        caption: Sauna · Private 2-person sauna in the primary suite, open all year
         alt: Sauna heater and stones at Lazy Deer Retreat
   - name: Game room
     images:
       - image: /images/cabins/lazy-deer-retreat/game-room/lazy-deer-retreat-game-room-001.jpg
-        caption: Game room
+        caption: Game room · 75-inch TV for movie nights and game days
         alt: Game room at Lazy Deer Retreat with a sofa and a large TV
       - image: /images/cabins/lazy-deer-retreat/game-room/lazy-deer-retreat-game-room-002.jpg
-        caption: Game room
+        caption: Game room · Wall game and room to hang out
         alt: Game room at Lazy Deer Retreat with a waterfall mural and a wall game board
       - image: /images/cabins/lazy-deer-retreat/game-room/lazy-deer-retreat-game-room-003.jpg
-        caption: Game room
+        caption: Game room · Comfy seating
         alt: Game room seating at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/game-room/lazy-deer-retreat-game-room-004.jpg
-        caption: Game room
+        caption: Game room · Arcade machine
         alt: Arcade machine and wall game in the game room at Lazy Deer Retreat
       - image: /images/cabins/lazy-deer-retreat/game-room/lazy-deer-retreat-game-room-005.jpg
-        caption: Game room
+        caption: Game room · Shuffleboard table
         alt: Shuffleboard table under the TV in the game room at Lazy Deer Retreat
