@@ -1,24 +1,43 @@
 ---
-title: "Logan, Ohio cabins near Lake Logan and Old Man's Cave"
-seoTitle: Logan, Ohio cabins with pools | Happy Hocking Stays
+title: Logan, Ohio cabins near Lake Logan and Old Man's Cave
 draft: false
-description: Logan, Ohio cabins put you 5 to 20 minutes from downtown and close to Lake Logan and Old Man's Cave. Compare our cabins in Logan, Ohio and book direct.
+description: >-
+  Logan, Ohio cabins put you 5 to 20 minutes from downtown and close to Lake
+  Logan and Old Man's Cave. Compare our cabins in Logan, Ohio and book direct.
 date: 2026-11-15
-updated: 2026-11-15
 category: Cabin guides
 cover: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-001.jpg
-coverAlt: Pool, hot tub and patio from above at The Farm at Nickel Plate, one of our Logan, Ohio cabins
+coverAlt: >-
+  Pool, hot tub and patio from above at The Farm at Nickel Plate, one of our
+  Logan, Ohio cabins
+seoTitle: Logan, Ohio cabins with pools | Happy Hocking Stays
+updated: 2026-11-15
 faqs:
   - q: How close are your Logan, Ohio cabins to downtown?
-    a: Our Logan, Ohio cabins are 5 to 20 minutes from downtown. Pickle Hill is the closest, about 5 minutes from the shops and restaurants. The Farm at Nickel Plate is about 10 minutes out, Clouds Reach and Loch Llyn are about 15, and Lazy Deer Retreat is about 20 minutes away, near Old Man's Cave.
+    a: >-
+      Our Logan, Ohio cabins are 5 to 20 minutes from downtown. Pickle Hill is
+      the closest, about 5 minutes from the shops and restaurants. The Farm at
+      Nickel Plate is about 10 minutes out, Clouds Reach and Loch Llyn are about
+      15, and Lazy Deer Retreat is about 20 minutes away, near Old Man's Cave.
   - q: Do you have cabins on Lake Logan?
-    a: No. None of our cabins sits on the shore of Lake Logan, so we won't call them Lake Logan cabins. The closest, Pickle Hill and Clouds Reach, are about 15 minutes from the lake. If you want water at the cabin itself, Loch Llyn has its own private lake with kayaks and paddleboards.
+    a: >-
+      No. None of our cabins sits on the shore of Lake Logan, so we won't call
+      them Lake Logan cabins. The closest, Pickle Hill and Clouds Reach, are
+      about 15 minutes from the lake. If you want water at the cabin itself,
+      Loch Llyn has its own private lake with kayaks and paddleboards.
   - q: Which Logan cabin is closest to Old Man's Cave?
-    a: Lazy Deer Retreat is the closest, about 5 minutes from Old Man's Cave and about 10 from Cedar Falls and Ash Cave. It sleeps 8 and has a private sauna, a pool and a hot tub. Our other cabins in Logan are 25 to 30 minutes from Old Man's Cave and closer to town.
+    a: >-
+      Lazy Deer Retreat is the closest, about 5 minutes from Old Man's Cave and
+      about 10 from Cedar Falls and Ash Cave. It sleeps 8 and has a private
+      sauna, a pool and a hot tub. Our other cabins in Logan are 25 to 30
+      minutes from Old Man's Cave and closer to town.
   - q: Do the cabins in Logan have pools?
-    a: Yes. Every one of our cabins in Logan, Ohio has a private pool and a hot tub. Most pools are open May 15 to October 15. The saltwater pool at Clouds Reach is heated to about 85°F and stays open from April 15 to November 30. The hot tubs are open all year.
+    a: >-
+      Yes. Every one of our cabins in Logan, Ohio has a private pool and a hot
+      tub. Most pools are open May 15 to October 15. The saltwater pool at
+      Clouds Reach is heated to about 88°F and stays open from April 15 to
+      November 30. The hot tubs are open all year.
 ---
-
 Logan, Ohio cabins give you the best of both sides of a Hocking Hills trip: the trails and waterfalls are a short drive one way, and groceries, coffee and dinner are a short drive the other. Our cabins here sleep 8 to 29, each with a private pool and a hot tub, and they're 5 to 20 minutes from downtown.
 
 Logan is the town at the center of the Hocking Hills, about an hour southeast of Columbus on US-33. If it's your first visit, it's the easiest place to base yourself.
