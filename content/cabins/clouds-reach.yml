@@ -280,310 +280,338 @@ gallery:
   - name: Pool
     images:
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-001.jpg
-        caption: Pool
+        caption: Pool · Heated saltwater pool, about 88°F
         alt: Clouds Reach and its heated saltwater pool on a sunny day
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-002.jpg
-        caption: Pool
+        caption: Pool · Open April 15 to November 30, the longest season of any of our
+          cabins
         alt: Heated saltwater pool at Clouds Reach with fall color on the hillside
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-003.jpg
-        caption: Pool
+        caption: Pool · Loungers by the water, with the gazebo up the hill
         alt: Heated pool at Clouds Reach with loungers and a gazebo on the hill
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-004.jpg
-        caption: Pool
+        caption: Pool · Steps from the house, across the lawn
         alt: Clouds Reach house and pool from the lawn
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-005.jpg
-        caption: Pool
+        caption: Pool · Fenced, with lawn all around
         alt: Pool fence and lawn at Clouds Reach with the house behind
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-006.jpg
-        caption: Pool
+        caption: Pool · Hilltop views over the pool and the hills beyond
         alt: Clouds Reach from the hillside, with the pool and the hills beyond
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-007.jpg
-        caption: Pool
+        caption: Pool · Lounge chairs for soaking up the sun
         alt: Lounge chairs on the pool deck at Clouds Reach
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-008.jpg
-        caption: Pool
+        caption: Hot tub · Seats 4 to 5, open all year, steps from the pool
         alt: Hot tub set into the deck beside the house at Clouds Reach
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-009.jpg
-        caption: Pool
+        caption: Hot tub · Seats 4 to 5, open all year, steps from the pool
         alt: Hot tub at Clouds Reach with fall color in the distance
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-010.jpg
-        caption: Pool
+        caption: Pool · Garden path from the house down to the pool
         alt: Clouds Reach house, pool and garden path in the fall
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-011.jpg
-        caption: Pool
+        caption: Pool · Patio dining right by the pool
         alt: Patio dining table and pool at Clouds Reach
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-014.jpg
-        caption: Pool
+        caption: Pool · Easy steps with a handrail
         alt: Pool steps and handrail at Clouds Reach
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-016.jpg
-        caption: Pool
+        caption: Pool · Umbrellas for shade on the pool deck
         alt: Heated pool at Clouds Reach with umbrellas and loungers
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-017.jpg
-        caption: Pool
+        caption: Pool · The pool and house from the hillside
         alt: Pool and house at Clouds Reach from the hillside
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-019.jpg
-        caption: Pool
+        caption: Pool · Heated, so a swim works in spring and fall too
         alt: Heated saltwater pool behind Clouds Reach under a blue sky
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-021.jpg
-        caption: Pool
+        caption: Pool · Still swimming when the leaves turn
         alt: Heated saltwater pool at Clouds Reach surrounded by fall color
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-022.jpg
-        caption: Pool
+        caption: Pool · Loungers on the deck in the fall
         alt: Pool deck and loungers at Clouds Reach in the fall
       - image: /images/cabins/clouds-reach/pool/clouds-reach-pool-023.jpg
-        caption: Pool
+        caption: Grounds · Stone steps up to the gazebo and bocce court
         alt: Stone steps up to the gazebo at Clouds Reach
   - name: Exterior
     images:
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-001.jpg
-        caption: Exterior
+        caption: Front · Farmhouse on a hilltop, with the three-seasons room on the
+          right
         alt: Clouds Reach from the front lawn, with the three-seasons room on the right
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-002.jpg
-        caption: Exterior
+        caption: Aerial view · The house, with the pool out back
         alt: Clouds Reach from above, with the pool behind the house
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-003.jpg
-        caption: Exterior
+        caption: Aerial view · 3.5 acres on top of a hill
         alt: Aerial view of Clouds Reach and its 3.5 acres
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-004.jpg
-        caption: Exterior
+        caption: Aerial view · Hilltop setting with views all around
         alt: Aerial view of Clouds Reach on its hillside
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-005.jpg
-        caption: Exterior
+        caption: Deck · Adirondack chairs outside the three-seasons room
         alt: Deck with Adirondack chairs outside the three-seasons room at Clouds Reach
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-006.jpg
-        caption: Exterior
+        caption: Deck · Morning coffee with a view
         alt: Adirondack chairs on the deck at Clouds Reach
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-007.jpg
-        caption: Exterior
+        caption: Covered patio · Outdoor seating by the front door
         alt: Covered patio with outdoor seating at Clouds Reach
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-008.jpg
-        caption: Exterior
+        caption: Bocce court · A proper court, next to the gazebo
         alt: Bocce court at Clouds Reach seen from the gazebo
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-009.jpg
-        caption: Exterior
+        caption: Gazebo · Covered, with outdoor sofas overlooking the pool and gardens
         alt: Covered gazebo with outdoor sofas at Clouds Reach
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-010.jpg
-        caption: Exterior
+        caption: Bocce court · Play a round with the hills as a backdrop
         alt: Bocce court and the hills beyond at Clouds Reach
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-011.jpg
-        caption: Exterior
+        caption: Fire pit · Plenty of chairs, firewood included
         alt: Fire pit with Adirondack chairs at Clouds Reach in the fall
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-012.jpg
-        caption: Exterior
+        caption: Fire pit · Sunsets and starry skies around the fire
         alt: Fire pit circle at Clouds Reach at sunset
       - image: /images/cabins/clouds-reach/exterior/clouds-reach-exterior-013.jpg
-        caption: Exterior
+        caption: Driveway · Private gravel drive
         alt: Gravel driveway and fence line at Clouds Reach
   - name: Bedrooms
     images:
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: King bed in the first-floor primary suite at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: Primary suite at Clouds Reach with a king bed and vaulted ceiling
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: King bed and bench in the primary suite at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-004.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: Primary suite at Clouds Reach with tall windows and a TV
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-005.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: King bed in the primary suite at Clouds Reach, from the doorway
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-006.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: Primary suite at Clouds Reach with glass doors to the yard
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-007.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: Balcony off the bedroom at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-008.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: Primary suite at Clouds Reach with a dresser and tall windows
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-009.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: King bed and dresser in the primary suite at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-1-010.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath, walk-in closet and a private
+          balcony, first floor
         alt: King bed and armchair in the primary suite at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-2-001.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed with great views, upstairs, shares the hallway
+          bath with Bedroom 3
         alt: King bed in Bedroom 2 at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-2-002.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed with great views, upstairs, shares the hallway
+          bath with Bedroom 3
         alt: Bedroom 2 at Clouds Reach with a king bed and dresser
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-2-003.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed with great views, upstairs, shares the hallway
+          bath with Bedroom 3
         alt: Bedroom 2 at Clouds Reach with a king bed and armchair
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-2-004.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed with great views, upstairs, shares the hallway
+          bath with Bedroom 3
         alt: King bed by the windows in Bedroom 2 at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-3-001.jpg
-        caption: Bedroom 3 · 2 kings
+        caption: Bedroom 3 · 2 king beds, sleeps 4, upstairs, shares the hallway bath
+          with Bedroom 2
         alt: 2 king beds in Bedroom 3 at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-3-002.jpg
-        caption: Bedroom 3 · 2 kings
+        caption: Bedroom 3 · 2 king beds, sleeps 4, upstairs, shares the hallway bath
+          with Bedroom 2
         alt: Bedroom 3 at Clouds Reach with 2 king beds and patterned wallpaper
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-3-003.jpg
-        caption: Bedroom 3 · 2 kings
+        caption: Bedroom 3 · 2 king beds, sleeps 4, upstairs, shares the hallway bath
+          with Bedroom 2
         alt: 2 king beds in Bedroom 3 at Clouds Reach, from the doorway
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-4-001.jpg
-        caption: Bedroom 4 · 4 bunk beds
+        caption: Bedroom 4 · Basement bunk room with 4 twin bunk beds, sleeps 8, full
+          bath across the hall
         alt: Stairs down to the basement bunk room at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-4-002.jpg
-        caption: Bedroom 4 · 4 bunk beds
+        caption: Bedroom 4 · Basement bunk room with 4 twin bunk beds, sleeps 8, full
+          bath across the hall
         alt: Bunk beds in the basement bunk room at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedroom-4-003.jpg
-        caption: Bedroom 4 · 4 bunk beds
+        caption: Bedroom 4 · Basement bunk room with 4 twin bunk beds, sleeps 8, full
+          bath across the hall
         alt: Bunk room at Clouds Reach with bunk beds, bean bags and a TV
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedrooms-014.jpg
-        caption: Bedroom
+        caption: Balcony · Private balcony with a view of the hills
         alt: Bedroom balcony with a view of the hills at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedrooms-015.jpg
-        caption: Bedroom
+        caption: Hallway · Wooden staircase up to Bedrooms 2 and 3
         alt: Hallway and wooden staircase at Clouds Reach
       - image: /images/cabins/clouds-reach/bedrooms/clouds-reach-bedrooms-016.jpg
-        caption: Bedroom
+        caption: Game closet · Stocked with games and toys
         alt: Closet stocked with games and toys at Clouds Reach
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower with 2 shower heads and a
+          bidet, ensuite to Bedroom 1
         alt: Double vanity with gray cabinets in Bathroom 1 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower with 2 shower heads and a
+          bidet, ensuite to Bedroom 1
         alt: Soaking tub and vanity in Bathroom 1 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower with 2 shower heads and a
+          bidet, ensuite to Bedroom 1
         alt: Double sinks in Bathroom 1 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-1-004.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower with 2 shower heads and a
+          bidet, ensuite to Bedroom 1
         alt: Tiled walk-in shower in Bathroom 1 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-1-005.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower with 2 shower heads and a
+          bidet, ensuite to Bedroom 1
         alt: Toilet with a bidet seat in Bathroom 1 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower, shared by Bedrooms 2 and 3
         alt: Bathroom 2 at Clouds Reach with a vanity under a window
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-2-002.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower, shared by Bedrooms 2 and 3
         alt: Bathroom 2 at Clouds Reach with a glass-door shower
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-2-003.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower, shared by Bedrooms 2 and 3
         alt: Sink by the window in Bathroom 2 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-3-001.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · First floor off the living room, tub and shower
         alt: Bathroom 3 at Clouds Reach with a pedestal sink and a door to the yard
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-3-002.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · First floor off the living room, tub and shower
         alt: Pedestal sink and toilet in Bathroom 3 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-3-003.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · First floor off the living room, tub and shower
         alt: Tub shower in Bathroom 3 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-3-004.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · First floor off the living room, tub and shower
         alt: Pedestal sink in Bathroom 3 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-4-001.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Basement, across the hall from the bunk room
         alt: Bathroom 4 at Clouds Reach with a vanity and shower
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-bathroom-4-002.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Basement, across the hall from the bunk room
         alt: Vanity in Bathroom 4 at Clouds Reach
       - image: /images/cabins/clouds-reach/bathrooms-laundry/clouds-reach-laundry-001.jpg
-        caption: Laundry
+        caption: Laundry · Washer and dryer, detergent provided
         alt: Washer and dryer in the laundry room at Clouds Reach
   - name: Living room
     images:
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-001.jpg
-        caption: Living room
+        caption: Living room · Seating for the whole group and a wall of windows
         alt: Living room at Clouds Reach with a sectional sofa and a wall of windows
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-002.jpg
-        caption: Living room
+        caption: Living room · Fireplace and a window seat
         alt: Living room at Clouds Reach with a fireplace and window seat
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-003.jpg
-        caption: Living room
+        caption: Living room · Window seat with a view of the hills
         alt: Window seat with a view of the hills in the Clouds Reach living room
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-004.jpg
-        caption: Living room
+        caption: Living room · A cozy chair by the fireplace
         alt: Fireplace and armchair in the living room at Clouds Reach
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-005.jpg
-        caption: Living room
+        caption: Living room · Roku TV and plenty of natural light
         alt: Living room at Clouds Reach with a sofa, TV and fireplace
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-006.jpg
-        caption: Living room
+        caption: Hallway · Rustic wood and modern touches
         alt: Hallway with framed art at Clouds Reach
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-007.jpg
-        caption: Living room
+        caption: Living room · Long window seat with room to stretch out
         alt: Long window seat with pillows at Clouds Reach
       - image: /images/cabins/clouds-reach/living-room/clouds-reach-living-room-008.jpg
-        caption: Living room
+        caption: Staircase · Up to Bedrooms 2 and 3
         alt: Wooden staircase beside the living room at Clouds Reach
   - name: Kitchen
     images:
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-001.jpg
-        caption: Kitchen
+        caption: Kitchen · Breakfast table for 4
         alt: Kitchen at Clouds Reach with a round breakfast table
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-002.jpg
-        caption: Kitchen
+        caption: Kitchen · Open to the living room, with a big island
         alt: Open kitchen at Clouds Reach with an island and breakfast table
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-003.jpg
-        caption: Kitchen
+        caption: Kitchen · Double wall ovens and a gas cooktop
         alt: Double wall ovens and gas cooktop in the Clouds Reach kitchen
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-004.jpg
-        caption: Kitchen
+        caption: Kitchen · Farmhouse kitchen with a window over the sink
         alt: Kitchen at Clouds Reach with blue-gray cabinets and a window over the sink
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-005.jpg
-        caption: Kitchen
+        caption: Kitchen · Fridge, double ovens, dishwasher and microwave
         alt: Refrigerator, wall ovens and gas cooktop in the Clouds Reach kitchen
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-006.jpg
-        caption: Kitchen
+        caption: Kitchen · Island with the dining area beyond
         alt: Kitchen island at Clouds Reach with the dining area beyond
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-007.jpg
-        caption: Kitchen
+        caption: Kitchen · Lots of cabinet and counter space
         alt: Kitchen island and cabinets at Clouds Reach
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-008.jpg
-        caption: Kitchen
+        caption: Dining room · Long table that seats 8
         alt: Long dining table by the windows at Clouds Reach
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-009.jpg
-        caption: Kitchen
+        caption: Dining room · Room for puzzles, game nights and big dinners
         alt: Dining room at Clouds Reach with a long table and wishbone chairs
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-010.jpg
-        caption: Kitchen
+        caption: Dining room · Seats 8, by the stairs
         alt: Dining table at Clouds Reach looking toward the stairs
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-011.jpg
-        caption: Kitchen
+        caption: Coffee bar · Ground coffee, filters and syrups provided
         alt: Coffee station by the kitchen window at Clouds Reach
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-012.jpg
-        caption: Kitchen
+        caption: Kitchen · Windows all around the island
         alt: Kitchen island at Clouds Reach with windows all around
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-013.jpg
-        caption: Kitchen
+        caption: Kitchen · Wood island for cooking together
         alt: Kitchen at Clouds Reach with a wood island
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-014.jpg
-        caption: Kitchen
+        caption: Coffee bar · Morning coffee with a view of the hills
         alt: Coffee maker on the counter with a view of the hills at Clouds Reach
       - image: /images/cabins/clouds-reach/kitchen/clouds-reach-kitchen-015.jpg
-        caption: Kitchen
+        caption: Kitchen · Gas cooktop and a kettle
         alt: Gas cooktop and kettle in the Clouds Reach kitchen
   - name: Sunroom
     images:
       - image: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-001.jpg
-        caption: Sunroom
+        caption: Three-seasons room · Sofa and wicker chairs, right off the kitchen and
+          living room
         alt: Three-seasons room at Clouds Reach with a sofa and wicker chairs
       - image: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-002.jpg
-        caption: Sunroom
+        caption: Three-seasons room · Hanging daybed for afternoon naps
         alt: Hanging daybed and sofa in the three-seasons room at Clouds Reach
       - image: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-003.jpg
-        caption: Sunroom
+        caption: Three-seasons room · Table for game nights, plus a telescope
         alt: Three-seasons room at Clouds Reach with a table, wicker chairs and a
           telescope
       - image: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-004.jpg
-        caption: Sunroom
+        caption: Three-seasons room · Morning coffee looking out over the lawn
         alt: Table and wicker chairs in the three-seasons room at Clouds Reach
       - image: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-005.jpg
-        caption: Sunroom
+        caption: Three-seasons room · Telescope for big, dark skies
         alt: Telescope and hanging daybed in the three-seasons room at Clouds Reach
       - image: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-006.jpg
-        caption: Sunroom
+        caption: Three-seasons room · Views over the meadow
         alt: Three-seasons room at Clouds Reach with a telescope and a view of the
           meadow
