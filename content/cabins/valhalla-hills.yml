@@ -1,33 +1,43 @@
 name: Valhalla Hills
 shortName: Valhalla Hills
-order: 1
 hidden: false
+order: 1
 isNew: false
-tagline: A place to celebrate
+tagline: A place to retreat
 cardLine: Hilltop estate. Saltwater pool and sauna. Room for 29.
 town: Lancaster
 sleeps: 29
 bedrooms: 11
 beds: 21
-baths: '6'
+baths: "6"
 gamesAndSports: false
 chips:
   - Saltwater pool
   - Hot tub
   - Sauna
   - 2 kitchens
-seoTitle: 'Valhalla Hills: Hocking Hills cabin near Lancaster, Ohio'
-seoDescription: Looking for cabins near Lancaster, Ohio? Valhalla Hills is a hilltop Hocking Hills estate for 29 with a saltwater pool, 8-person hot tub, sauna and 2 kitchens.
-blurb: A hilltop estate with room for 29. Swim in the saltwater pool, soak in the 8-person hot tub, then spread out across 8,000 square feet, 2 kitchens and 11 bedrooms.
+blurb: A hilltop estate with room for 29. Swim in the saltwater pool, soak in
+  the 8-person hot tub, then spread out across 8,000 square feet, 2 kitchens and
+  11 bedrooms.
 aboutHeading: A cabin near Lancaster, Ohio with room for 29
-about: |-
-  Valhalla Hills is a hilltop Hocking Hills cabin near Lancaster, Ohio, about 45 minutes from Columbus and 25 minutes from downtown Logan. It sleeps 29 across 11 bedrooms, with more than 8,000 square feet to share.
+about: >-
+  Valhalla Hills is a hilltop Hocking Hills cabin near Lancaster, Ohio, about 45
+  minutes from Columbus and 25 minutes from downtown Logan. It sleeps 29 across
+  11 bedrooms, with more than 8,000 square feet to share.
 
-  It's built for the big ones: family reunions, multi-generational trips and whole-family weeks. 2 full kitchens keep breakfast for 29 moving, and the kids get their own bunk room.
-aboutMore: |-
-  Outside, the saltwater pool, the 8-person hot tub and the fire pit sit by a huge patio deck, with a propane grill and plenty of seating. Inside there are multiple living areas, a 3-person sauna, a pool table and ping pong.
 
-  8 bedrooms have king beds. A bunk room sleeps 6, a loft has 4 twin beds and a hallway bunk sleeps 2. There's parking for 10 to 14 cars, so everyone can drive in.
+  It's built for the big ones: family reunions, multi-generational trips and
+  whole-family weeks. 2 full kitchens keep breakfast for 29 moving, and the kids
+  get their own bunk room.
+aboutMore: >-
+  Outside, the saltwater pool, the 8-person hot tub and the fire pit sit by a
+  huge patio deck, with a propane grill and plenty of seating. Inside there are
+  multiple living areas, a 3-person sauna, a pool table and ping pong.
+
+
+  8 bedrooms have king beds. A bunk room sleeps 6, a loft has 4 twin beds and a
+  hallway bunk sleeps 2. There's parking for 10 to 14 cars, so everyone can
+  drive in.
 bookingWidget: |-
   <script
     src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
@@ -43,7 +53,8 @@ keyShots:
   - image: /images/cabins/valhalla-hills/entertainment-room-sauna/valhalla-hills-entertainment-room-sauna-008.jpg
     alt: Benches and bucket inside the sauna at Valhalla Hills
   - image: /images/cabins/valhalla-hills/pool/valhalla-hills-pool-002.jpg
-    alt: Aerial view of the pool beside the stone lower level at Valhalla Hills, a cabin near Lancaster, Ohio
+    alt: Aerial view of the pool beside the stone lower level at Valhalla Hills, a
+      cabin near Lancaster, Ohio
   - image: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-001.jpg
     alt: Sunroom with green velvet chairs and a wall of windows at Valhalla Hills
 cardPhotos:
@@ -55,7 +66,8 @@ cardPhotos:
     alt: Great room at Valhalla Hills with a stone fireplace and log beams
 highlights:
   - title: Saltwater pool
-    text: Open May 15 to October 15, with a huge patio deck for everyone who'd rather watch.
+    text: Open May 15 to October 15, with a huge patio deck for everyone who'd
+      rather watch.
     image: /images/cabins/valhalla-hills/pool/valhalla-hills-pool-003.jpg
     alt: Private pool with lounge chairs along the stone wall at Valhalla Hills
   - title: Hot tub for 8
@@ -279,7 +291,8 @@ driveTimes:
     time: 45 min
   - place: Columbus
     time: 45 min
-areaNote: A quiet hilltop outside Lancaster, between Columbus and the Hocking Hills trails.
+areaNote: A quiet hilltop outside Lancaster, between Columbus and the Hocking
+  Hills trails.
 checkOut: 10:00 am
 quietHours: 9:00 pm to 9:00 am outdoors
 cancellation: extended
@@ -291,27 +304,37 @@ goodToKnow:
   - Parking for 10 to 14 cars
 faqs:
   - q: How many people does Valhalla Hills sleep?
-    a: '29 guests across 11 bedrooms: 8 with king beds, a bunk room for 6, a loft with 4 twin beds and a hallway bunk for 2. There are 6 full baths.'
+    a: "29 guests across 11 bedrooms: 8 with king beds, a bunk room for 6, a loft
+      with 4 twin beds and a hallway bunk for 2. There are 6 full baths."
   - q: Is the pool heated?
-    a: No. The saltwater pool is open May 15 to October 15. The 8-person hot tub and the sauna are there all year.
+    a: No. The saltwater pool is open May 15 to October 15. The 8-person hot tub and
+      the sauna are there all year.
   - q: Where is Valhalla Hills?
-    a: On a quiet hilltop outside Lancaster, Ohio, between Columbus and the Hocking Hills. The exact address comes with your booking confirmation.
+    a: On a quiet hilltop outside Lancaster, Ohio, between Columbus and the Hocking
+      Hills. The exact address comes with your booking confirmation.
   - q: How far is Valhalla Hills from the Hocking Hills trails?
-    a: About 40 minutes to Old Man's Cave and Cedar Falls and 45 minutes to Ash Cave. Downtown Logan is 25 minutes away, and Columbus is about 45.
+    a: About 40 minutes to Old Man's Cave and Cedar Falls and 45 minutes to Ash
+      Cave. Downtown Logan is 25 minutes away, and Columbus is about 45.
   - q: Can we host a party or event?
-    a: Valhalla Hills is for overnight groups of up to 29. Parties and events aren't allowed, and outdoor quiet hours run 9:00 pm to 9:00 am with no outdoor speakers.
+    a: Valhalla Hills is for overnight groups of up to 29. Parties and events aren't
+      allowed, and outdoor quiet hours run 9:00 pm to 9:00 am with no outdoor
+      speakers.
   - q: What time are check-in and check-out?
     a: Check-in is 4:00 pm and check-out is 10:00 am.
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 90 days before check-in and 50% up to 60 days before. After that, stays are non-refundable.
+    a: Full refund up to 90 days before check-in and 50% up to 60 days before. After
+      that, stays are non-refundable.
 similar:
   - content/cabins/loch-llyn.yml
   - content/cabins/the-farm-at-nickel-plate.yml
-airbnbRating: '4.93'
+airbnbRating: "4.93"
 airbnbReviews: 105
-permit: ''
+seoTitle: "Valhalla Hills: Hocking Hills cabin near Lancaster, Ohio"
+seoDescription: Looking for cabins near Lancaster, Ohio? Valhalla Hills is a
+  hilltop Hocking Hills estate for 29 with a saltwater pool, 8-person hot tub,
+  sauna and 2 kitchens.
 gallery:
   - name: Pool
     images:
@@ -332,7 +355,8 @@ gallery:
         alt: Hot tub overlooking the pool at Valhalla Hills
       - image: /images/cabins/valhalla-hills/pool/valhalla-hills-pool-006.jpg
         caption: Pool
-        alt: Aerial view of the back of Valhalla Hills, with its wall of windows and the pool
+        alt: Aerial view of the back of Valhalla Hills, with its wall of windows and the
+          pool
   - name: Exterior
     images:
       - image: /images/cabins/valhalla-hills/exterior/valhalla-hills-exterior-001.jpg
@@ -648,7 +672,8 @@ gallery:
         alt: Pool table by the windows at Valhalla Hills
       - image: /images/cabins/valhalla-hills/pool-table-room/valhalla-hills-pool-table-room-006.jpg
         caption: Pool table room
-        alt: Leather sofa, stone fireplace and spiral stair in the pool table room at Valhalla Hills
+        alt: Leather sofa, stone fireplace and spiral stair in the pool table room at
+          Valhalla Hills
       - image: /images/cabins/valhalla-hills/pool-table-room/valhalla-hills-pool-table-room-007.jpg
         caption: Pool table room
         alt: Pool table room at Valhalla Hills with leather seating
