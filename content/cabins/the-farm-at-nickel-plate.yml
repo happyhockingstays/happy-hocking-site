@@ -1,7 +1,7 @@
 name: The Farm at Nickel Plate
 shortName: The Farm
-order: 3
 hidden: false
+order: 3
 isNew: false
 tagline: A place to gather
 cardLine: Sports barn. Game room. Room for 22.
@@ -9,25 +9,35 @@ town: Logan
 sleeps: 22
 bedrooms: 8
 beds: 11
-baths: '5.5'
+baths: "5.5"
 gamesAndSports: true
 chips:
   - Sports barn
   - Game room
   - Pool
   - Hot tub
-seoTitle: 'The Farm at Nickel Plate: cabin with a basketball court'
-seoDescription: The Farm at Nickel Plate is a Hocking Hills cabin with an indoor basketball court in its own sports barn. Logan, Ohio. Sleeps 22, with a pool and hot tub.
-blurb: A hilltop home for 22 with its own sports barn. Play basketball, pickleball or soccer, cool off in the pool, then settle the score in the basement game room.
+blurb: A hilltop home for 22 with its own sports barn. Play basketball,
+  pickleball or soccer, cool off in the pool, then settle the score in the
+  basement game room.
 aboutHeading: A Hocking Hills cabin with an indoor basketball court
-about: |-
-  The Farm at Nickel Plate is a 6,000 square foot Hocking Hills cabin with a basketball court, on a hilltop in Logan, Ohio. It sleeps 22 across 8 bedrooms, 10 minutes from downtown Logan and 20 to 30 minutes from the trails.
+about: >-
+  The Farm at Nickel Plate is a 6,000 square foot Hocking Hills cabin with a
+  basketball court, on a hilltop in Logan, Ohio. It sleeps 22 across 8 bedrooms,
+  10 minutes from downtown Logan and 20 to 30 minutes from the trails.
 
-  It's made for groups that like to stay busy. The indoor court in the sports barn handles basketball, pickleball and soccer in any weather, and the pool and hot tub handle the rest.
-aboutMore: |-
-  Downstairs, the game room has a pool table, air hockey, foosball, ping pong and video games. Outside there's a fire pit with long views, a swing set, a propane grill and a big yard.
 
-  The kitchen has 2 refrigerators, an induction stovetop and room for everyone to help. Families get a crib, a high chair and stair gates, so little ones are covered too.
+  It's made for groups that like to stay busy. The indoor court in the sports
+  barn handles basketball, pickleball and soccer in any weather, and the pool
+  and hot tub handle the rest.
+aboutMore: >-
+  Downstairs, the game room has a pool table, air hockey, foosball, ping pong
+  and video games. Outside there's a fire pit with long views, a swing set, a
+  propane grill and a big yard.
+
+
+  The kitchen has 2 refrigerators, an induction stovetop and room for everyone
+  to help. Families get a crib, a high chair and stair gates, so little ones are
+  covered too.
 bookingWidget: |-
   <script
     src="https://cdn.hsptb.com/direct-booking-widget/widget-loader.prod.js"
@@ -36,28 +46,32 @@ bookingWidget: |-
     data-theme="default">
   </script>
 heroImage: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-002.jpg
-heroAlt: Indoor basketball court and basketballs in the sports barn at The Farm at Nickel Plate
+heroAlt: Indoor basketball court and basketballs in the sports barn at The Farm
+  at Nickel Plate
 keyShots:
   - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-009.jpg
     alt: Pool at The Farm at Nickel Plate seen from the patio table
   - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-001.jpg
     alt: The Farm at Nickel Plate with its pool, pavilion and swing set
   - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-001.jpg
-    alt: Living room at The Farm at Nickel Plate with leather sofas, a fireplace and windows on 3 sides
+    alt: Living room at The Farm at Nickel Plate with leather sofas, a fireplace and
+      windows on 3 sides
   - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-013.jpg
     alt: Aerial view of The Farm at Nickel Plate and the surrounding hills
 cardImage: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-001.jpg
 cardAlt: The Farm at Nickel Plate with its pool, pavilion and swing set
 cardPhotos:
   - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-002.jpg
-    alt: Indoor sport court and basketballs in the sports barn at The Farm at Nickel Plate
+    alt: Indoor sport court and basketballs in the sports barn at The Farm at Nickel
+      Plate
   - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-004.jpg
     alt: Foosball and air hockey tables in the basement game room at The Farm
   - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-002.jpg
     alt: Private pool at The Farm at Nickel Plate with open hilltop views
 highlights:
   - title: Sports barn
-    text: An indoor basketball court that does pickleball and soccer too. Rain can't cancel the game.
+    text: An indoor basketball court that does pickleball and soccer too. Rain can't
+      cancel the game.
     image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-003.jpg
     alt: Indoor sport court in the sports barn at The Farm at Nickel Plate
   - title: Game room
@@ -75,7 +89,8 @@ highlights:
   - title: Fire pit
     text: Adirondack chairs and hilltop views.
     image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-006.jpg
-    alt: Fire pit with Adirondack chairs beside the house at The Farm at Nickel Plate
+    alt: Fire pit with Adirondack chairs beside the house at The Farm at Nickel
+      Plate
   - title: Room for 22
     text: 8 bedrooms, 5.5 baths and a kitchen built for a crowd.
     image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-001.jpg
@@ -262,19 +277,19 @@ driveTimes:
   - place: Ash Cave
     time: 35 min
 areaNote: A hilltop just outside Logan, with shops and restaurants 10 minutes away.
-checkOut: ''
-quietHours: ''
 cancellation: standard
 extraRules:
   - The garage is off-limits
-goodToKnow: []
 faqs:
   - q: What's in the sports barn?
-    a: An indoor basketball court with room for pickleball, soccer and more. It's yours for the whole stay.
+    a: An indoor basketball court with room for pickleball, soccer and more. It's
+      yours for the whole stay.
   - q: How many people does The Farm sleep?
-    a: 22 guests across 8 bedrooms, with 7 king beds, 4 queen beds and a crib. There are 5.5 baths.
+    a: 22 guests across 8 bedrooms, with 7 king beds, 4 queen beds and a crib. There
+      are 5.5 baths.
   - q: Is the pool heated?
-    a: No. The pool is open May 15 to October 15. The hot tub seats 6 and is open all year.
+    a: No. The pool is open May 15 to October 15. The hot tub seats 6 and is open
+      all year.
   - q: How far is The Farm from the Hocking Hills trails?
     a: About 20 to 30 minutes. Downtown Logan is 10 minutes away.
   - q: What time are check-in and check-out?
@@ -282,378 +297,421 @@ faqs:
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After that, stays are non-refundable.
+    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After
+      that, stays are non-refundable.
 similar:
   - content/cabins/pickle-hill.yml
   - content/cabins/loch-llyn.yml
-airbnbRating: '4.93'
+airbnbRating: "4.93"
 airbnbReviews: 46
 permit: Hocking County ID 00868
+seoTitle: "The Farm at Nickel Plate: cabin with a basketball court"
+seoDescription: The Farm at Nickel Plate is a Hocking Hills cabin with an indoor
+  basketball court in its own sports barn. Logan, Ohio. Sleeps 22, with a pool
+  and hot tub.
 gallery:
   - name: Pool
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-001.jpg
-        caption: Pool
+        caption: Aerial view · Pool, hot tub and patio all in one spot
         alt: Top-down view of the pool, hot tub and patio at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-002.jpg
-        caption: Pool
+        caption: Pool · Private pool with open hilltop views
         alt: Private pool at The Farm at Nickel Plate with open hilltop views
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-003.jpg
-        caption: Pool
+        caption: Hot tub · Seats 6, open all year, right by the pool
         alt: Hot tub and pool on the patio at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-004.jpg
-        caption: Pool
+        caption: Hot tub · Seats 6, open all year, right by the pool
         alt: Hot tub beside the house at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-005.jpg
-        caption: Pool
+        caption: Pool · Lounge chairs on the concrete deck
         alt: Lounge chairs by the pool at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-006.jpg
-        caption: Pool
-        alt: Covered pavilion with a dining table and bar by the pool at The Farm at Nickel Plate
+        caption: Pavilion · Covered dining table and bar right by the pool
+        alt: Covered pavilion with a dining table and bar by the pool at The Farm at
+          Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-007.jpg
-        caption: Pool
+        caption: Pavilion · Shade and seating for the whole group
         alt: Poolside pavilion at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-008.jpg
-        caption: Pool
-        alt: Dining table under the pavilion at The Farm at Nickel Plate, with the house behind
+        caption: Pavilion · Dinner outside, steps from the house
+        alt: Dining table under the pavilion at The Farm at Nickel Plate, with the house
+          behind
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-009.jpg
-        caption: Pool
+        caption: Pool · Open May 15 to October 15
         alt: Pool at The Farm at Nickel Plate seen from the patio table
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-010.jpg
-        caption: Pool
+        caption: Pool · Pool and pavilion side by side
         alt: Pool and pavilion at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-011.jpg
-        caption: Pool
+        caption: Pool · Plenty of room to swim and lounge
         alt: The Farm at Nickel Plate and its private pool
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-012.jpg
-        caption: Pool
+        caption: Pool · Sun loungers on the pool deck
         alt: Lounge chairs on the pool deck at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-013.jpg
-        caption: Pool
+        caption: Aerial view · Pool, hot tub and fire pit together
         alt: Aerial view of the pool, hot tub and fire pit at The Farm at Nickel Plate
   - name: Exterior
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-001.jpg
-        caption: Exterior
+        caption: Grounds · Pool, pavilion and swing set
         alt: The Farm at Nickel Plate with its pool, pavilion and swing set
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-002.jpg
-        caption: Exterior
+        caption: Grounds · Fire pit, swings and pool on the hilltop
         alt: Fire pit, swings and pool on the hilltop at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-003.jpg
-        caption: Exterior
+        caption: Front · The Farm from the drive, with the pool out front
         alt: The Farm at Nickel Plate from the drive, with the pool in front
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-004.jpg
-        caption: Exterior
+        caption: Fire pit · Next to the swing set
         alt: Fire pit and swing set at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-005.jpg
-        caption: Exterior
+        caption: Swing set · Room for the kids to play
         alt: Swing set and house at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-006.jpg
-        caption: Exterior
-        alt: Fire pit with Adirondack chairs beside the house at The Farm at Nickel Plate
+        caption: Fire pit · Adirondack chairs beside the house
+        alt: Fire pit with Adirondack chairs beside the house at The Farm at Nickel
+          Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-007.jpg
-        caption: Exterior
+        caption: Fire pit · Benches and chairs for a crowd, with long hilltop views
         alt: Fire pit with benches and Adirondack chairs at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-008.jpg
-        caption: Exterior
+        caption: Grounds · Hilltop setting with wooded hills beyond
         alt: The Farm at Nickel Plate on its hilltop, with wooded hills beyond
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-009.jpg
-        caption: Exterior
+        caption: Grounds · Pool, fire pit and the sports barn up the hill
         alt: Pool, fire pit and sports barn at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-010.jpg
-        caption: Exterior
+        caption: Grill · Propane grill, propane included
         alt: Propane grill and patio seating at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-011.jpg
-        caption: Exterior
+        caption: Grounds · A big yard to spread out
         alt: The Farm at Nickel Plate seen across the lawn
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-012.jpg
-        caption: Exterior
+        caption: Aerial view · The house and sports barn
         alt: Aerial view of the house and sports barn at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-013.jpg
-        caption: Exterior
+        caption: Aerial view · Hilltop views in every direction
         alt: Aerial view of The Farm at Nickel Plate and the surrounding hills
   - name: Bedrooms
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-1-001.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath with a soaking tub, walk-in closet,
+          main floor with no stairs
         alt: King bed in the main-floor primary suite at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-1-002.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath with a soaking tub, walk-in closet,
+          main floor with no stairs
         alt: Primary suite at The Farm with a king bed
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-1-003.jpg
-        caption: Bedroom 1 · King
+        caption: Bedroom 1 · King bed, ensuite bath with a soaking tub, walk-in closet,
+          main floor with no stairs
         alt: King bed and dresser in the primary suite at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-2-001.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, main floor near the kitchen, half bath across the
+          hall
         alt: King bed in Bedroom 2 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-2-002.jpg
-        caption: Bedroom 2 · King
+        caption: Bedroom 2 · King bed, main floor near the kitchen, half bath across the
+          hall
         alt: Bedroom 2 at The Farm with a king bed and corner windows
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-3-001.jpg
-        caption: Bedroom 3 · King and crib
+        caption: Bedroom 3 · King bed and a crib, ensuite bath, upstairs
         alt: King bed in Bedroom 3 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-3-002.jpg
-        caption: Bedroom 3 · King and crib
+        caption: Bedroom 3 · King bed and a crib, ensuite bath, upstairs
         alt: Bedroom 3 at The Farm with a king bed and ensuite bath
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-3-003.jpg
-        caption: Bedroom 3 · King and crib
+        caption: Bedroom 3 · King bed and a crib, ensuite bath, upstairs
         alt: King bed and crib in Bedroom 3 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-3-004.jpg
-        caption: Bedroom 3 · King and crib
+        caption: Bedroom 3 · King bed and a crib, ensuite bath, upstairs
         alt: Crib in Bedroom 3 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-4-001.jpg
-        caption: Bedroom 4 · 2 queens
+        caption: Bedroom 4 · 2 queen beds, sleeps 4, upstairs, connects to the bath
+          shared with Bedrooms 5 and 6
         alt: 2 queen beds in Bedroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-4-002.jpg
-        caption: Bedroom 4 · 2 queens
+        caption: Bedroom 4 · 2 queen beds, sleeps 4, upstairs, connects to the bath
+          shared with Bedrooms 5 and 6
         alt: Bedroom 4 at The Farm with 2 queen beds
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-4-003.jpg
-        caption: Bedroom 4 · 2 queens
+        caption: Bedroom 4 · 2 queen beds, sleeps 4, upstairs, connects to the bath
+          shared with Bedrooms 5 and 6
         alt: 2 queen beds side by side in Bedroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-5-001.jpg
-        caption: Bedroom 5 · 2 queens
+        caption: Bedroom 5 · 2 queen beds and a TV, sleeps 4, upstairs, shares the
+          hallway bath with Bedrooms 4 and 6
         alt: 2 queen beds in Bedroom 5 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-5-002.jpg
-        caption: Bedroom 5 · 2 queens
+        caption: Bedroom 5 · 2 queen beds and a TV, sleeps 4, upstairs, shares the
+          hallway bath with Bedrooms 4 and 6
         alt: Bedroom 5 at The Farm with 2 queen beds
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-6-001.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, upstairs, shares the hallway bath with Bedrooms 4
+          and 5
         alt: King bed in Bedroom 6 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-6-002.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, upstairs, shares the hallway bath with Bedrooms 4
+          and 5
         alt: Bedroom 6 at The Farm with a king bed
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-6-003.jpg
-        caption: Bedroom 6 · King
+        caption: Bedroom 6 · King bed, upstairs, shares the hallway bath with Bedrooms 4
+          and 5
         alt: King bed with a metal frame in Bedroom 6 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-7-001.jpg
-        caption: Bedroom 7 · 2 kings
+        caption: Bedroom 7 · 2 king beds, sleeps 4, upstairs, ensuite bath
         alt: 2 king beds in Bedroom 7 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-7-002.jpg
-        caption: Bedroom 7 · 2 kings
+        caption: Bedroom 7 · 2 king beds, sleeps 4, upstairs, ensuite bath
         alt: Bedroom 7 at The Farm with 2 king beds under a sloped ceiling
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-8-001.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, basement, full bath across the hall
         alt: King bed in the basement Bedroom 8 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-8-002.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, basement, full bath across the hall
         alt: Bedroom 8 at The Farm with a king bed and dresser
       - image: /images/cabins/the-farm-at-nickel-plate/bedrooms/the-farm-at-nickel-plate-bedroom-8-003.jpg
-        caption: Bedroom 8 · King
+        caption: Bedroom 8 · King bed, basement, full bath across the hall
         alt: King bed with wall sconces in Bedroom 8 at The Farm
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-1-001.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower and double vanity, ensuite to
+          Bedroom 1
         alt: Soaking tub and double vanity in Bathroom 1 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-1-002.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower and double vanity, ensuite to
+          Bedroom 1
         alt: Walk-in shower in Bathroom 1 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-1-003.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower and double vanity, ensuite to
+          Bedroom 1
         alt: Double vanity in Bathroom 1 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-1-004.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower and double vanity, ensuite to
+          Bedroom 1
         alt: Freestanding soaking tub in Bathroom 1 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-1-005.jpg
-        caption: Bathroom 1
+        caption: Bathroom 1 · Soaking tub, walk-in shower and double vanity, ensuite to
+          Bedroom 1
         alt: Soaking tub in Bathroom 1 at The Farm, from the doorway
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-2-001.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 3
         alt: Glass walk-in shower in Bathroom 2 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-2-002.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 3
         alt: Double vanity in Bathroom 2 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-2-003.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 3
         alt: Tiled shower with a glass door in Bathroom 2 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-2-004.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 3
         alt: Vanity and mirror in Bathroom 2 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-2-005.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 3
         alt: Double sinks with brass faucets in Bathroom 2 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-2-008.jpg
-        caption: Bathroom 2
+        caption: Bathroom 2 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 3
         alt: Bathroom 2 at The Farm with a double vanity
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-3-001.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · Upstairs, tub and shower, shared by Bedrooms 4, 5 and 6
         alt: Bathroom 3 at The Farm with a vanity and round mirror
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-3-002.jpg
-        caption: Bathroom 3
+        caption: Bathroom 3 · Upstairs, tub and shower, shared by Bedrooms 4, 5 and 6
         alt: Tub shower in Bathroom 3 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-001.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Bathroom 4 at The Farm with a double vanity and arched mirrors
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-002.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Walk-in shower with a black-framed glass wall in Bathroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-003.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Double vanity in Bathroom 4 at The Farm, from the shower
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-004.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Sinks with brass faucets and the walk-in shower in Bathroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-005.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Double vanity in Bathroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-006.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Arched mirrors over the double vanity in Bathroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-4-007.jpg
-        caption: Bathroom 4
+        caption: Bathroom 4 · Upstairs, walk-in shower and double vanity, ensuite to
+          Bedroom 7
         alt: Arched mirror and sink in Bathroom 4 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-5-001.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Basement, walk-in shower, across the hall from Bedroom 8
         alt: Bathroom 5 at The Farm with a navy vanity and round mirror
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-5-002.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Basement, walk-in shower, across the hall from Bedroom 8
         alt: Walk-in shower with patterned tile in Bathroom 5 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-5-003.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Basement, walk-in shower, across the hall from Bedroom 8
         alt: Navy vanity and round mirror in Bathroom 5 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-5-004.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Basement, walk-in shower, across the hall from Bedroom 8
         alt: Bathroom 5 at The Farm, from the doorway
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-bathroom-5-005.jpg
-        caption: Bathroom 5
+        caption: Bathroom 5 · Basement, walk-in shower, across the hall from Bedroom 8
         alt: Vanity and patterned-tile shower in Bathroom 5 at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-half-bath-001.jpg
-        caption: Half bath
+        caption: Half bath · Main floor, near the kitchen and Bedroom 2
         alt: Half bath at The Farm with a floating vanity and round mirror
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-half-bath-002.jpg
-        caption: Half bath
+        caption: Half bath · Main floor, near the kitchen and Bedroom 2
         alt: Half bath at The Farm, from the hall
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-laundry-001.jpg
-        caption: Laundry
+        caption: Laundry · Washer, dryer and utility sink, detergent provided
         alt: Laundry room at The Farm with a washer, dryer and utility sink
       - image: /images/cabins/the-farm-at-nickel-plate/bathrooms-laundry/the-farm-at-nickel-plate-laundry-002.jpg
-        caption: Laundry
+        caption: Laundry · Extra full-size fridge for drinks and groceries
         alt: Laundry room and extra refrigerator at The Farm
   - name: Living room
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-001.jpg
-        caption: Living room
-        alt: Living room at The Farm at Nickel Plate with leather sofas, a fireplace and windows on 3 sides
+        caption: Living room · Windows on 3 sides, looking out at the pool
+        alt: Living room at The Farm at Nickel Plate with leather sofas, a fireplace and
+          windows on 3 sides
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-002.jpg
-        caption: Living room
+        caption: Living room · Leather sofas around the fireplace
         alt: Leather sofas around the fireplace in the living room at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-003.jpg
-        caption: Living room
+        caption: Living room · Main floor, with a door out to the pool and hot tub
         alt: Living room at The Farm with ceiling fans and a wall of windows
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-004.jpg
-        caption: Living room
+        caption: Living room · Open to the kitchen and dining room
         alt: Open living room at The Farm looking toward the kitchen
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-005.jpg
-        caption: Living room
+        caption: Living room · Seating for the whole group
         alt: Sofas and armchairs in the living room at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-006.jpg
-        caption: Living room
+        caption: Living room · Armchairs by the window
         alt: Armchairs by the window at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-007.jpg
-        caption: Living room
+        caption: Living room · Leather armchairs by the fireplace
         alt: Leather armchairs by the fireplace at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-008.jpg
-        caption: Living room
+        caption: Living room · A sunny corner for morning coffee
         alt: Sunny seating corner in the living room at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-009.jpg
-        caption: Living room
+        caption: Living room · Chess and games by the window
         alt: Chess set by the window at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/living-room/the-farm-at-nickel-plate-living-room-010.jpg
-        caption: Living room
+        caption: Living room · Stone fireplace
         alt: Stone fireplace in the living room at The Farm
   - name: Kitchen
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-001.jpg
-        caption: Kitchen
+        caption: Kitchen · Long island with bar stools, seats 6
         alt: Kitchen at The Farm at Nickel Plate with a long island and bar stools
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-002.jpg
-        caption: Kitchen
+        caption: Kitchen · Open kitchen under wood beams, with the dining table beyond
         alt: Open kitchen at The Farm with wood beams and a dining table beyond
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-003.jpg
-        caption: Kitchen
+        caption: Kitchen · Double wall ovens
         alt: Kitchen at The Farm with double wall ovens and wood cabinets
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-004.jpg
-        caption: Kitchen
+        caption: Kitchen · Cooktop and wall ovens
         alt: Cooktop and wall ovens in the kitchen at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-005.jpg
-        caption: Kitchen
+        caption: Kitchen · Dishwasher, microwave and ice maker
         alt: Kitchen at The Farm with stainless appliances and wood cabinets
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-006.jpg
-        caption: Kitchen
+        caption: Kitchen · Lots of counter space
         alt: Kitchen counters and refrigerator at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-007.jpg
-        caption: Kitchen
+        caption: Pantry · Crock pot, griddle and plenty of space
         alt: Pantry shelves in the kitchen at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-008.jpg
-        caption: Kitchen
+        caption: Kitchen · Island seating for 6
         alt: Kitchen island with bar stools at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-009.jpg
-        caption: Kitchen
+        caption: Dining room · Big table that seats 10, by the windows
         alt: Dining table by the windows at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-010.jpg
-        caption: Kitchen
+        caption: Dining room · Seats 10, beside a stone accent wall
         alt: Dining table beside a stone accent wall at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/kitchen/the-farm-at-nickel-plate-kitchen-011.jpg
-        caption: Kitchen
+        caption: Dining room · Room for 21 between the 2 tables and the island
         alt: Dining table under a chandelier at The Farm
   - name: Sport court
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-001.jpg
-        caption: Sports barn
+        caption: Sports barn · Up the hill from the house
         alt: Sports barn at The Farm at Nickel Plate from the lawn
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-002.jpg
-        caption: Sports barn
-        alt: Indoor sport court and basketballs in the sports barn at The Farm at Nickel Plate
+        caption: Sports barn · Indoor court, all equipment included
+        alt: Indoor sport court and basketballs in the sports barn at The Farm at Nickel
+          Plate
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-003.jpg
-        caption: Sports barn
+        caption: Sports barn · Basketball and a full-size pickleball court, rain or
+          shine
         alt: Indoor sport court in the sports barn at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-004.jpg
-        caption: Sports barn
+        caption: Sports barn · Net up for pickleball
         alt: Sport court with a net inside the sports barn at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-005.jpg
-        caption: Sports barn
+        caption: Sports barn · Big door opens up on nice days
         alt: Sports barn at The Farm at Nickel Plate with the big door open
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-006.jpg
-        caption: Sports barn
+        caption: Sports barn · Pop-up soccer goals
         alt: Soccer goals on the indoor court at The Farm at Nickel Plate
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-007.jpg
-        caption: Sports barn
+        caption: Sports barn · Pickleball paddles and balls provided
         alt: Pickleball paddles and balls in the sports barn at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-008.jpg
-        caption: Sports barn
+        caption: Sports barn · Seating between games
         alt: Table and chairs inside the sports barn at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-009.jpg
-        caption: Sports barn
+        caption: Sports barn · Ping pong table
         alt: Ping pong table in the sports barn at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-010.jpg
-        caption: Sports barn
+        caption: Sports barn porch · Hanging egg chairs
         alt: Hanging egg chairs on the sports barn porch at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-011.jpg
-        caption: Sports barn
+        caption: Sports barn porch · View back to the house
         alt: View of the house from the sports barn porch at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-012.jpg
-        caption: Sports barn
+        caption: Sports barn · Covered porch for relaxing after a game
         alt: Sports barn at The Farm at Nickel Plate with its covered porch
   - name: Basement game room
     images:
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-001.jpg
-        caption: Basement game room
-        alt: Basement game room at The Farm at Nickel Plate with a game table and bar seating
+        caption: Game room · Basement, with a game table and bar seating
+        alt: Basement game room at The Farm at Nickel Plate with a game table and bar
+          seating
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-002.jpg
-        caption: Basement game room
+        caption: Game room · Recliners for movie night
         alt: Recliners in the basement lounge at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-003.jpg
-        caption: Basement game room
+        caption: Game room · Bar counter with 2 TVs
         alt: Bar counter with 2 TVs in the basement game room at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-004.jpg
-        caption: Basement game room
+        caption: Game room · Foosball and air hockey
         alt: Foosball and air hockey tables in the basement game room at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-005.jpg
-        caption: Basement game room
+        caption: Game room · Recliners and a huge TV
         alt: Basement lounge at The Farm with recliners and a big TV
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-006.jpg
-        caption: Basement game room
+        caption: Game room · Dartboard
         alt: Dartboard by the stairs in the basement game room at The Farm
       - image: /images/cabins/the-farm-at-nickel-plate/basement-game-room/the-farm-at-nickel-plate-basement-game-room-007.jpg
-        caption: Basement game room
+        caption: Game room · Room for kids and adults to compete
         alt: Basement game room at The Farm with a game table and the lounge beyond
