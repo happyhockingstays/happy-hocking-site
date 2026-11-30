@@ -1,24 +1,43 @@
 ---
-title: 'Summer weekend getaways: pool season in the Hocking Hills'
-seoTitle: Summer weekend getaways in Ohio's Hocking Hills
+title: "Summer weekend getaways: pool season in the Hocking Hills"
 draft: false
-description: Summer weekend getaways in the Hocking Hills mean a private pool, shady trails and long nights at the fire pit. What to do, where to stay and when to book.
+description: >-
+  Summer weekend getaways in the Hocking Hills mean a private pool, shady trails
+  and long nights at the fire pit. What to do, where to stay and when to book.
 date: 2026-02-13
-updated: 2026-11-12
 category: Seasonal guides
 cover: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-003.jpg
-coverAlt: Heated pool and loungers behind Rickenbacker Ridge, a favorite for summer weekend getaways
+coverAlt: >-
+  Heated pool and loungers behind Rickenbacker Ridge, a favorite for summer
+  weekend getaways
+seoTitle: Summer weekend getaways in Ohio's Hocking Hills
+updated: 2026-11-12
 faqs:
   - q: When are the cabin pools open?
-    a: Every one of our cabins has a private pool. Most are open May 15 to October 15, so every summer weekend is pool season. The saltwater pool at Clouds Reach opens earliest and closes latest, April 15 to November 30. The hot tubs are open all year, for the cooler nights.
+    a: >-
+      Every one of our cabins has a private pool. Most are open May 15 to
+      October 15, so every summer weekend is pool season. The saltwater pool at
+      Clouds Reach opens earliest and closes latest, April 15 to November 30.
+      The hot tubs are open all year, for the cooler nights.
   - q: Are any of the pools heated?
-    a: 2 are. The saltwater pool at Clouds Reach is heated to about 85°F and open April 15 to November 30. The pool at Rickenbacker Ridge is heated to about 80°F and open May 15 to October 15. The other pools aren't heated.
+    a: >-
+      2 are. The saltwater pool at Clouds Reach is heated to about 88°F and open
+      April 15 to November 30. The pool at Rickenbacker Ridge is heated to about
+      82°F and open May 15 to October 15. The other pools aren't heated.
   - q: What is there to do in the Hocking Hills in summer?
-    a: Hike the shaded gorges at Old Man's Cave, Cedar Falls and Ash Cave, paddle the Hocking River, zipline through the canopy or rent a boat on Lake Logan. Downtown Logan has shops, ice cream and a Saturday farmers market. Then come back for the pool, the grill and the fire pit.
+    a: >-
+      Hike the shaded gorges at Old Man's Cave, Cedar Falls and Ash Cave, paddle
+      the Hocking River, zipline through the canopy or rent a boat on Lake
+      Logan. Downtown Logan has shops, ice cream and a Saturday farmers market.
+      Then come back for the pool, the grill and the fire pit.
   - q: How far ahead should I book a summer weekend?
-    a: Memorial Day, Fourth of July and Labor Day weekends book up months in advance, and our larger cabins fill fastest in summer because it's peak family travel season. If you have your eye on a holiday weekend, book as soon as your dates are set. Every stay is 2 nights at least, and holidays may need 3.
+    a: >-
+      Memorial Day, Fourth of July and Labor Day weekends book up months in
+      advance, and our larger cabins fill fastest in summer because it's peak
+      family travel season. If you have your eye on a holiday weekend, book as
+      soon as your dates are set. Every stay is 2 nights at least, and holidays
+      may need 3.
 ---
-
 Summer weekend getaways in the Hocking Hills are pure magic. The forest canopy shades the trails, the caves stay cool on the hottest days and the evenings stretch out long and warm around the fire pit. Best of all, every one of our cabins has its own pool. Planning a family reunion, a weekend with friends or a trip with the kids? Our cabins make a great home base for your warm-weather trip.
 
 ## Why summer weekend getaways belong in the Hocking Hills
@@ -46,7 +65,7 @@ For a longer list, our guide to [things to do in Hocking Hills for adults](/blog
 
 Skip the hotel. A cabin gives you space to spread out, private amenities and the freedom to set your own schedule. Here's what guests love most about summer stays:
 
-- **Your own pool.** These are all [cabins with private pools](/hocking-hills-cabins-with-pool), open May 15 to October 15. At [Clouds Reach](/cabins/clouds-reach) it's heated and open April 15 to November 30, and at [Rickenbacker Ridge](/cabins/rickenbacker-ridge) it's heated to about 80°F
+- **Your own pool.** These are all [cabins with private pools](/hocking-hills-cabins-with-pool), open May 15 to October 15. At [Clouds Reach](/cabins/clouds-reach) it's heated and open April 15 to November 30, and at [Rickenbacker Ridge](/cabins/rickenbacker-ridge) it's heated to about 82°F
 - **Outdoor spaces.** Decks, fire pits and outdoor seating for long summer evenings. Grill dinner while the sun sets over the hills, then gather around the fire as the stars come out
 - **Room to play.** [Pickle Hill](/cabins/pickle-hill) has a regulation pickleball court in its own barn, and [The Farm at Nickel Plate](/cabins/the-farm-at-nickel-plate) has a sports barn for basketball, pickleball and soccer. See our [pickleball getaways](/blog/pickleball-getaways) guide for more
 - **Comfortable interiors.** After a full day exploring, come home to air conditioning, a full kitchen and a comfy bed. No camping gear required
