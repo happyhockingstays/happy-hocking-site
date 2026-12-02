@@ -169,14 +169,14 @@ export function CoHostingPage() {
       {p.testimonials.length ? (
         <section className="section sec-cream sec-line">
           <div className="container-x">
-            <h2 className="h-section" data-reveal>
+            <h2 className="h-section text-center" data-reveal>
               Happy owners, happy homes
             </h2>
-            {/* One testimonial gets a wide card of its own; more sit side by side */}
-            <ul className={`shadow-rotate mt-8 grid gap-6 ${p.testimonials.length === 1 ? 'max-w-3xl' : p.testimonials.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3'}`}>
+            {/* Centered (Cole, Dec 2). One testimonial gets a wide centered card of its own; more sit side by side */}
+            <ul className={`shadow-rotate mt-8 grid gap-6 ${p.testimonials.length === 1 ? 'mx-auto max-w-3xl text-center' : p.testimonials.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3'}`}>
               {p.testimonials.map((t) => (
                 <li key={t.quote} data-reveal>
-                  <figure className={`card flex h-full flex-col ${p.testimonials.length === 1 ? 'p-7 md:p-9' : 'p-6'}`}>
+                  <figure className={`card flex h-full flex-col ${p.testimonials.length === 1 ? 'items-center p-7 md:p-9' : 'p-6'}`}>
                     <Sparkle className="h-6 w-6 text-mustard" />
                     <blockquote className={`mt-3 flex-1 font-medium ${p.testimonials.length === 1 ? 'text-xl leading-normal' : 'text-lg leading-snug'}`}>“{t.quote}”</blockquote>
                     <figcaption className="meta mt-4 font-extrabold">{[t.name, t.home].filter(Boolean).join(' · ')}</figcaption>
