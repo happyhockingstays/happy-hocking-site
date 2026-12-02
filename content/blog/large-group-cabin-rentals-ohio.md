@@ -1,24 +1,46 @@
 ---
-title: 'Large group cabin rentals in Ohio: how to choose yours'
-seoTitle: Large group cabin rentals in Ohio | Happy Hocking Stays
+title: "Large group cabin rentals in Ohio: how to choose yours"
 draft: false
-description: Large group cabin rentals in Ohio, matched to your crew. How to choose a cabin for 10 to 29 in the Hocking Hills, from bedrooms and kitchens to things to do.
+description: >-
+  Large group cabin rentals in Ohio, matched to your crew. How to choose a cabin
+  for 10 to 29 in the Hocking Hills, from bedrooms and kitchens to things to do.
 date: 2026-07-29
-updated: 2026-11-12
 category: Cabin guides
 cover: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-013.jpg
-coverAlt: Aerial view of The Farm at Nickel Plate, one of our large group cabin rentals in Ohio
+coverAlt: >-
+  Aerial view of The Farm at Nickel Plate, one of our large group cabin rentals
+  in Ohio
+seoTitle: Large group cabin rentals in Ohio | Happy Hocking Stays
+updated: 2026-11-12
 faqs:
   - q: Are there cabins that sleep 30 in Ohio?
-    a: Our largest cabins, Loch Llyn and Valhalla Hills, sleep 29 each. Loch Llyn has 10 bedrooms on 130 acres with a private lake, and Valhalla Hills has 11 bedrooms on a hilltop near Lancaster. Both have 2 full kitchens and parking for 10 or more cars. Every cabin has a maximum guest count, so tell us your number and we'll point you to the right fit.
+    a: >-
+      Our largest cabins, Loch Llyn and Valhalla Hills, sleep 29 each. Loch Llyn
+      has 10 bedrooms on 130 acres with a private lake, and Valhalla Hills has
+      11 bedrooms on a hilltop near Lancaster. Both have 2 full kitchens and
+      parking for 10 or more cars. Every cabin has a maximum guest count, so
+      tell us your number and we'll point you to the right fit.
   - q: How far ahead should a large group book?
-    a: As early as your dates are set. Our biggest cabins book first because large groups plan ahead, and summer, fall and holiday weekends fill months out. Every stay is 2 nights at least, and holidays may need 3. Valhalla Hills and Loch Llyn offer a full refund up to 90 days before check-in, which gives a big group time to firm up plans.
+    a: >-
+      As early as your dates are set. Our biggest cabins book first because
+      large groups plan ahead, and summer, fall and holiday weekends fill months
+      out. Every stay is 2 nights at least, and holidays may need 3. Valhalla
+      Hills and Loch Llyn offer a full refund up to 90 days before check-in,
+      which gives a big group time to firm up plans.
   - q: Can we host a party or event at the cabin?
-    a: No. Our cabins are for overnight groups, and parties and events aren't allowed at any of them. Each cabin has a maximum guest count and quiet hours, usually starting at 10:00 pm. At Valhalla Hills, outdoor quiet hours run 9:00 pm to 9:00 am. The full house rules are on each cabin's page.
+    a: >-
+      No. Our cabins are for overnight groups, and parties and events aren't
+      allowed at any of them. Each cabin has a maximum guest count and quiet
+      hours, usually starting at 10:00 pm. At Valhalla Hills, outdoor quiet
+      hours run 9:00 pm to 9:00 am. The full house rules are on each cabin's
+      page.
   - q: What makes a good cabin for a large group?
-    a: Enough beds for everyone without anyone on the floor, enough bathrooms for the morning rush, a kitchen and table that can feed the whole crew, parking for every car and things to do on site. Look for gathering spaces plus quiet corners, so people can be together and still find a break.
+    a: >-
+      Enough beds for everyone without anyone on the floor, enough bathrooms for
+      the morning rush, a kitchen and table that can feed the whole crew,
+      parking for every car and things to do on site. Look for gathering spaces
+      plus quiet corners, so people can be together and still find a break.
 ---
-
 Large group cabin rentals in Ohio come down to one feeling. You step out of the cabin and the world goes quiet. You're surrounded by nature, with the sounds of it all around you. And the people you love are all under one roof. It recharges you and leaves you feeling connected to something bigger. That feeling is why people come to the Hocking Hills, and it's why we fell in love with this place too.
 
 The hard part isn't deciding whether to come. It's choosing where to stay when your group is 10, 20 or close to 30 people and you only get this weekend once. We're a small family-owned business, and matching big groups to the right cabin is our favorite part of what we do. So here's how we'd help you choose, the same way we would if you called us today.
@@ -78,7 +100,7 @@ Planning a reunion? Our step-by-step guide on [how to plan a family reunion](/bl
 
 ## Why book direct with us
 
-When you book directly with us, you get us: real communication with a real person who can answer your questions, help you decide and make sure the cabin truly fits your group. That one-on-one relationship is what we're proudest of, and it's what lets us take care of the details before you think to ask. And there are no booking-site fees added on top.
+When you book directly with us, you get us: clear, honest communication with a local team that can answer your questions, help you decide and make sure the cabin truly fits your group. That relationship is what we're proudest of, and it's what lets us take care of the details before you think to ask. And there are no booking-site fees added on top.
 
 ## Ready to find yours?
 
