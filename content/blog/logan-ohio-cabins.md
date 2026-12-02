@@ -33,12 +33,12 @@ faqs:
       minutes from Old Man's Cave and closer to town.
   - q: Do the cabins in Logan have pools?
     a: >-
-      Yes. Every one of our cabins in Logan, Ohio has a private pool and a hot
-      tub. Most pools are open May 15 to October 15. The saltwater pool at
-      Clouds Reach is heated to about 88°F and stays open from April 15 to
-      November 30. The hot tubs are open all year.
+      Most do, and all of them have a private hot tub. Most pools are open May
+      15 to October 15. The saltwater pool at Clouds Reach is heated to about
+      88°F and stays open from April 15 to November 30. The hot tubs are open
+      all year.
 ---
-Logan, Ohio cabins give you the best of both sides of a Hocking Hills trip: the trails and waterfalls are a short drive one way, and groceries, coffee and dinner are a short drive the other. Our cabins here sleep 8 to 29, each with a private pool and a hot tub, and they're 5 to 20 minutes from downtown.
+Logan, Ohio cabins give you the best of both sides of a Hocking Hills trip: the trails and waterfalls are a short drive one way, and groceries, coffee and dinner are a short drive the other. Our cabins here sleep 8 to 29, each with a private hot tub and most with a private pool, and they're 5 to 20 minutes from downtown.
 
 Logan is the town at the center of the Hocking Hills, about an hour southeast of Columbus on US-33. If it's your first visit, it's the easiest place to base yourself.
 
@@ -47,7 +47,7 @@ Logan is the town at the center of the Hocking Hills, about an hour southeast of
 Here are our cabins in Logan, Ohio, with the drive times that matter most.
 
 | Cabin | Sleeps | Downtown Logan | Lake Logan | Old Man's Cave |
-| --- | --- | --- | --- | --- |
+| ------------------------------------------------------------ | ------ | -------------- | ---------- | -------------- |
 | [Pickle Hill](/cabins/pickle-hill) | 10 | 5 min | 15 min | 25 min |
 | [The Farm at Nickel Plate](/cabins/the-farm-at-nickel-plate) | 22 | 10 min | 20 min | 30 min |
 | [Clouds Reach](/cabins/clouds-reach) | 16 | 15 min | 15 min | 30 min |
