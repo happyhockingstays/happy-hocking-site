@@ -1,20 +1,23 @@
 hero:
   eyebrow: Hocking Hills, Ohio
-  lead: Private cabins in Hocking Hills with pools, hot tubs and room for your
-    whole crew
+  lead: >-
+    Private cabins in Hocking Hills with pools, hot tubs and room for your whole
+    crew
   image: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-013.jpg
   alt: Aerial view of The Farm at Nickel Plate, one of our cabins in Hocking Hills
   video: /video/hero-desktop.mp4
   videoPhone: /video/hero-phone.mp4
 cabins:
   eyebrow: Our cabins
-  intro: Our Hocking Hills cabins run from a cozy A-frame for 6 to a lake estate
-    for 29, each with a private pool and hot tub. Pick the one that fits your
-    crew.
+  intro: >-
+    Our Hocking Hills cabins run from a cozy A-frame for 6 to a lake estate for
+    29, each with a private hot tub and most with a private pool. Pick the one
+    that fits your crew.
 story:
   eyebrow: Meet your hosts
   heading: The crew behind your stay
-  text: We’re a small local team, and we look after every cabin ourselves. You’ll
+  text: >-
+    We’re a small local team, and we look after every cabin ourselves. You’ll
     arrive to a spotless home, get quick answers, and always reach a real
     person.
   linkLabel: Meet the team
@@ -25,9 +28,9 @@ reviews:
 cohost:
   eyebrow: Co-hosting for homeowners
   heading: Own a Hocking Hills vacation home? We’ll run it.
-  text: "We manage your vacation home from start to finish: listing, pricing,
-    guest messaging, cleaning and maintenance. You keep the listing and the
-    income."
+  text: >-
+    We manage your vacation home from start to finish: listing, pricing, guest
+    messaging, cleaning and maintenance. You keep the listing and the income.
   points:
     - Cleaning, guest support and maintenance, handled
     - Your listing stays in your name
@@ -38,7 +41,8 @@ cohost:
 area:
   eyebrow: The Hocking Hills
   heading: Trails by day, hot tub by night
-  text: Most of our cabins are 20 to 30 minutes from Old Man’s Cave, Ash Cave and
+  text: >-
+    Most of our cabins are 20 to 30 minutes from Old Man’s Cave, Ash Cave and
     Cedar Falls, so you can hike all day and be back at your hot tub by sunset.
   linkLabel: Read the area guides
   image: /images/cabins/loch-llyn/lake/loch-llyn-lake-004.jpg
@@ -48,5 +52,6 @@ faqs:
   heading: Good to know
 closing:
   heading: Find your happy place
-  text: Choose your cabin, pick your dates and book direct. Same cabins, no
+  text: >-
+    Choose your cabin, pick your dates and book direct. Same cabins, no
     booking-site fees, and a team that answers fast.
