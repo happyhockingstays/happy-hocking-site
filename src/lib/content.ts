@@ -30,8 +30,16 @@ export async function loadCabin(slug: string): Promise<Cabin | undefined> {
   return load ? (await load()).default : undefined
 }
 
-/** Group pages and filters: 13 or more guests is a large group (per the questionnaire). */
-export const isLargeGroup = (c: CabinSummary) => c.sleeps >= 13
+/**
+ * Group-size filters on the Cabins page (Natalie, Dec 2): medium groups are 13 to 19 guests,
+ * large groups 20 or more. Everything under 13 is couples and small groups.
+ */
+export const MEDIUM_GROUP = 13
+export const LARGE_GROUP = 20
+export type GroupSize = 'small' | 'medium' | 'large'
+export const groupSize = (c: CabinSummary): GroupSize => (c.sleeps >= LARGE_GROUP ? 'large' : c.sleeps >= MEDIUM_GROUP ? 'medium' : 'small')
+/** A cabin has a pool when it has a pool season. Leave the season empty for a cabin without a pool. */
+export const hasPool = (c: CabinSummary) => Boolean(c.poolSeason)
 
 export const telHref = (phone: string) => `tel:+1${phone.replace(/\D/g, '')}`
 
