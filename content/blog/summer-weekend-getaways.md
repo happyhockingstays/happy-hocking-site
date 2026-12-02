@@ -15,10 +15,11 @@ updated: 2026-11-12
 faqs:
   - q: When are the cabin pools open?
     a: >-
-      Every one of our cabins has a private pool. Most are open May 15 to
-      October 15, so every summer weekend is pool season. The saltwater pool at
-      Clouds Reach opens earliest and closes latest, April 15 to November 30.
-      The hot tubs are open all year, for the cooler nights.
+      Most of our cabins have a private pool, and all have a private hot tub.
+      Most pools are open May 15 to October 15, so every summer weekend is pool
+      season. The saltwater pool at Clouds Reach opens earliest and closes
+      latest, April 15 to November 30. The hot tubs are open all year, for the
+      cooler nights.
   - q: Are any of the pools heated?
     a: >-
       2 are. The saltwater pool at Clouds Reach is heated to about 88°F and open
@@ -38,7 +39,7 @@ faqs:
       soon as your dates are set. Every stay is 2 nights at least, and holidays
       may need 3.
 ---
-Summer weekend getaways in the Hocking Hills are pure magic. The forest canopy shades the trails, the caves stay cool on the hottest days and the evenings stretch out long and warm around the fire pit. Best of all, every one of our cabins has its own pool. Planning a family reunion, a weekend with friends or a trip with the kids? Our cabins make a great home base for your warm-weather trip.
+Summer weekend getaways in the Hocking Hills are pure magic. The forest canopy shades the trails, the caves stay cool on the hottest days and the evenings stretch out long and warm around the fire pit. Best of all, most of our cabins have their own pool. Planning a family reunion, a weekend with friends or a trip with the kids? Our cabins make a great home base for your warm-weather trip.
 
 ## Why summer weekend getaways belong in the Hocking Hills
 
