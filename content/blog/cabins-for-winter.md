@@ -6,8 +6,8 @@ description: The best cabins for winter have a hot tub, a sauna and room to get 
 date: 2026-10-01
 updated: 2026-11-12
 category: Seasonal guides
-cover: /images/cabins/valhalla-hills/living-room-1/valhalla-hills-living-room-1-004.jpg
-coverAlt: Great room at Valhalla Hills, one of our cabins for winter, with a stone fireplace and log beams
+cover: /images/Photos for Blog/Winter Property Photos/tml04637.jpg
+coverAlt: Hot tub ringed by fresh snow at The Farm at Nickel Plate, one of our cabins for winter
 faqs:
   - q: When should I book a cabin for a winter weekend?
     a: As early as you can for the holidays. Holiday and New Year weekends are among the first dates to go, and our biggest cabins book earliest because large groups plan far ahead. Every stay is 2 nights at least, and holiday weekends may need 3. Pick your dates on any cabin's page to see what's open.
@@ -75,6 +75,6 @@ A few tips from our guests who hike all winter:
 
 ## Come get cozy with us
 
-A winter weekend in the Hocking Hills is the reset you didn't know you needed: quiet, warm and beautiful. Book directly with us and you get a real person to help you choose the right cabin, with no booking-site fees added on.
+A winter weekend in the Hocking Hills is the reset you didn't know you needed: quiet, warm and beautiful. Book directly with us and you get local hosts who'll help you choose the right cabin, with no booking-site fees added on.
 
 [Book your winter weekend direct](/cabins), or [reach out](/contact) with any question. We can't wait to host you.

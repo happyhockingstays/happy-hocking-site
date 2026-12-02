@@ -78,4 +78,4 @@ Bringing a big crew? Our guide to [large group cabin rentals in Ohio](/blog/larg
 
 ## Disconnect to reconnect
 
-The Hocking Hills make it easy to unplug and reconnect with nature and each other. It's one of the most relaxing places to get away in Ohio, and it's right down the road. Book direct and you get a real person to help you pick the right cabin, with no booking-site fees added on. [Find your cabin](/cabins) and see for yourself.
+The Hocking Hills make it easy to unplug and reconnect with nature and each other. It's one of the most relaxing places to get away in Ohio, and it's right down the road. Book direct and you get local hosts who'll help you pick the right cabin, with no booking-site fees added on. [Find your cabin](/cabins) and see for yourself.

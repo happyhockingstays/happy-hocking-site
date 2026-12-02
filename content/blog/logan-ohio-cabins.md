@@ -6,10 +6,8 @@ description: >-
   Logan and Old Man's Cave. Compare our cabins in Logan, Ohio and book direct.
 date: 2026-11-15
 category: Cabin guides
-cover: /images/cabins/the-farm-at-nickel-plate/pool/the-farm-at-nickel-plate-pool-001.jpg
-coverAlt: >-
-  Pool, hot tub and patio from above at The Farm at Nickel Plate, one of our
-  Logan, Ohio cabins
+cover: /images/Photos for Blog/Winter Property Photos/dji0818.jpg
+coverAlt: The Farm at Nickel Plate in the snow, one of our Logan, Ohio cabins, with its sports barn behind
 seoTitle: Logan, Ohio cabins with pools | Happy Hocking Stays
 updated: 2026-11-15
 faqs:
@@ -107,4 +105,4 @@ Looking for [things to do in Logan, Ohio](/blog/things-to-do-in-logan-ohio) betw
 
 ## Pick from our Logan, Ohio cabins
 
-Our Logan, Ohio cabins cover every group from 8 to 29. Every one has a pool and a hot tub of its own. Compare them on our [Hocking Hills cabin rentals](/cabins) page, check your dates and book direct.
+Our Logan, Ohio cabins cover every group from 8 to 29. Every one has a hot tub of its own, and most have a private pool. Compare them on our [Hocking Hills cabin rentals](/cabins) page, check your dates and book direct.

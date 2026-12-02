@@ -49,7 +49,7 @@ export function FaqsPage() {
         <div className="container-x flex flex-col items-start gap-8 md:flex-row md:items-center md:justify-between">
           <div data-reveal>
             <h2 className="h-section">Still have a question?</h2>
-            <p className="lead soft mt-3 max-w-xl">Send us a note or give us a call. A real person answers, typically within an hour.</p>
+            <p className="lead soft mt-3 max-w-xl">Send us a note or give us a call, and we'll get back to you soon.</p>
             <p className="soft mt-4">
               Looking for a co-host?{' '}
               <SiteLink to="/co-hosting" hash="owner-faqs" className="text-link">

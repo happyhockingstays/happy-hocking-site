@@ -1,8 +1,20 @@
 # Handoff
 
-Updated Nov 19, 2026 (eleventh session: Wave 1, week 8). Before that: Nov 16, eighth session, fixes and owner posts from Cole's Nov 16 call with Natalie, in pull request #12. Pull requests #3 to #11 are merged. Read this first in a new session, then `AGENTS.md`. **Everything that's left is in the punch list in `README.md`:** Netlify setup, questions for the clients, what Natalie should review, what they still owe, remaining build work and launch day.
+Updated Dec 2, 2026 (twelfth session: Natalie's review edits). Before that: Nov 19, eleventh session, Wave 1 week 8. Before that: Nov 16, eighth session, fixes and owner posts from Cole's Nov 16 call with Natalie, in pull request #12. Pull requests #3 to #11 are merged. Read this first in a new session, then `AGENTS.md`. **Everything that's left is in the punch list in `README.md`:** Netlify setup, questions for the clients, what Natalie should review, what they still owe, remaining build work and launch day.
 
 The kickoff brief, brand guide, listing content, questionnaire and contract are in the "Happy Hocking" Claude project. The brief is `claude/website-build-handoff.md`.
+
+## Twelfth session (Dec 2): Natalie's review edits
+
+One branch, `natalie-edits-dec-2`, from `main` at a9cefd0 (after Natalie's own Pages CMS edits that morning). From her Loom and her Dec 2 email to Cole.
+
+- **About:** the team cards and heading are centered, and the names are bigger. The story photo moved under the "Our story" heading and runs down to the end of the text on computers (on phones it still follows the text).
+- **Cabins page:** group filters are now couples and small groups (under 13), medium (13 to 19) and large (20 or more), plus a new "Private pool" filter (`groupSize` and `hasPool` in `src/lib/content.ts`). A cabin without a pool leaves Pool season empty. The intro no longer says every cabin has a pool.
+- **Co-hosting:** "Why co-hosting is different" eyebrow over "It stays your home", whose 3 points now line up (CSS subgrid). A "Get in touch" button in the "What we handle" section jumps to the owner form. The proof tiles are 4.9+ Airbnb rating, 650+ 5-star Airbnb reviews and 2,400+ nights since 2025 (tile labels and the third tile are new Pages CMS fields; `replyTime` is gone). Jake's testimonial for The Johnny is the first owner testimonial, edited down as Natalie suggested, and the section is centered, with a lone testimonial in one wide card.
+- **No pool promise anywhere:** footer, homepage proof strip and hero line, About intro, the Cabins, home and About page descriptions, the organization schema, 3 posts and the pools page eyebrow. Every cabin still has a hot tub, so hot tub claims stay.
+- **No reply-time or "real person" promises:** Contact, FAQs, contact form thank-you, homepage story band and 4 posts (README section 3, item 6).
+- **Blog covers:** 19 posts Natalie highlighted now use her uploaded Unsplash photos or the winter photos of The Farm, with new alt text and share images.
+- Checked: copy check (no new flags, one old one fixed; the other 29 come from Pages CMS saves), typecheck, build, link check, post check, phone and desktop screenshots, and that Netlify serves photos whose folder names have spaces and a "+".
 
 ## Eleventh session (Nov 19): Wave 1, week 8
 
@@ -33,7 +45,7 @@ One pull request, branch `wave-1-week-7` (from `main` at ac7e88e), written with 
 | 1 | Global layout | Done |
 | 2 | Cabin page template and all 9 cabin pages | Done. Cole reviewed the template, no changes |
 | 3 | Homepage | Done: the brand guide's 9 sections. The hero plays a video made from cabin photos |
-| 4 | Cabins overview with filters | Done. Filters can be linked: `/cabins?group=large`, `?group=small`, `?games=1` |
+| 4 | Cabins overview with filters | Done. Filters can be linked: `/cabins?group=small`, `?group=medium`, `?group=large`, `?pool=1`, `?games=1` |
 | 5 | Co-hosting page with its own owner form | Done |
 | 6 | About, FAQs, Contact with a topic picker | Done. About has placeholders for the story and headshots |
 | 7 | Reviews system and `/review` form | Built and tested locally. The email step can't be tested until Netlify is connected |

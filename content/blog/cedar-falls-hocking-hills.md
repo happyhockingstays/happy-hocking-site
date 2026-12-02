@@ -6,8 +6,8 @@ description: Cedar Falls in Hocking Hills is the park's biggest waterfall by vol
 date: 2026-11-15
 updated: 2026-11-15
 category: Activities
-cover: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-009.jpg
-coverAlt: Pool, hot tub and deck at Lazy Deer Retreat, our cabin about 10 minutes from Cedar Falls
+cover: /images/stock images/HockingHills/amy-baugess-3pvq3iq7x7s-unsplash.jpg
+coverAlt: Cedar Falls spilling over a sandstone ledge into a pool in Hocking Hills State Park
 faqs:
   - q: How long is the Cedar Falls trail?
     a: The Cedar Falls trail is short. The park's trail map shows it at 0.4 mile, a one-way loop from the parking lot down to the falls and back up. The park's website lists the Cedar Falls area at 1 mile and rates it moderate, because of the stone steps. Most people spend 30 to 45 minutes, longer if they linger at the falls.

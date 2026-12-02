@@ -6,10 +6,8 @@ description: >-
   rent well, the rules and taxes to check and who runs it once it's yours.
 date: 2026-11-16
 category: For owners
-cover: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-002.jpg
-coverAlt: >-
-  Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in the
-  woods, a Hocking Hills cabin we co-host
+cover: /images/Photos for Blog/Winter Property Photos/dji0809.jpg
+coverAlt: Aerial view of The Farm at Nickel Plate in winter, a Hocking Hills vacation home on open land
 seoTitle: Buy a cabin in Ohio as a rental | Happy Hocking Stays
 updated: 2026-11-16
 faqs:

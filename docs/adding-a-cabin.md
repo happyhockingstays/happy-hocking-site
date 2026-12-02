@@ -11,7 +11,7 @@ Everything a new cabin touches, in order. Written for Natalie and Dave, with the
 3. **Hospitable public name:** if Hospitable lets you set a name for the Direct channel, use the cabin's plain name, not the Airbnb listing title.
 4. **Photos:** organize them in Dropbox the same way as the others: one folder per category (Exterior, Pool, Bedrooms and so on), with file names like `Johnny_Bedroom_2_003`. Summer photos first.
 5. **Hocking County registration number**, if the home is in Hocking County. It goes on the cabin page.
-6. **The basics:** town, sleeps, bedrooms, beds, baths, pool dates and whether the pool is heated, hot tub size, check-out time if it differs, any extra house rules, and anything a guest should know before arriving (stairs, a steep drive, spotty cell service).
+6. **The basics:** town, sleeps, bedrooms, beds, baths, pool dates and whether the pool is heated (or that it has no pool), hot tub size, check-out time if it differs, any extra house rules, and anything a guest should know before arriving (stairs, a steep drive, spotty cell service).
 
 ## 2. Building the page (Cole)
 
@@ -39,9 +39,10 @@ Once the cabin is saved and visible:
 
 These list cabins by name, so a new one has to be added:
 
-- **The 4 collection pages** (Pages CMS, **Cabin collection pages**, **Cabins on this page**): the pools page takes every cabin. The large groups page takes it if it sleeps 10 or more. The game rooms page takes it if it has a game room, a pool table or a court. The luxury page is a judgment call.
+- **The 4 collection pages** (Pages CMS, **Cabin collection pages**, **Cabins on this page**): the pools page takes it if it has a pool. The large groups page takes it if it sleeps 10 or more. The game rooms page takes it if it has a game room, a pool table or a court. The luxury page is a judgment call.
 - **The FAQ "Which cabin is right for my group?"** (Pages CMS, **Page: FAQs**, **Choosing a cabin**): add the cabin to the right list.
 - **Similar cabins** on 1 or 2 other cabins, so the new one gets linked from them.
+- **A cabin without a pool:** leave **Pool season** empty. The cabin then drops out of the "Private pool" filter on the Cabins page, and the pool tile and pool line hide themselves. Check that its chips, blurb, About text and FAQs don't mention a pool, and don't add it to the pools collection page or posts that say every cabin listed has a pool. The Cabins page sorts it into a group-size filter by its sleeps count (under 13 small, 13 to 19 medium, 20 or more large).
 - **Blog posts** that list cabins by group size or feature (the large group, reunion, pool and pickleball posts). A chat can find and update them: "add <cabin> to every post that lists cabins it fits".
 - **The hero video**, only if the new cabin should be in it. It's made from photos by `scripts/make-hero-video.py`.
 

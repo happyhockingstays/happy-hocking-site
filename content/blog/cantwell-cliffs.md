@@ -6,8 +6,8 @@ description: Cantwell Cliffs is the farthest north of the Hocking Hills trail ar
 date: 2026-11-15
 updated: 2026-11-15
 category: Activities
-cover: /images/cabins/rickenbacker-ridge/exterior/rickenbacker-ridge-exterior-001.jpg
-coverAlt: Front of Rickenbacker Ridge in the trees, our cabin in Sugar Grove on the north side of the Hocking Hills
+cover: /images/stock images/Christmas+winter/andrew-harden-y1zlfvn0cta-unsplash.jpg
+coverAlt: Snowy trail through hemlocks below sandstone cliffs in the Hocking Hills
 faqs:
   - q: How long is the Cantwell Cliffs trail?
     a: The trail is about 2 miles, and the park rates it difficult. It isn't long, but it drops from the rim to the valley floor on stone steps, squeezes between huge blocks of rock and climbs back out. Plan on an hour to 90 minutes, and more if you stop for photos under the cliff.

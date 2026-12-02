@@ -19,7 +19,7 @@ export function HomePage() {
   const p = pages.home
   const proof: [IconName, string][] = [
     ['star', `Every cabin rated ${settings.proof.rating} on Airbnb`],
-    ['hot-tub', 'A private pool and hot tub at every cabin'],
+    ['hot-tub', 'A private hot tub at every cabin'],
     ['check', 'Book direct and skip the booking-site fees'],
   ]
   return (

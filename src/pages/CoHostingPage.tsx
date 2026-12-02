@@ -14,10 +14,12 @@ export function CoHostingPage() {
   const p = pages.cohosting
   // Blog posts with the category "For owners" (Pages CMS), newest first
   const ownerPosts = posts.filter((x) => x.category === 'For owners')
+  // The first 2 tiles use the rating and review count in Site settings (one place to refresh them).
+  // Their labels and the third tile are on the Co-hosting page in Pages CMS.
   const stats: [string, string][] = [
-    [settings.proof.rating, 'Airbnb rating at every home we host'],
-    [settings.proof.reviewCount, 'Airbnb reviews across those homes'],
-    ...(p.proof.replyTime ? [[p.proof.replyTime, 'How fast we typically reply to guests'] as [string, string]] : []),
+    [settings.proof.rating, p.proof.ratingLabel],
+    [settings.proof.reviewCount, p.proof.reviewsLabel],
+    ...(p.proof.extraStat && p.proof.extraStatLabel ? [[p.proof.extraStat, p.proof.extraStatLabel] as [string, string]] : []),
   ]
   return (
     <>
@@ -71,6 +73,10 @@ export function CoHostingPage() {
             {p.services.eyebrow ? <p className="eyebrow">{p.services.eyebrow}</p> : null}
             <h2 className="h-section mt-2">{p.services.heading}</h2>
             {p.services.intro ? <p className="lead mt-4">{p.services.intro}</p> : null}
+            {/* A quicker way to the owner form than scrolling the whole page (Natalie, Dec 2) */}
+            <a href="#get-in-touch" className="btn btn-cohost mt-6">
+              Get in touch
+            </a>
           </div>
           <ul className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {p.services.items.map((s) => (
@@ -92,16 +98,18 @@ export function CoHostingPage() {
       {p.ownership.points.length ? (
         <section className="section sec-forest on-forest">
           <div className="container-x">
-            <h2 className="h-section" data-reveal>
-              {p.ownership.heading}
-            </h2>
-            <ul className="mt-10 grid gap-8 md:grid-cols-3 md:gap-10">
+            <div data-reveal>
+              {p.ownership.eyebrow ? <p className="eyebrow">{p.ownership.eyebrow}</p> : null}
+              <h2 className="h-section mt-2">{p.ownership.heading}</h2>
+            </div>
+            {/* Subgrid rows: every point's text starts on the same line, even when a title wraps */}
+            <ul className="mt-10 grid gap-8 md:grid-cols-3 md:grid-rows-[auto_auto] md:gap-x-10 md:gap-y-2">
               {p.ownership.points.map((o) => (
-                <li key={o.title} className="border-t-2 border-mustard pt-5" data-reveal>
+                <li key={o.title} className="border-t-2 border-mustard pt-5 md:row-span-2 md:grid md:grid-rows-subgrid" data-reveal>
                   <h3 className="flex items-start gap-2.5 font-sans text-xl font-extrabold leading-snug">
                     <Sparkle className="mt-1.5 h-4 w-4 shrink-0 text-mustard" /> {o.title}
                   </h3>
-                  <p className="soft mt-2">{o.text}</p>
+                  <p className="soft mt-2 md:mt-0">{o.text}</p>
                 </li>
               ))}
             </ul>
@@ -161,15 +169,16 @@ export function CoHostingPage() {
       {p.testimonials.length ? (
         <section className="section sec-cream sec-line">
           <div className="container-x">
-            <h2 className="h-section" data-reveal>
+            <h2 className="h-section text-center" data-reveal>
               Happy owners, happy homes
             </h2>
-            <ul className="shadow-rotate mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {/* Centered (Cole, Dec 2). One testimonial gets a wide centered card of its own; more sit side by side */}
+            <ul className={`shadow-rotate mt-8 grid gap-6 ${p.testimonials.length === 1 ? 'mx-auto max-w-3xl text-center' : p.testimonials.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3'}`}>
               {p.testimonials.map((t) => (
                 <li key={t.quote} data-reveal>
-                  <figure className="card flex h-full flex-col p-6">
+                  <figure className={`card flex h-full flex-col ${p.testimonials.length === 1 ? 'items-center p-7 md:p-9' : 'p-6'}`}>
                     <Sparkle className="h-6 w-6 text-mustard" />
-                    <blockquote className="mt-3 flex-1 text-lg font-medium leading-snug">“{t.quote}”</blockquote>
+                    <blockquote className={`mt-3 flex-1 font-medium ${p.testimonials.length === 1 ? 'text-xl leading-normal' : 'text-lg leading-snug'}`}>“{t.quote}”</blockquote>
                     <figcaption className="meta mt-4 font-extrabold">{[t.name, t.home].filter(Boolean).join(' · ')}</figcaption>
                   </figure>
                 </li>

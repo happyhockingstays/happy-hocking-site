@@ -186,8 +186,8 @@ export interface Pages {
     hero: PhotoRef & { eyebrow: string; lead: string }
     threeThings: { heading: string; items: TitledItem[] }
     services: { eyebrow: string; heading: string; intro: string; items: TitledItem[] }
-    ownership: { heading: string; points: TitledItem[] }
-    proof: { eyebrow: string; heading: string; intro: string; replyTime: string }
+    ownership: { eyebrow: string; heading: string; points: TitledItem[] }
+    proof: { eyebrow: string; heading: string; intro: string; ratingLabel: string; reviewsLabel: string; extraStat: string; extraStatLabel: string }
     steps: { eyebrow: string; heading: string; intro: string; items: TitledItem[] }
     testimonials: { quote: string; name: string; home: string }[]
     form: { eyebrow: string; heading: string; text: string }

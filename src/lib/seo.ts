@@ -149,7 +149,7 @@ export function orgJsonLd() {
   return {
     '@context': 'https://schema.org',
     ...org(),
-    description: 'Private Hocking Hills cabins with pools and hot tubs, and co-hosting for local vacation homeowners.',
+    description: 'Private Hocking Hills cabins with hot tubs, pools, game rooms and more, plus co-hosting for local vacation homeowners.',
     areaServed: 'Hocking Hills, Ohio',
     ...(settings.phone ? { telephone: `+1-${settings.phone}` } : {}),
     ...(settings.email ? { email: settings.email } : {}),

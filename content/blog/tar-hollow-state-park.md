@@ -6,8 +6,8 @@ description: "Plan a day at Tar Hollow State Park near Laurelville, Ohio: Pine L
 date: 2026-11-19
 updated: 2026-11-19
 category: Activities
-cover: /images/cabins/the-johnny/pond/the-johnny-pond-005.jpg
-coverAlt: Kayaks with life jackets beside the pond at The Johnny, our cabin about 20 minutes from Tar Hollow State Park
+cover: /images/stock images/Fall/ashlee-marie-kyopboy0qs-unsplash.jpg
+coverAlt: Trail along the water under fall color and a blue sky
 faqs:
   - q: Is Tar Hollow open all year?
     a: Yes, Tar Hollow is open every day of the year, from 6:00 am to 11:00 pm, and Tar Hollow State Forest keeps the same hours. The General Store and its boat and bike rentals are seasonal. The forest's bridle trails are closed this winter, from November 30, 2026 to March 26, 2027.

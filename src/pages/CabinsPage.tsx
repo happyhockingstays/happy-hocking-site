@@ -3,41 +3,46 @@ import { SearchWidget } from '@/components/Booking'
 import { CabinCard } from '@/components/CabinCard'
 import { Icon } from '@/components/Icon'
 import { SiteLink } from '@/components/SiteLink'
-import { cabins, collections, isLargeGroup } from '@/lib/content'
+import { cabins, collections, groupSize, hasPool, LARGE_GROUP, MEDIUM_GROUP } from '@/lib/content'
 
-type Size = 'all' | 'small' | 'large'
+type Size = 'all' | 'small' | 'medium' | 'large'
 
 const sizes: { key: Size; label: string }[] = [
   { key: 'all', label: 'Any group size' },
   { key: 'small', label: 'Couples and small groups' },
-  { key: 'large', label: 'Large groups, 13 or more' },
+  { key: 'medium', label: `Medium groups, ${MEDIUM_GROUP} to ${LARGE_GROUP - 1}` },
+  { key: 'large', label: `Large groups, ${LARGE_GROUP} or more` },
 ]
 
 /**
- * Every cabin as a big-photo card, with filters for group size and for games and sports.
+ * Every cabin as a big-photo card, with filters for group size, a private pool, and games and sports.
  * The filters live in the web address too, so a filtered view can be linked or shared:
- * /cabins?group=large, /cabins?group=small, /cabins?games=1
+ * /cabins?group=large, /cabins?group=medium, /cabins?group=small, /cabins?pool=1, /cabins?games=1
  */
 export function CabinsPage() {
   const [size, setSize] = useState<Size>('all')
+  const [pool, setPool] = useState(false)
   const [games, setGames] = useState(false)
 
   useEffect(() => {
     const q = new URLSearchParams(window.location.search)
     const g = q.get('group')
-    if (g === 'small' || g === 'large') setSize(g)
+    if (g === 'small' || g === 'medium' || g === 'large') setSize(g)
+    if (q.get('pool') === '1') setPool(true)
     if (q.get('games') === '1') setGames(true)
   }, [])
-  const update = (nextSize: Size, nextGames: boolean) => {
+  const update = (nextSize: Size, nextPool: boolean, nextGames: boolean) => {
     setSize(nextSize)
+    setPool(nextPool)
     setGames(nextGames)
     const q = new URLSearchParams()
     if (nextSize !== 'all') q.set('group', nextSize)
+    if (nextPool) q.set('pool', '1')
     if (nextGames) q.set('games', '1')
     const qs = q.toString()
     window.history.replaceState(null, '', window.location.pathname + (qs ? `?${qs}` : ''))
   }
-  const list = cabins.filter((c) => (size === 'all' || (size === 'large') === isLargeGroup(c)) && (!games || c.gamesAndSports))
+  const list = cabins.filter((c) => (size === 'all' || groupSize(c) === size) && (!pool || hasPool(c)) && (!games || c.gamesAndSports))
 
   return (
     <>
@@ -45,7 +50,7 @@ export function CabinsPage() {
         <div className="container-x">
           <p className="eyebrow">Find your happy place</p>
           <h1 className="h-display mt-3">Hocking Hills cabin rentals</h1>
-          <p className="lead mt-4 max-w-2xl">Every one of our Hocking Hills cabins has a hot tub and a private pool, with room for groups of 6 to 29. Pick your dates, then pick your place.</p>
+          <p className="lead mt-4 max-w-2xl">Private hot tubs at every cabin, pools at most and room for groups of 6 to 29. Pick your dates, then pick your place.</p>
           {/* No card: Hospitable's search bar sizes itself to the window (up to 1200px) and centers on this box, so the box spans the page width */}
           <div className="mt-4 w-full">
             <SearchWidget />
@@ -57,11 +62,14 @@ export function CabinsPage() {
         <div className="container-x">
           <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter cabins">
             {sizes.map((s) => (
-              <button key={s.key} type="button" className="chip !px-4 !py-2.5 !text-sm" aria-pressed={size === s.key} onClick={() => update(s.key, games)}>
+              <button key={s.key} type="button" className="chip !px-3.5 !py-2.5 !text-sm" aria-pressed={size === s.key} onClick={() => update(s.key, pool, games)}>
                 {s.label}
               </button>
             ))}
-            <button type="button" className="chip !px-4 !py-2.5 !text-sm" aria-pressed={games} onClick={() => update(size, !games)}>
+            <button type="button" className="chip !px-3.5 !py-2.5 !text-sm" aria-pressed={pool} onClick={() => update(size, !pool, games)}>
+              <Icon name="pool" /> Private pool
+            </button>
+            <button type="button" className="chip !px-3.5 !py-2.5 !text-sm" aria-pressed={games} onClick={() => update(size, pool, !games)}>
               <Icon name="pickleball" /> Games and sports
             </button>
           </div>
@@ -73,7 +81,7 @@ export function CabinsPage() {
               </li>
             ))}
           </ul>
-          {list.length === 0 ? <p className="lead mt-8">No cabins match both filters. Try clearing one.</p> : null}
+          {list.length === 0 ? <p className="lead mt-8">No cabins match those filters. Try clearing one.</p> : null}
         </div>
       </section>
 

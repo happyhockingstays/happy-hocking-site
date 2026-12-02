@@ -6,8 +6,8 @@ description: The Hocking Hills Rock House is a 200-foot tunnel in a sandstone cl
 date: 2026-11-15
 updated: 2026-11-15
 category: Activities
-cover: /images/cabins/the-johnny/exterior/the-johnny-exterior-005.jpg
-coverAlt: Aerial view of The Johnny with its pool, pond and barn, our log cabin in Laurelville
+cover: /images/stock images/HockingHills/amy-baugess-h2efjo5maxi-unsplash.jpg
+coverAlt: Sandstone cliffs and green ferns in a shady Hocking Hills gorge
 faqs:
   - q: Is Rock House a real cave?
     a: Yes. Rock House is the only true cave in Hocking Hills State Park. The other famous caves, like Ash Cave and Old Man's Cave, are recess caves, open overhangs under a cliff. Rock House is a closed passage inside the cliff, about 200 feet long, with openings like windows along one side and an opening at each end.

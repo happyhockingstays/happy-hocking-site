@@ -6,10 +6,8 @@ description: >-
   far ahead to book and an hour-by-hour weekend plan from your local hosts.
 date: 2026-08-06
 category: Seasonal guides
-cover: /images/cabins/the-johnny/backyard-fire-pit/the-johnny-backyard-fire-pit-006.jpg
-coverAlt: >-
-  Fire pit circle at The Johnny from above, with string lights in the trees,
-  ready for fall weekend getaways
+cover: /images/stock images/Fall/leslie-saunders-gdv7luqsdzq-unsplash.jpg
+coverAlt: Sun shining through orange and gold leaves on a fall weekend afternoon
 seoTitle: Fall weekend getaways in Hocking Hills | Happy Hocking Stays
 updated: 2026-11-12
 faqs:
@@ -108,6 +106,6 @@ See them all on our [Hocking Hills cabin rentals](/cabins) page.
 
 ## Let's plan yours
 
-The best fall weekend is the one that fits your people and unfolds at your pace, and we'd love to help you build it. Book directly with us and you get a real person to plan with, with no booking-site fees added on.
+The best fall weekend is the one that fits your people and unfolds at your pace, and we'd love to help you build it. Book directly with us and you get local hosts to plan with, with no booking-site fees added on.
 
 [Book your fall weekend direct](/cabins) before the best dates are claimed, or [reach out](/contact) and we'll help you plan. We can't wait to host you!

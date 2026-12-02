@@ -6,8 +6,8 @@ description: 'Pickleball getaways without the resort crowds: a private court, a 
 date: 2026-08-20
 updated: 2026-11-12
 category: Cabin guides
-cover: /images/cabins/pickle-hill/sport-barn/pickle-hill-sport-barn-007.jpg
-coverAlt: Pickleball game on the indoor court at Pickle Hill, a cabin built for pickleball getaways
+cover: /images/stock images/Pickleball/laura-tang-9awspn41c8u-unsplash.jpg
+coverAlt: Pickleball resting on the lines of a blue court
 faqs:
   - q: Is the pickleball court at Pickle Hill indoors?
     a: Yes. Pickle Hill has a full-size regulation pickleball court inside its own enclosed barn, so the game goes on in rain or shine. The barn is covered but isn't heated or cooled, so dress for the season. In summer, play in the morning or evening, then cool off in the saltwater pool.
@@ -82,6 +82,6 @@ You'll need fuel too. Start your mornings with coffee at [Hocking Hills Coffee E
 
 ## Ready to plan the tournament?
 
-Pickleball getaways are better with a court of your own, and there's one here waiting for you. Book directly with us and you get a real person who'll help you choose the right court and the right cabin, with no booking-site fees added on.
+Pickleball getaways are better with a court of your own, and there's one here waiting for you. Book directly with us and you get local hosts who'll help you choose the right court and the right cabin, with no booking-site fees added on.
 
 [Browse our cabins and book direct](/cabins), or [reach out](/contact) and we'll help you choose. We can't wait to host you.

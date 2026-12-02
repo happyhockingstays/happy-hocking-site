@@ -6,8 +6,8 @@ description: John Glenn Astronomy Park guide from local hosts. Free program nigh
 date: 2026-11-18
 updated: 2026-11-18
 category: Activities
-cover: /images/cabins/clouds-reach/sunroom/clouds-reach-sunroom-006.jpg
-coverAlt: Telescope in the three-seasons room at Clouds Reach, our cabin about 30 minutes from John Glenn Astronomy Park
+cover: /images/Photos for Blog/Winter Property Photos/dji0794.jpg
+coverAlt: Wide sky over snowy fields and wooded hills in the Hocking Hills
 faqs:
   - q: Is John Glenn Astronomy Park free?
     a: Yes. The park charges nothing for visits or programs. On program nights you need a free parking pass, because the lot is small. Donations to the Friends of the Hocking Hills State Park, the nonprofit behind the park, are welcome but never required.

@@ -29,7 +29,7 @@ export function Footer() {
         <div className="md:col-span-3">
           <img src={asset('/images/brand/wordmark-reversed.svg')} alt="Happy Hocking Stays" width={468} height={246} className="h-24 w-auto" loading="lazy" />
           <p className="soft mt-5 max-w-sm">
-            Private Hocking Hills cabins with pools and hot tubs, and co-hosting for local vacation homeowners.
+            Private Hocking Hills cabins with hot tubs, pools, game rooms and more. Plus co-hosting for local vacation homeowners.
           </p>
         </div>
 
