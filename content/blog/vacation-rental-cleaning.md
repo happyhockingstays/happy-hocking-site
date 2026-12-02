@@ -1,24 +1,44 @@
 ---
 title: "Vacation rental cleaning: a cabin turnover checklist"
-seoTitle: Vacation rental cleaning checklist | Happy Hocking Stays
 draft: false
-description: Vacation rental cleaning for cabins, room by room. A turnover checklist for the kitchen, baths, beds, hot tub, pool and fire pit, plus what to restock.
+description: >-
+  Vacation rental cleaning for cabins, room by room. A turnover checklist for
+  the kitchen, baths, beds, hot tub, pool and fire pit, plus what to restock.
 date: 2026-11-16
-updated: 2026-11-16
 category: For owners
 cover: /images/cabins/the-johnny/bedrooms/the-johnny-bedroom-3-001.jpg
-coverAlt: Queen bed made up with fresh towels in Bedroom 3 at The Johnny, ready for the next guests
+coverAlt: >-
+  Queen bed made up with fresh towels in Bedroom 3 at The Johnny, ready for the
+  next guests
+seoTitle: Vacation rental cleaning checklist | Happy Hocking Stays
+updated: 2026-11-16
 faqs:
   - q: How long does vacation rental cleaning take?
-    a: Vacation rental cleaning has to fit between check-out and check-in. At most of our cabins that's 11:00 am to 4:00 pm, so the whole turnover happens in 5 hours. At 2 of our cabins, check-out is 10:00 am. Bigger homes need a bigger crew to fit that window, not a longer day.
+    a: >-
+      Vacation rental cleaning has to fit between check-out and check-in. At
+      most of our cabins that's 11:00 am to 4:00 pm, so the whole turnover
+      happens in 5 hours. At 2 of our cabins, check-out is 10:00 am. Bigger
+      homes need a bigger crew to fit that window, not a longer day.
   - q: What should a vacation rental cleaning checklist include?
-    a: 'A vacation rental cleaning checklist should cover every room plus the outside: the kitchen, bathrooms, beds and linens, living areas, the hot tub, the pool in season, the fire pit and the decks. It should also include restocking supplies, checking for damage and a final walk-through with photos before the next guests arrive.'
+    a: >-
+      A vacation rental cleaning checklist should cover every room plus the
+      outside: the kitchen, bathrooms, beds and linens, living areas, the hot
+      tub, the pool in season, the fire pit and the decks. It should also
+      include restocking supplies, checking for damage and a final walk-through
+      with photos before the next guests arrive.
   - q: How often should a rental hot tub be tested?
-    a: Test a rental hot tub at every turnover at a minimum. Fix the levels before guests arrive. The CDC recommends that public hot tubs be tested at least twice a day, more when they're busy. A rental hot tub gets heavy use over a weekend, so checking between stays is the least you should do.
+    a: >-
+      Test a rental hot tub at every turnover at a minimum. Fix the levels
+      before guests arrive. The CDC recommends that public hot tubs be tested at
+      least twice a day, more when they're busy. A rental hot tub gets heavy use
+      over a weekend, so checking between stays is the least you should do.
   - q: Should a vacation rental owner do the cleaning themselves?
-    a: Some owners do, especially when they live nearby. It's a lot of work to fit into a 5-hour window every weekend, though. A missed detail shows up in a review. Many owners hand cleaning to a co-host or a cleaning team that turns homes over every week and checks its own work.
+    a: >-
+      Some owners do, especially when they live nearby. It's a lot of work to
+      fit into a 5-hour window every weekend, though. A missed detail shows up
+      in a review. Many owners hand cleaning to a co-host or a cleaning team
+      that turns homes over every week and checks its own work.
 ---
-
 Vacation rental cleaning is a full reset of the home between one group's check-out and the next group's check-in. For a cabin, that means every room plus the hot tub, the pool in season, the fire pit and the decks, all done and checked in a few hours. Here's the cabin cleaning checklist we'd hand any owner.
 
 We co-host vacation homes in the Hocking Hills, and every stay at them ends with a full clean. A thorough checklist is how a cabin earns 5-star cleanliness reviews week after week.
@@ -112,6 +132,6 @@ That's why so many owners hand cleaning off. With [vacation rental co-hosting](/
 
 ## Who handles the cleaning at our homes
 
-Every home we host ends each stay with a full clean, the pool and hot tub checked and the supplies restocked before the next guests arrive. It's part of our [Hocking Hills property management](/co-hosting), along with guest messages, maintenance and pricing.
+Every home we host ends each stay with a full clean, the hot tub (and the pool, where there is one) checked and the supplies restocked before the next guests arrive. It's part of our [Hocking Hills property management](/co-hosting), along with guest messages, maintenance and pricing.
 
 If you're comparing your options, our guide to [short-term rental property management](/blog/short-term-rental-property-management) covers what to ask any manager about cleaning before you sign.
