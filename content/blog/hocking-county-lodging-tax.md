@@ -1,26 +1,53 @@
 ---
 title: "Hocking County lodging tax: a short-term rental owner's guide"
-seoTitle: Hocking County lodging tax guide | Happy Hocking Stays
 draft: false
-description: The Hocking County lodging tax is 6% of every short-term stay. How to register, file each month and keep up with Ohio's rental rules, from local co-hosts.
+description: >-
+  The Hocking County lodging tax is 6% of every short-term stay. How to
+  register, file each month and keep up with Ohio's rental rules, from local
+  co-hosts.
 date: 2026-11-16
-updated: 2026-11-16
 category: For owners
 cover: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-007.jpg
-coverAlt: Aerial view of Lazy Deer Retreat in the woods near Old Man's Cave, a Hocking County cabin we co-host
+coverAlt: >-
+  Aerial view of Lazy Deer Retreat in the woods near Old Man's Cave, a Hocking
+  County cabin we co-host
+seoTitle: Hocking County lodging tax guide | Happy Hocking Stays
+updated: 2026-11-16
 faqs:
   - q: What is the lodging tax rate in Hocking County?
-    a: The Hocking County lodging tax rate is 6% of what a guest pays for a stay of fewer than 30 days. Half of it, 3%, goes to the county and the other 3% goes to the township where the home sits. It covers the rent and the cleaning and other fees you charge the guest for the stay.
+    a: >-
+      The Hocking County lodging tax rate is 6% of what a guest pays for a stay
+      of fewer than 30 days. Half of it, 3%, goes to the county and the other 3%
+      goes to the township where the home sits. It covers the rent and the
+      cleaning and other fees you charge the guest for the stay.
   - q: Do booking sites collect the Hocking County lodging tax for me?
-    a: No. The county's lodging tax office says booking sites, Airbnb and Vrbo included, don't remit this tax for owners. You collect it, file a return every month and pay it, or have someone you trust file for you. Put your county registration number on every listing too.
+    a: >-
+      No. The county's lodging tax office says booking sites, Airbnb and Vrbo
+      included, don't remit this tax for owners. You collect it, file a return
+      every month and pay it, or have someone you trust file for you. Put your
+      county registration number on every listing too.
   - q: When is the monthly lodging tax return due?
-    a: The monthly lodging tax return is due by the last day of the following month, even when that day falls on a weekend or a holiday. October's return is due by November 30, for example. File one every month, even with no bookings, because the county accepts a zero return. Late tax carries a 10% penalty, up to 25% after 30 days.
+    a: >-
+      The monthly lodging tax return is due by the last day of the following
+      month, even when that day falls on a weekend or a holiday. October's
+      return is due by November 30, for example. File one every month, even with
+      no bookings, because the county accepts a zero return. Late tax carries a
+      10% penalty, up to 25% after 30 days.
   - q: Do I need a permit to rent out a cabin in Hocking County?
-    a: Right now, a cabin you rent out in Hocking County needs a lodging tax registration. A home inside Logan's city limits also needs the city's short-term rental permit. The county has drafted a countywide permit for the areas outside cities, but as of November 2026 it's still a draft. Check with the county before you list.
+    a: >-
+      Right now, a cabin you rent out in Hocking County needs a lodging tax
+      registration. A home inside Logan's city limits also needs the city's
+      short-term rental permit. The county has drafted a countywide permit for
+      the areas outside cities, but as of November 2026 it's still a draft.
+      Check with the county before you list.
   - q: Is a cleaning fee taxable in Hocking County?
-    a: Usually, yes. A cleaning fee you charge the guest counts as part of the rent for the lodging tax, along with the other fees you charge for the stay. The exception is a cleaning fee the guest pays straight to a separate cleaning company. If the money comes to you as part of the booking, it's taxable.
+    a: >-
+      Usually, yes. A cleaning fee you charge the guest counts as part of the
+      rent for the lodging tax, along with the other fees you charge for the
+      stay. The exception is a cleaning fee the guest pays straight to a
+      separate cleaning company. If the money comes to you as part of the
+      booking, it's taxable.
 ---
-
 The Hocking County lodging tax is 6% of what a guest pays for a short-term stay: 3% goes to the county and 3% to the township where the home sits. If you rent a cabin here for fewer than 30 days at a time, you register with the county, collect the tax from your guests and file a return every month.
 
 We co-host vacation homes across the Hocking Hills, and most of them are registered in Hocking County. Here's how it works, what's still changing in Ohio and what to check before you list. It's a plain-language guide, not legal or tax advice. For your own home, ask the [county's lodging tax office](https://hocking.oh.gov/node/20) or your accountant.
@@ -100,7 +127,9 @@ Inside the city of Logan, the rules are already in place. Logan adopted its own 
 
 ## Where a co-host fits
 
-Most of this is routine once it's set up: register once, file every month, keep the number on every listing. The harder part is the local part. Guests need fast answers, the home needs a clean after every stay and something always needs fixing on a Saturday. If the county's draft rules pass, a local contact who can get there quickly stops being a nice-to-have.
+Most of this is routine once it's set up: register once, file every month, keep the number on every listing. For the homes we manage, we handle that for you. We file the lodging taxes each month, so nothing gets missed or filed late.
+
+The harder part is the local part. Guests need fast answers, the home needs a clean after every stay and something always needs fixing on a Saturday. If the county's draft rules pass, a local contact who can get there quickly stops being a nice-to-have.
 
 That's what our [Hocking Hills property management](/co-hosting) covers. We do [vacation rental co-hosting](/blog/vacation-rental-co-hosting): your listing stays in your name, booking payments go straight to you and we bill you for our work. Tell us about your home on the co-hosting page and we'll set up an intro call.
 
