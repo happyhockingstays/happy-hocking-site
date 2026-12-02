@@ -67,6 +67,14 @@ Full-size photos slow the site down, so shrink them to 2400 pixels wide first.
 4. Click **Tools**, then **Adjust Size**, set **Width** to **2400** and click **OK**. Every selected photo resizes.
 5. Press **Command + S** to save, then close Preview.
 
+## Resize a photo before uploading (Windows)
+
+1. Right-click the photo, then **Open with**, then **Paint**.
+2. On the **Home** tab, click **Resize**.
+3. Choose **Pixels**, keep **Maintain aspect ratio** checked and set **Horizontal** to **2400**.
+4. Click **OK**.
+5. Click **File**, then **Save as**, then **JPEG picture**. Name it in lowercase with hyphens, like `ash-cave-winter.jpg`.
+
 ## Upload many photos at once
 
 The **Upload** button takes one photo at a time, but dragging works for many.
@@ -138,13 +146,23 @@ A draft shows only on the preview site. Once happyhocking.com is live, drafts st
 
 ## Swap a blog post's cover photo
 
-Many posts about the parks (Old Man's Cave, Ash Cave, Cedar Falls and the rest) use one of our cabin photos for now, because we don't own photos of the parks yet. Swap them in as you find better ones.
+Swap covers whenever you find a better or more seasonal photo. The photos already uploaded (the **stock images** and **Photos for Blog** folders) can be reused on any post.
 
 1. Use a photo you took, or one whose license allows use on a business website (Unsplash's license does, for example). Keep a note of where it came from. Never use a photo copied from a news site, another company's site or a Google search: photographers do send invoices for those.
-2. Resize it to 2400 pixels wide (steps above).
-3. Open the post in **Blog posts**, click the **Cover photo**, remove the old one and upload the new one.
-4. Update the **Cover photo description**: what the photo shows and where, for example "Ash Cave's waterfall in winter".
+2. Resize it to 2400 pixels wide (steps above). Skip this for a photo that's already on the site.
+3. Open the post in **Blog posts** and find **Cover photo**. Click the photo, then either **Upload** a new one or open a folder and pick one that's already there.
+4. Update the **Cover photo description**: what the photo shows and where, for example "Ash Cave's waterfall in winter". Only name a place if you're sure that's where the photo was taken.
 5. Click **Save**, then text Cole so he can refresh the post's share image (the picture that shows when the link is texted).
+
+## Seasonal photo swaps
+
+The same steps work for any photo on the site. Where each one lives:
+
+- **A cabin's main photo:** **Cabins**, the cabin, **Hero photo**. Its card on the Cabins page uses **Card photo** (or the hero photo if that's empty).
+- **Homepage, Co-hosting and About photos:** **Page: Homepage** (and so on), then the section.
+- **Blog covers:** above.
+
+Each change shows on the preview site in about 2 minutes, and on the real site at the next Monday or Thursday publish.
 
 ## Add an owner testimonial
 
