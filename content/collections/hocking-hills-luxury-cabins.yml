@@ -71,9 +71,7 @@ know:
         connections. 
     - icon: message
       title: Hosts who answer
-      text: >-
-        A real person is on the other end of every message, from booking through
-        check-out.
+      text: Every message gets a quick answer, from booking through check-out.
 compare:
   heading: Compare our luxury cabins side by side
   intro: >-
