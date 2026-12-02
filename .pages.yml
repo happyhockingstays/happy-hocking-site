@@ -310,11 +310,11 @@ content:
       - name: poolSeason
         label: Pool season
         type: string
-        description: 'Always give the dates, for example "May 15 to October 15".'
+        description: 'Always give the dates, for example "May 15 to October 15". Leave it empty if the cabin has no pool: it then drops out of the "Private pool" filter on the Cabins page.'
       - name: poolNote
         label: Pool note
         type: string
-        description: 'For example "Not heated." or "Saltwater, heated to about 85°F."'
+        description: 'For example "Not heated." or "Saltwater, heated to about 88°F."'
       - name: driveTimes
         label: Drive times
         type: object
@@ -706,6 +706,7 @@ content:
         label: It stays your home
         type: object
         fields:
+          - { name: eyebrow, label: Small line above the heading, type: string }
           - { name: heading, label: Heading, type: string }
           - name: points
             label: Points
@@ -720,12 +721,15 @@ content:
       - name: proof
         label: Proof
         type: object
-        description: The rating and review count come from Site settings. Every cabin on the site shows below them.
+        description: The numbers on the first 2 tiles (rating and review count) come from Site settings, so they stay in step with the homepage. Every cabin on the site shows below the tiles.
         fields:
           - { name: eyebrow, label: Small line above the heading, type: string }
           - { name: heading, label: Heading, type: string }
           - { name: intro, label: Text under the heading, type: text }
-          - { name: replyTime, label: How fast we reply to guests, type: string, description: 'For example "Within an hour". Clear it to hide that tile.' }
+          - { name: ratingLabel, label: 'Tile 1: label under the rating', type: string, description: Keep "Airbnb" in it. Ratings always name their source. }
+          - { name: reviewsLabel, label: 'Tile 2: label under the review count', type: string, description: Keep it true for the number in Site settings. }
+          - { name: extraStat, label: 'Tile 3: number', type: string, description: 'For example "2,400+". Clear it to hide the tile.' }
+          - { name: extraStatLabel, label: 'Tile 3: label', type: string }
       - name: steps
         label: How we get started
         type: object

@@ -58,6 +58,7 @@ services:
         A clear report every month, so you always know how your home is
         performing.
 ownership:
+  eyebrow: Why co-hosting is different
   heading: It stays your home
   points:
     - title: Your listing stays in your name
@@ -72,7 +73,10 @@ proof:
   intro: >-
     Luxury cabin property management is what we do all day. These are the homes
     we host now, and every one is rated 4.9 or higher on Airbnb.
-  replyTime: Within an hour
+  ratingLabel: Airbnb rating at every home we host
+  reviewsLabel: 5-star Airbnb reviews across those homes
+  extraStat: 2,400+
+  extraStatLabel: Nights guests have stayed in our homes since 2025
 steps:
   eyebrow: How we get started
   heading: 3 steps to hands-off
@@ -88,6 +92,15 @@ steps:
       text: >-
         Guests, cleaning and upkeep become our job. You get a statement every
         month.
+testimonials:
+  - quote: >-
+      Working with Happy Hocking has made owning and renting The Johnny not
+      only possible, but about as easy as I could have hoped for as a
+      first-time short-term rental owner. Natalie and team take great care of
+      our (sometimes very needy) guests, and take care of everything at the
+      property. I can't recommend them highly enough.
+    name: Jake
+    home: The Johnny
 form:
   eyebrow: Get in touch
   heading: Let's talk about your home
