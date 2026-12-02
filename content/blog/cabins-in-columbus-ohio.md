@@ -1,24 +1,47 @@
 ---
 title: "Cabins in Columbus, Ohio: where to find them an hour away"
-seoTitle: "Cabins in Columbus, Ohio: an hour to Hocking Hills"
 draft: false
-description: Looking for cabins in Columbus, Ohio? The real cabin country starts about an hour southeast, in the Hocking Hills. How to pick one with a pool and a hot tub.
+description: >-
+  Looking for cabins in Columbus, Ohio? The real cabin country starts about an
+  hour southeast, in the Hocking Hills. How to pick one with a pool and a hot
+  tub.
 date: 2026-11-15
-updated: 2026-11-15
 category: Cabin guides
 cover: /images/cabins/rickenbacker-ridge/pool/rickenbacker-ridge-pool-010.jpg
-coverAlt: Rickenbacker Ridge from above with its pool and hot tub, one of our cabins close to Columbus, Ohio
+coverAlt: >-
+  Rickenbacker Ridge from above with its pool and hot tub, one of our cabins
+  close to Columbus, Ohio
+seoTitle: "Cabins in Columbus, Ohio: an hour to Hocking Hills"
+updated: 2026-11-15
 faqs:
   - q: Are there cabins in Columbus, Ohio with hot tubs?
-    a: If you're searching for cabins in Columbus, Ohio with hot tubs, look about an hour southeast of the city. Every one of our Hocking Hills cabins has a private hot tub that's open all year, plus a pool that's open in season. The closest, Valhalla Hills near Lancaster, is about 45 minutes from Columbus.
+    a: >-
+      If you're searching for cabins in Columbus, Ohio with hot tubs, look about
+      an hour southeast of the city. Every one of our Hocking Hills cabins has a
+      private hot tub that's open all year, plus a pool that's open in season.
+      The closest, Valhalla Hills near Lancaster, is about 45 minutes from
+      Columbus.
   - q: What is the closest cabin to Columbus?
-    a: Valhalla Hills is our closest cabin to Columbus, about 45 minutes away on a hilltop near Lancaster. It sleeps 29, with a saltwater pool, an 8-person hot tub and a sauna. Rickenbacker Ridge in Sugar Grove is the next closest and sleeps 13. Our other cabins are deeper in the Hocking Hills, about an hour from the city.
+    a: >-
+      Valhalla Hills is our closest cabin to Columbus, about 45 minutes away on
+      a hilltop near Lancaster. It sleeps 29, with a saltwater pool, an 8-person
+      hot tub and a sauna. Rickenbacker Ridge in Sugar Grove is the next closest
+      and sleeps 13. Our other cabins are deeper in the Hocking Hills, about an
+      hour from the city.
   - q: Can I book a cabin near Columbus for 1 night?
-    a: No. Our cabins have a 2-night minimum, and holidays and peak season may need 3. For a trip this close to home, 2 nights is the right length anyway. You can leave Columbus after work on Friday, have 1 full day with no driving at all and still be home by Sunday afternoon.
+    a: >-
+      No. Our cabins have a 2-night minimum, and holidays and peak season may
+      need 3. For a trip this close to home, 2 nights is the right length
+      anyway. You can leave Columbus after work on Friday, have 1 full day with
+      no driving at all and still be home by Sunday afternoon.
   - q: How do I get from Columbus to the Hocking Hills?
-    a: From Columbus, take US-33 southeast through Lancaster to Logan. It's a divided highway most of the way, and the whole drive is about an hour. For Old Man's Cave, exit at State Route 664 in Logan and head south. Your cabin's exact address and directions arrive with your booking confirmation.
+    a: >-
+      From Columbus, take US-33 southeast through Lancaster to Logan. It's a
+      divided highway most of the way, and the whole drive is about an hour. For
+      Old Man's Cave, exit at State Route 664 in Logan and head south. Your
+      cabin's exact address and directions arrive with your booking
+      confirmation.
 ---
-
 Looking for cabins in Columbus, Ohio? Here's the short answer: the city itself has very few, and the ones worth the trip are about an hour southeast, in the Hocking Hills. That's where the woods, the hot tubs and the fire pits are, and it's close enough to leave after work and be in the water by dinner.
 
 Most of our guests come from Columbus, so we've heard the question a lot. This is how we'd help a neighbor choose.
@@ -40,10 +63,10 @@ About an hour, depending on where in Columbus you start. Our cabins are spread a
 
 ## Cabin rentals near Columbus, Ohio, by group size
 
-Every one of our cabin rentals near Columbus, Ohio has a private pool, a hot tub and a fire pit. Pick by head count.
+Most of our cabin rentals near Columbus, Ohio have a private pool, and every one has a hot tub and a fire pit. Pick by head count.
 
 | Cabin | Sleeps | Town | Known for |
-| --- | --- | --- | --- |
+| ------------------------------------------------------------ | ------ | ----------- | ----------------------------------------------------- |
 | [Dunkle Creek](/cabins/dunkle-creek) | 6 | McArthur | A black A-frame in the woods |
 | [Lazy Deer Retreat](/cabins/lazy-deer-retreat) | 8 | Logan | A private sauna, 5 minutes from Old Man's Cave |
 | [Pickle Hill](/cabins/pickle-hill) | 10 | Logan | A regulation pickleball court in its own barn |
