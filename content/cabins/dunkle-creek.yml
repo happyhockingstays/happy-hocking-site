@@ -15,9 +15,10 @@ chips:
   - A-frame
   - Hot tub
   - Fire pit
-  - Game room
-blurb: A cozy black Hocking Hills A-frame cabin for 6, 15 minutes from Ash Cave.
-  Soak in the hot tub, light the fire pit and let the woods do the rest.
+  - Pool
+blurb: >-
+  A cozy black Hocking Hills A-frame cabin for 6, 15 minutes from Ash Cave. Soak
+  in the hot tub, light the fire pit and let the woods do the rest.
 aboutHeading: An A-frame cabin in Ohio, made for slowing down
 about: >-
   Dunkle Creek is a black Hocking Hills A-frame cabin in McArthur, Ohio, 15
@@ -43,18 +44,21 @@ bookingWidget: |-
     data-theme="default">
   </script>
 heroImage: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-006.jpg
-heroAlt: Black A-frame cabin at Dunkle Creek in Hocking Hills, seen from the
-  yard, with a balcony and covered deck
+heroAlt: >-
+  Black A-frame cabin at Dunkle Creek in Hocking Hills, seen from the yard, with
+  a balcony and covered deck
 keyShots:
   - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-002.jpg
-    alt: Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in the
+    alt: >-
+      Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in the
       woods
   - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-003.jpg
     alt: Covered hot tub at Dunkle Creek with curtains and a view of the meadow
   - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-008.jpg
     alt: Fire pit with Adirondack chairs at Dunkle Creek, with the A-frame behind
   - image: /images/cabins/dunkle-creek/living-room/dunkle-creek-living-room-001.jpg
-    alt: Living room at Dunkle Creek with leather chairs, a sofa and a wall-mounted
+    alt: >-
+      Living room at Dunkle Creek with leather chairs, a sofa and a wall-mounted
       TV
 cardPhotos:
   - image: /images/cabins/dunkle-creek/living-room/dunkle-creek-living-room-003.jpg
@@ -234,45 +238,53 @@ quietHours: 10:00 pm to 8:00 am
 cancellation: standard
 goodToKnow:
   - The A-frame has several levels, with flights of stairs between them
-  - Cell service can be spotty. Save the Wi-Fi password before you arrive and
+  - >-
+    Cell service can be spotty. Save the Wi-Fi password before you arrive and
     use Wi-Fi calling
 faqs:
   - q: How many people does Dunkle Creek sleep?
-    a: "6 guests across 2 bedrooms: a king bed in the top-floor loft, and a queen
-      bed with built-in bunk beds in the basement. There are 2.5 baths."
+    a: >-
+      6 guests across 2 bedrooms: a king bed in the top-floor loft, and a queen
+      bed with built-in bunk beds in the basement. There are 2.5 baths.
   - q: How close is Dunkle Creek to Ash Cave?
-    a: About 15 minutes. The other main Hocking Hills trails are 20 to 30 minutes
+    a: >-
+      About 15 minutes. The other main Hocking Hills trails are 20 to 30 minutes
       away.
   - q: Is Dunkle Creek an A-frame cabin?
-    a: Yes. It's a black A-frame with tall windows, exposed beams and a king bedroom
-      in the top-floor loft. The levels are linked by flights of stairs.
+    a: >-
+      Yes. It's a black A-frame with tall windows, exposed beams and a king
+      bedroom in the top-floor loft. The levels are linked by flights of stairs.
   - q: Is the pool heated?
     a: No. The pool is open May 15 to October 15. The hot tub is open all year.
   - q: Is there cell service?
-    a: It can be spotty. The cabin has Wi-Fi, so save the password before you arrive
-      and turn on Wi-Fi calling.
+    a: >-
+      It can be spotty. The cabin has Wi-Fi, so save the password before you
+      arrive and turn on Wi-Fi calling.
   - q: What time are check-in and check-out?
     a: Check-in is 4:00 pm and check-out is 11:00 am.
   - q: Is there a minimum stay?
     a: 2 nights. Holiday and peak-season stays may need 3.
   - q: What is the cancellation policy?
-    a: Full refund up to 60 days before check-in and 50% up to 30 days before. After
-      that, stays are non-refundable.
+    a: >-
+      Full refund up to 60 days before check-in and 50% up to 30 days before.
+      After that, stays are non-refundable.
 similar:
   - content/cabins/lazy-deer-retreat.yml
   - content/cabins/pickle-hill.yml
 airbnbRating: "4.92"
 airbnbReviews: 75
 seoTitle: "Dunkle Creek: Hocking Hills A-frame cabin with a hot tub"
-seoDescription: Dunkle Creek is a cozy Hocking Hills A-frame cabin near
-  McArthur, Ohio, 15 minutes from Ash Cave. Sleeps 6, with a hot tub, fire pit,
-  game room and pool.
+seoDescription: >-
+  Dunkle Creek is a cozy Hocking Hills A-frame cabin near McArthur, Ohio, 15
+  minutes from Ash Cave. Sleeps 6, with a hot tub, fire pit, game room and pool.
 gallery:
   - name: Pool
     images:
       - image: /images/cabins/dunkle-creek/pool/dunkle-creek-pool-001.jpg
         caption: Pool · Pool deck beside the A-frame, open May 15 to October 15
-        alt: Black A-frame cabin at Dunkle Creek with its pool deck and wooded hillside
+        alt: >-
+          Black A-frame cabin at Dunkle Creek with its pool deck and wooded
+          hillside
       - image: /images/cabins/dunkle-creek/pool/dunkle-creek-pool-002.jpg
         caption: Pool · Loungers and a view of the hills
         alt: Pool on the deck at Dunkle Creek with loungers and a view of the hills
@@ -281,16 +293,21 @@ gallery:
         alt: Pool deck at Dunkle Creek with loungers and steps up to the A-frame
       - image: /images/cabins/dunkle-creek/pool/dunkle-creek-pool-004.jpg
         caption: Pool · Overlooking a meadow and wooded hills
-        alt: Pool and loungers at Dunkle Creek overlooking a meadow and wooded hills
+        alt: >-
+          Pool and loungers at Dunkle Creek overlooking a meadow and wooded
+          hills
   - name: Exterior
     images:
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-001.jpg
         caption: Front · Black A-frame with a wide deck
-        alt: Front of the black A-frame at Dunkle Creek with its wide deck and stairs
+        alt: >-
+          Front of the black A-frame at Dunkle Creek with its wide deck and
+          stairs
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-002.jpg
         caption: Aerial view · Tucked into the woods
-        alt: Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in the
-          woods
+        alt: >-
+          Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in
+          the woods
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-003.jpg
         caption: Hot tub · Seats 4 to 5, open all year, under the covered deck
         alt: Covered hot tub at Dunkle Creek with curtains and a view of the meadow
@@ -302,14 +319,17 @@ gallery:
         alt: Side of the A-frame at Dunkle Creek with its deck, grill and balcony
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-006.jpg
         caption: A-frame · Balcony and covered deck
-        alt: Black A-frame at Dunkle Creek seen from the yard, with a balcony and
+        alt: >-
+          Black A-frame at Dunkle Creek seen from the yard, with a balcony and
           covered deck
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-007.jpg
         caption: Deck · Propane grill (propane included) and rocking chairs
         alt: Deck at Dunkle Creek with a propane grill and rocking chairs
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-008.jpg
         caption: Fire pit · Adirondack chairs, firewood included
-        alt: Fire pit with Adirondack chairs at Dunkle Creek, with the A-frame behind
+        alt: >-
+          Fire pit with Adirondack chairs at Dunkle Creek, with the A-frame
+          behind
       - image: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-009.jpg
         caption: Fire pit · In the woods, stocked with firewood
         alt: Fire pit in the woods at Dunkle Creek with a stack of firewood
@@ -325,64 +345,80 @@ gallery:
   - name: Bedrooms
     images:
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-1-001.jpg
-        caption: Bedroom 1 · King bed in the top-floor loft, ensuite bath with a soaking
-          tub
+        caption: >-
+          Bedroom 1 · King bed in the top-floor loft, ensuite bath with a
+          soaking tub
         alt: King bed and a soaking tub in the loft bedroom at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-1-002.jpg
-        caption: Bedroom 1 · King bed in the top-floor loft, ensuite bath with a soaking
-          tub
+        caption: >-
+          Bedroom 1 · King bed in the top-floor loft, ensuite bath with a
+          soaking tub
         alt: King bed under the A-frame beams in the loft bedroom at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-1-003.jpg
-        caption: Bedroom 1 · King bed in the top-floor loft, ensuite bath with a soaking
-          tub
+        caption: >-
+          Bedroom 1 · King bed in the top-floor loft, ensuite bath with a
+          soaking tub
         alt: Loft bedroom at Dunkle Creek with a king bed and tall A-frame windows
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-1-004.jpg
-        caption: Bedroom 1 · King bed in the top-floor loft, ensuite bath with a soaking
-          tub
+        caption: >-
+          Bedroom 1 · King bed in the top-floor loft, ensuite bath with a
+          soaking tub
         alt: View from the loft at Dunkle Creek down to the living room
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-2-001.jpg
-        caption: Bedroom 2 · Queen bed and twin bunk beds, sleeps 4, basement, full bath
-          across the hall
+        caption: >-
+          Bedroom 2 · Queen bed and twin bunk beds, sleeps 4, basement, full
+          bath across the hall
         alt: Queen bed and built-in bunk beds in Bedroom 2 at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-2-002.jpg
-        caption: Bedroom 2 · Queen bed and twin bunk beds, sleeps 4, basement, full bath
-          across the hall
+        caption: >-
+          Bedroom 2 · Queen bed and twin bunk beds, sleeps 4, basement, full
+          bath across the hall
         alt: Built-in bunk beds beside the queen bed in Bedroom 2 at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bedrooms/dunkle-creek-bedroom-2-003.jpg
-        caption: Bedroom 2 · Queen bed and twin bunk beds, sleeps 4, basement, full bath
-          across the hall
+        caption: >-
+          Bedroom 2 · Queen bed and twin bunk beds, sleeps 4, basement, full
+          bath across the hall
         alt: Built-in bunk beds with a ladder in Bedroom 2 at Dunkle Creek
   - name: Bathrooms and laundry
     images:
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-1-001.jpg
-        caption: Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite to
-          Bedroom 1
+        caption: >-
+          Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite
+          to Bedroom 1
         alt: Freestanding bathtub in the loft bathroom at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-1-002.jpg
-        caption: Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite to
-          Bedroom 1
+        caption: >-
+          Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite
+          to Bedroom 1
         alt: Freestanding bathtub by the A-frame window in the loft at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-1-003.jpg
-        caption: Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite to
-          Bedroom 1
-        alt: Bathroom 1 at Dunkle Creek with a wood vanity, round mirror and walk-in
-          shower
+        caption: >-
+          Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite
+          to Bedroom 1
+        alt: >-
+          Bathroom 1 at Dunkle Creek with a wood vanity, round mirror and
+          walk-in shower
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-1-004.jpg
-        caption: Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite to
-          Bedroom 1
+        caption: >-
+          Bathroom 1 · Top-floor loft, walk-in shower and soaking tub, ensuite
+          to Bedroom 1
         alt: Vanity and round mirror in Bathroom 1 at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-2-001.jpg
-        caption: Bathroom 2 · Basement, tub and shower plus the washer and dryer, across
-          from Bedroom 2
-        alt: Bathroom 2 at Dunkle Creek with a vanity, shower and stacked washer and
-          dryer
+        caption: >-
+          Bathroom 2 · Basement, tub and shower plus the washer and dryer,
+          across from Bedroom 2
+        alt: >-
+          Bathroom 2 at Dunkle Creek with a vanity, shower and stacked washer
+          and dryer
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-2-002.jpg
-        caption: Bathroom 2 · Basement, tub and shower plus the washer and dryer, across
-          from Bedroom 2
+        caption: >-
+          Bathroom 2 · Basement, tub and shower plus the washer and dryer,
+          across from Bedroom 2
         alt: Bathtub and shower with patterned tile in Bathroom 2 at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-bathroom-2-003.jpg
-        caption: Bathroom 2 · Basement, tub and shower plus the washer and dryer, across
-          from Bedroom 2
+        caption: >-
+          Bathroom 2 · Basement, tub and shower plus the washer and dryer,
+          across from Bedroom 2
         alt: Stacked washer and dryer in Bathroom 2 at Dunkle Creek
       - image: /images/cabins/dunkle-creek/bathrooms-laundry/dunkle-creek-half-bath-001.jpg
         caption: Half bath · Middle floor, off the kitchen
@@ -394,12 +430,14 @@ gallery:
     images:
       - image: /images/cabins/dunkle-creek/living-room/dunkle-creek-living-room-001.jpg
         caption: Living room · Middle floor, with a smart TV
-        alt: Living room at Dunkle Creek with leather chairs, a sofa and a wall-mounted
-          TV
+        alt: >-
+          Living room at Dunkle Creek with leather chairs, a sofa and a
+          wall-mounted TV
       - image: /images/cabins/dunkle-creek/living-room/dunkle-creek-living-room-002.jpg
         caption: Living room · Electric fireplace between tall windows
-        alt: Electric fireplace and TV between tall windows in the Dunkle Creek living
-          room
+        alt: >-
+          Electric fireplace and TV between tall windows in the Dunkle Creek
+          living room
       - image: /images/cabins/dunkle-creek/living-room/dunkle-creek-living-room-003.jpg
         caption: Living room · Stairs up to the loft
         alt: Living room at Dunkle Creek with leather chairs and stairs to the loft
@@ -433,14 +471,19 @@ gallery:
     images:
       - image: /images/cabins/dunkle-creek/basement-game-room/dunkle-creek-basement-game-room-001.jpg
         caption: Game room · Basement, with a smart TV
-        alt: Basement game room at Dunkle Creek with a leather sofa and wall-mounted TV
+        alt: >-
+          Basement game room at Dunkle Creek with a leather sofa and
+          wall-mounted TV
       - image: /images/cabins/dunkle-creek/basement-game-room/dunkle-creek-basement-game-room-002.jpg
         caption: Game room · Electric fireplace and a wall game board
-        alt: Basement lounge at Dunkle Creek with an electric fireplace and a wall game
-          board
+        alt: >-
+          Basement lounge at Dunkle Creek with an electric fireplace and a wall
+          game board
       - image: /images/cabins/dunkle-creek/basement-game-room/dunkle-creek-basement-game-room-003.jpg
         caption: Game room · Shuffleboard and darts
-        alt: Shuffleboard table and dartboard in the basement game room at Dunkle Creek
+        alt: >-
+          Shuffleboard table and dartboard in the basement game room at Dunkle
+          Creek
       - image: /images/cabins/dunkle-creek/basement-game-room/dunkle-creek-basement-game-room-004.jpg
         caption: Game room · Shuffleboard table
         alt: Shuffleboard table in the basement game room at Dunkle Creek
