@@ -1,24 +1,46 @@
 ---
 title: "Buy a cabin in Ohio: what to know before you buy in the Hocking Hills"
-seoTitle: Buy a cabin in Ohio as a rental | Happy Hocking Stays
 draft: false
-description: Thinking about how to buy a cabin in Ohio? What makes a Hocking Hills cabin rent well, the rules and taxes to check and who runs it once it's yours.
+description: >-
+  Thinking about how to buy a cabin in Ohio? What makes a Hocking Hills cabin
+  rent well, the rules and taxes to check and who runs it once it's yours.
 date: 2026-11-16
-updated: 2026-11-16
 category: For owners
 cover: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-002.jpg
-coverAlt: Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in the woods, a Hocking Hills cabin we co-host
+coverAlt: >-
+  Aerial view of the Dunkle Creek A-frame, pool deck and gravel drive in the
+  woods, a Hocking Hills cabin we co-host
+seoTitle: Buy a cabin in Ohio as a rental | Happy Hocking Stays
+updated: 2026-11-16
 faqs:
   - q: What should I look for when I buy a cabin in Ohio to rent out?
-    a: When you buy a cabin in Ohio to rent out, start with the drive to the trails, how many guests it can sleep and what's on site, like a pool, a hot tub, a game room or a court. Then check the county, any city or HOA rules, the septic system and the driveway before you make an offer.
+    a: >-
+      When you buy a cabin in Ohio to rent out, start with the drive to the
+      trails, how many guests it can sleep and what's on site, like a pool, a
+      hot tub, a game room or a court. Then check the county, any city or HOA
+      rules, the septic system and the driveway before you make an offer.
   - q: Where can I find cabins for sale in the Hocking Hills?
-    a: Cabins for sale in the Hocking Hills are listed on the big real estate sites and with local agents. Search by town as well as by region. Logan, Laurelville, Sugar Grove, McArthur and the Lancaster area all have homes that guests book for a Hocking Hills trip. Check the county on the parcel record, since it decides the lodging tax.
+    a: >-
+      Cabins for sale in the Hocking Hills are listed on the big real estate
+      sites and with local agents. Search by town as well as by region. Logan,
+      Laurelville, Sugar Grove, McArthur and the Lancaster area all have homes
+      that guests book for a Hocking Hills trip. Check the county on the parcel
+      record, since it decides the lodging tax.
   - q: Can I use my Hocking Hills cabin myself?
-    a: Yes, you can use your Hocking Hills cabin yourself and block dates for your own trips. Keep count, though. The IRS treats a rental home as a residence if you use it for more than 14 days a year or 10% of the days it's rented, whichever is greater. That limits deductions. A CPA can tell you how it applies to you.
+    a: >-
+      Yes, you can use your Hocking Hills cabin yourself and block dates for
+      your own trips. Keep count, though. The IRS treats a rental home as a
+      residence if you use it for more than 14 days a year or 10% of the days
+      it's rented, whichever is greater. That limits deductions. A CPA can tell
+      you how it applies to you.
   - q: Do I need to live near the Hocking Hills to own a rental cabin?
-    a: No, but someone local has to be close. Guests need fast answers, the home needs a clean after every stay and repairs can't wait for your next visit. A local co-host covers that. Hocking County's draft rental rules would also require a local contact who can get to the home quickly, so plan for one from the start.
+    a: >-
+      No, but someone local has to be close. Guests need fast answers, the home
+      needs a clean after every stay and repairs can't wait for your next visit.
+      A local co-host covers that. Hocking County's draft rental rules would
+      also require a local contact who can get to the home quickly, so plan for
+      one from the start.
 ---
-
 If you want to buy a cabin in Ohio that pays its way as a rental, the Hocking Hills are where most people start looking. The area draws an estimated 4 million visitors a year, and it's about an hour from Columbus. What decides whether a cabin works is the home itself, the rules where it sits and who runs it.
 
 We co-host vacation homes across the Hocking Hills, and plenty of the owners we work with came to us while they were buying. This is what we'd tell a friend before they make an offer. It isn't financial, legal or tax advice, so bring your lender, agent and accountant in early.
@@ -48,9 +70,9 @@ Before you fall for a listing, check which county it's in. Mailing addresses don
 
 ## What makes a Hocking Hills cabin rent well
 
-Guests search by feature as much as by place. Here's what we see them look for, and what every home we host has in common.
+Guests search by feature as much as by place. Here's what we see them look for, and what the homes we host have in common.
 
-- **A private pool and a hot tub.** Every cabin we host has both. Pools are seasonal: May 15 to October 15 at most of our homes and April 15 to November 30 at Clouds Reach. Hot tubs run all year. Guests search for [cabins with private pools](/hocking-hills-cabins-with-pool) by name.
+- **A private pool and a hot tub.** Most of the cabins we host have a private pool, and all have a private hot tub. Pools are seasonal: May 15 to October 15 at most of our homes and April 15 to November 30 at Clouds Reach. Hot tubs run all year. Guests search for [cabins with private pools](/hocking-hills-cabins-with-pool) by name.
 - **Room for a group.** Reunions and friends' trips need a home that sleeps 10 or more, with enough bathrooms and a big table. See our [cabin rentals for large groups](/hocking-hills-large-group-cabins) for what that looks like.
 - **Something to do without leaving.** A game room, a court, a pond or a lake gives a cabin its story. Think of Pickle Hill's regulation pickleball barn or the sports barn at The Farm.
 - **An easy arrival.** A driveway guests can handle in winter, clear directions and a smooth check-in.
