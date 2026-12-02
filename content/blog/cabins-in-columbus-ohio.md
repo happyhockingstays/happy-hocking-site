@@ -18,7 +18,8 @@ faqs:
     a: >-
       If you're searching for cabins in Columbus, Ohio with hot tubs, look about
       an hour southeast of the city. Every one of our Hocking Hills cabins has a
-      private hot tub that's open all year, plus a pool that's open in season.
+      private hot tub that's open all year, and most have a pool that's open in
+      season.
       The closest, Valhalla Hills near Lancaster, is about 45 minutes from
       Columbus.
   - q: What is the closest cabin to Columbus?

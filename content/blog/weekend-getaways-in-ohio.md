@@ -14,7 +14,7 @@ faqs:
   - q: What are some cheap weekend getaways in Ohio?
     a: The cheapest ones lean on free things. Ohio's state parks cost nothing to enter, so the Hocking Hills trails, Lake Logan's beach and the Ash Cave walk are free. Split a big cabin with friends or family, cook in and book direct to skip the booking-site service fees.
   - q: Are there adults-only getaways in Ohio?
-    a: Our cabins aren't adults-only, but every stay is private. You get the whole house, pool and hot tub, with no other guests sharing them. For a grown-up weekend, plan around a winery, a quiet trail early in the morning and stargazing at the John Glenn Astronomy Park, open on clear Friday and Saturday nights from March to late November.
+    a: Our cabins aren't adults-only, but every stay is private. You get the whole house and hot tub, with no other guests sharing them. For a grown-up weekend, plan around a winery, a quiet trail early in the morning and stargazing at the John Glenn Astronomy Park, open on clear Friday and Saturday nights from March to late November.
   - q: When is the best time for a weekend trip in Ohio?
     a: Every season works for a weekend trip in Ohio, for different reasons. Spring has the fullest waterfalls, summer has the pools and fall has the color. Winter has ice on the cliffs and the quietest trails. Fall weekends and holidays book first, so plan those 2 to 3 months ahead.
 ---
@@ -28,7 +28,7 @@ We host weekend guests from every corner of the state. These are the trip ideas 
 - **It's close.** About an hour from Columbus, so most of central Ohio can be here by dinner on a Friday
 - **It's free to explore.** Ohio's state parks cost nothing to enter, and [Hocking Hills State Park](https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/hocking-hills-state-park) is open every day of the year
 - **It changes with the seasons.** Wildflowers in spring, shady gorges in summer, color in fall and ice in winter
-- **The cabin is part of the trip.** Every one of our cabins has a private hot tub and a fire pit, and a pool that's open in season
+- **The cabin is part of the trip.** Every one of our cabins has a private hot tub and a fire pit, and most have a pool that's open in season
 
 The park's best-known trails are short. [Old Man's Cave](/blog/old-mans-cave) is a 1-mile gorge trail. [Ash Cave](/blog/ash-cave) is a paved quarter mile to the largest recess cave in Ohio. You can see both on a Saturday morning and still have the afternoon for the pool.
 

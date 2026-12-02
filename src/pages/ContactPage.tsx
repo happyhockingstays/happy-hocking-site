@@ -25,7 +25,7 @@ export function ContactPage() {
         <div className="container-x">
           <p className="eyebrow">Contact</p>
           <h1 className="h-display mt-3">Happy to help</h1>
-          <p className="lead mt-4 max-w-2xl">Pick a topic and your note goes straight to the right person. We typically reply within an hour.</p>
+          <p className="lead mt-4 max-w-2xl">Pick a topic and your note goes straight to the right person. We'll get back to you soon.</p>
         </div>
       </section>
 

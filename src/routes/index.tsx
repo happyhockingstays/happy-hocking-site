@@ -7,7 +7,7 @@ export const Route = createFileRoute('/')({
   head: () =>
     seo({
       title: 'Cabins in Hocking Hills with pools | Happy Hocking Stays',
-      description: 'Cabins in Hocking Hills, Ohio for groups of 6 to 29. All our Hocking Hills cabins have a private pool and hot tub. Book direct and skip the booking-site fees.',
+      description: 'Cabins in Hocking Hills, Ohio for groups of 6 to 29, each with a private hot tub and most with a pool. Book direct and skip the booking-site fees.',
       path: '/',
       image: pages.home.hero.image || undefined,
       jsonLd: [orgJsonLd(), websiteJsonLd()],

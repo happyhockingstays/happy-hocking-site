@@ -73,7 +73,7 @@ export function StayForm() {
       cabin: (form.elements.namedItem('cabin') as HTMLSelectElement | null)?.value || undefined,
     }),
   )
-  if (state === 'sent') return <Sent title="Got it. Thanks for reaching out" text="We typically reply within an hour." />
+  if (state === 'sent') return <Sent title="Got it. Thanks for reaching out" text="We'll get back to you soon." />
   return (
     <form name="contact" method="POST" onSubmit={onSubmit} className="grid gap-5">
       <input type="hidden" name="form-name" value="contact" />
