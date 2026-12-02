@@ -1,26 +1,52 @@
 ---
-title: 'Vacation rental by owner in Ohio: why book direct'
-seoTitle: Vacation rental by owner in Ohio | Happy Hocking Stays
+title: "Vacation rental by owner in Ohio: why book direct"
 draft: false
-description: 'Want a vacation rental by owner in Ohio? Book direct with the local hosts: it costs less than a booking site, with real answers fast and help picking a cabin.'
+description: >-
+  Want a vacation rental by owner in Ohio? Book direct with the local hosts: it
+  costs less than a booking site, with real answers fast and help picking a
+  cabin.
 date: 2026-09-03
-updated: 2026-11-12
 category: Why book with us
 cover: /images/cabins/rickenbacker-ridge/backyard-fire-pit/rickenbacker-ridge-backyard-fire-pit-004.jpg
-coverAlt: S'mores at the fire pit at Rickenbacker Ridge, a Hocking Hills cabin you can book direct
+coverAlt: >-
+  S'mores at the fire pit at Rickenbacker Ridge, a Hocking Hills cabin you can
+  book direct
+seoTitle: Vacation rental by owner in Ohio | Happy Hocking Stays
+updated: 2026-11-12
 faqs:
   - q: Is it cheaper to book direct than on a booking site?
-    a: Yes. When you book direct, no booking site is involved, so there's no service fee at checkout and no booking-site commission in your rate. Booking sites work differently. Vrbo adds a traveler service fee at checkout, and Airbnb takes its fee from the host. Booking direct means the same cabin and the same team for less.
+    a: >-
+      Yes. When you book direct, no booking site is involved, so there's no
+      service fee at checkout and no booking-site commission in your rate.
+      Booking sites work differently. Vrbo adds a traveler service fee at
+      checkout, and Airbnb takes its fee from the host. Booking direct means the
+      same cabin and the same team for less.
   - q: How do payments work when I book direct?
-    a: Pick your dates on any cabin's page and book online. Most major credit cards are accepted, and you can pay in up to 3 installments that line up with the cancellation policy. Every direct booking comes with a rental agreement that you sign online, and your check-in details land in your inbox before you arrive.
+    a: >-
+      Pick your dates on any cabin's page and book online. Most major credit
+      cards are accepted, and you can pay in up to 3 installments that line up
+      with the cancellation policy. Every direct booking comes with a rental
+      agreement that you sign online, and your check-in details land in your
+      inbox before you arrive.
   - q: Can I rent a cabin near Hocking Hills State Park by owner?
-    a: You can book ours direct with the local team who runs them, which is what most people mean by "by owner". Our cabins are private homes near Hocking Hills State Park. Lazy Deer Retreat is about 5 minutes from Old Man's Cave, and most of our cabins are 20 to 30 minutes from the main trails.
+    a: >-
+      You can book ours direct with the local team who runs them, which is what
+      most people mean by "by owner". Our cabins are private homes near Hocking
+      Hills State Park. Lazy Deer Retreat is about 5 minutes from Old Man's
+      Cave, and most of our cabins are 20 to 30 minutes from the main trails.
   - q: What is the cancellation policy when I book direct?
-    a: Most of our cabins offer a full refund up to 60 days before check-in and 50% up to 30 days before. Valhalla Hills and Loch Llyn use 90 and 60 days. After that, stays are non-refundable. The exact policy for each cabin is on its page, and it's in your rental agreement too.
+    a: >-
+      Most of our cabins offer a full refund up to 60 days before check-in and
+      50% up to 30 days before. Valhalla Hills and Loch Llyn use 90 and 60 days.
+      After that, stays are non-refundable. The exact policy for each cabin is
+      on its page, and it's in your rental agreement too.
   - q: Who will I talk to when I book direct?
-    a: Us. Happy Hocking Stays is a small local team, and we look after every cabin ourselves. Before you book, we'll help you pick the right home for your group. During your stay, you reach a real person who knows the cabin. We typically reply within an hour.
+    a: >-
+      Us. Happy Hocking Stays is a small local team, and we look after every
+      cabin ourselves. Before you book, we'll help you pick the right home for
+      your group. During your stay, you reach a real person who knows the cabin.
+      We typically reply within an hour.
 ---
-
 Searching for a vacation rental by owner in Ohio usually means one thing: you want to deal with real people, not a faceless booking site. When you're planning a trip to the Hocking Hills, you'll find our cabins in a few different places online. So it's fair to ask: does it matter where you book? We think it does, and we want to be completely honest about why. We're a small family-owned business, and booking directly with us is the best way to experience our homes. Here's what it really gets you.
 
 ## What a vacation rental by owner in Ohio really gets you
@@ -43,7 +69,7 @@ When you book directly with us, there's no booking site at all. No service fee a
 
 When people look for Hocking Hills rentals by owner, what they usually want is the host on the other end of the line. That's us. Dave, Natalie and our local crew look after every cabin, from the first message to the last clean, so the person who answers your question is the person who knows the home. You can [meet the team](/about) before you book.
 
-Every cabin we host has a private pool and a hot tub, and they range from a cozy A-frame for 6 to lake and hilltop estates for 29. Compare them on our [Hocking Hills cabin rentals](/cabins) page.
+Most of the cabins we host have a private pool, and all have a private hot tub. They range from a cozy A-frame for 6 to lake and hilltop estates for 29. Compare them on our [Hocking Hills cabin rentals](/cabins) page.
 
 ## What "handled" actually looks like
 
