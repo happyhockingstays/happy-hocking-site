@@ -1,27 +1,53 @@
 ---
 title: "Cabins with pools in Ohio: private pools and pool season"
-seoTitle: "Cabins with pools in Ohio: pool season | Happy Hocking Stays"
 draft: false
-description: Cabins with pools in Ohio from local hosts. Which of our Hocking Hills pools are heated or saltwater, when each opens and which cabin fits your group.
+description: >-
+  Cabins with pools in Ohio from local hosts. Which of our Hocking Hills pools
+  are heated or saltwater, when each opens and which cabin fits your group.
 date: 2026-11-18
-updated: 2026-11-18
 category: Cabin guides
 cover: /images/cabins/valhalla-hills/pool/valhalla-hills-pool-003.jpg
-coverAlt: Saltwater pool and patio at Valhalla Hills, one of our cabins with pools in Ohio, with the stone and wood house behind it
+coverAlt: >-
+  Saltwater pool and patio at Valhalla Hills, one of our cabins with pools in
+  Ohio, with the stone and wood house behind it
+seoTitle: "Cabins with pools in Ohio: pool season | Happy Hocking Stays"
+updated: 2026-11-18
 faqs:
   - q: Which Ohio vacation rentals with a private pool suit a small group?
-    a: Dunkle Creek, Lazy Deer Retreat and Pickle Hill each have a private pool and room for a small group. Dunkle Creek sleeps 6, Lazy Deer sleeps 8 and Pickle Hill sleeps 10, with a saltwater pool. All 3 pools are open May 15 to October 15, and no other guests use them.
+    a: >-
+      Dunkle Creek, Lazy Deer Retreat and Pickle Hill each have a private pool
+      and room for a small group. Dunkle Creek sleeps 6, Lazy Deer sleeps 8 and
+      Pickle Hill sleeps 10, with a saltwater pool. All 3 pools are open May 15
+      to October 15, and no other guests use them.
   - q: Do any of your cabins have an indoor pool?
-    a: No, every pool at our cabins is outdoors, so swimming follows the season. Clouds Reach's heated saltwater pool has the longest run, April 15 to November 30. The rest are open May 15 to October 15. Outside those dates there's no swimming at our cabins, indoors or out.
+    a: >-
+      No, every pool at our cabins is outdoors, so swimming follows the season.
+      Clouds Reach's heated saltwater pool has the longest run, April 15 to
+      November 30. The rest are open May 15 to October 15. Outside those dates
+      there's no swimming at our cabins, indoors or out.
   - q: Are any of the pools saltwater?
-    a: Yes, Clouds Reach, Pickle Hill and Valhalla Hills have saltwater pools. A saltwater pool still uses chlorine, which a generator makes from the salt. The pool at Clouds Reach is also heated and open April 15 to November 30. Pickle Hill and Valhalla Hills follow our usual dates, May 15 to October 15.
+    a: >-
+      Yes, Clouds Reach, Pickle Hill and Valhalla Hills have saltwater pools. A
+      saltwater pool still uses chlorine, which a generator makes from the salt.
+      The pool at Clouds Reach is also heated and open April 15 to November 30.
+      Pickle Hill and Valhalla Hills follow our usual dates, May 15 to October
+      15.
   - q: When can we swim at Lake Logan?
-    a: You can swim at Lake Logan's 527-foot public beach on the north shore during daylight hours, in the designated areas only. Restrooms are the only amenity there, according to the Ohio Department of Natural Resources. The beach is about 15 minutes from Clouds Reach and Pickle Hill, if you want a lake swim on a day the cabin pool is closed.
+    a: >-
+      You can swim at Lake Logan's 527-foot public beach on the north shore
+      during daylight hours, in the designated areas only. Restrooms are the
+      only amenity there, according to the Ohio Department of Natural Resources.
+      The beach is about 15 minutes from Clouds Reach and Pickle Hill, if you
+      want a lake swim on a day the cabin pool is closed.
   - q: Is there a lifeguard at the cabin pools?
-    a: No, there's no lifeguard at our cabin pools, because each pool is private to your group. Pick an adult to watch the water whenever kids are swimming. The Consumer Product Safety Commission calls this person the Water Watcher. Pools are open May 15 to October 15, and April 15 to November 30 at Clouds Reach.
+    a: >-
+      No, there's no lifeguard at our cabin pools, because each pool is private
+      to your group. Pick an adult to watch the water whenever kids are
+      swimming. The Consumer Product Safety Commission calls this person the
+      Water Watcher. Pools are open May 15 to October 15, and April 15 to
+      November 30 at Clouds Reach.
 ---
-
-Cabins with pools in Ohio are open for swimming only part of the year, so start with the dates. Every one of our Hocking Hills cabins has its own private outdoor pool, open May 15 to October 15. Clouds Reach's heated saltwater pool runs April 15 to November 30.
+Cabins with pools in Ohio are open for swimming only part of the year, so start with the dates. Most of our Hocking Hills cabins have their own private outdoor pool, open May 15 to October 15. Clouds Reach's heated saltwater pool runs April 15 to November 30.
 
 ## What to know about cabins with pools in Ohio
 
@@ -36,7 +62,7 @@ You'll find 2 kinds of Ohio rentals with pools. At lodges and resorts, every gue
 ## Our Ohio vacation rentals with a pool
 
 | Cabin | Sleeps | Heated | Saltwater | Pool open |
-| --- | --- | --- | --- | --- |
+| ------------------------------------------------------------ | ------ | ------ | --------- | ----------------------- |
 | [Dunkle Creek](/cabins/dunkle-creek) | 6 | No | No | May 15 to October 15 |
 | [Lazy Deer Retreat](/cabins/lazy-deer-retreat) | 8 | No | No | May 15 to October 15 |
 | [Pickle Hill](/cabins/pickle-hill) | 10 | No | Yes | May 15 to October 15 |
