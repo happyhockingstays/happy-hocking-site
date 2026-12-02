@@ -23,14 +23,14 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Our story: Natalie is writing it. Until then a labeled placeholder holds the spot. */}
+      {/* Our story. On computers the photo sits under the heading, beside the text (Natalie, Dec 2). On phones it follows the text. */}
       <section className="section sec-cream">
-        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-14">
-          <div className="lg:col-span-4" data-reveal>
+        <div className="container-x grid gap-10 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-14 lg:gap-y-8">
+          <div className="lg:col-span-5" data-reveal>
             <p className="eyebrow">How we got here</p>
             <h2 className="h-section mt-2">{p.story.heading}</h2>
           </div>
-          <div className="lg:col-span-8" data-reveal>
+          <div className="lg:col-span-7 lg:col-start-6 lg:row-span-2 lg:row-start-1" data-reveal>
             {paragraphs.length ? (
               <div className="prose-site max-w-[65ch] text-lg">
                 {paragraphs.map((t) => (
@@ -43,30 +43,34 @@ export function AboutPage() {
                 <p className="meta mt-1">Natalie is writing it. Add it in Pages CMS under Pages, About, Our story</p>
               </div>
             )}
-            {p.story.image ? (
-              <div className="frame shadow-mustard mt-8">
-                <Photo src={p.story.image} alt={p.story.alt} ratio="16 / 9" sizes="(min-width: 1024px) 760px, 100vw" />
-              </div>
-            ) : null}
           </div>
+          {p.story.image ? (
+            <div className="lg:col-span-5 lg:row-start-2" data-reveal>
+              {/* On computers the photo runs down to the end of the story, so the column never looks empty */}
+              <div className="frame shadow-mustard lg:h-full">
+                <Photo src={p.story.image} alt={p.story.alt} className="aspect-[4/3] lg:aspect-auto lg:h-full lg:min-h-[20rem]" sizes="(min-width: 1024px) 480px, 100vw" />
+              </div>
+            </div>
+          ) : null}
         </div>
       </section>
 
       {p.team.members.length ? (
         <section className="section sec-mustard-tint on-tint sec-line">
           <div className="container-x">
-            <div data-reveal>
+            <div className="text-center" data-reveal>
               {p.team.eyebrow ? <p className="eyebrow">{p.team.eyebrow}</p> : null}
               <h2 className="h-section mt-2">{p.team.heading}</h2>
             </div>
-            <ul className="shadow-rotate mt-8 grid max-w-3xl gap-7 sm:grid-cols-2">
+            {/* Centered, however many hosts there are (Natalie, Dec 2) */}
+            <ul className="shadow-rotate mt-8 flex flex-wrap justify-center gap-7">
               {p.team.members.map((m) => (
-                <li key={m.name} className="card overflow-hidden" data-reveal>
+                <li key={m.name} className="card w-full overflow-hidden sm:w-[23rem]" data-reveal>
                   <div className="card-photo">
                     <Photo src={m.photo} alt={`${m.name} of Happy Hocking Stays`} ratio="1 / 1" sizes="(min-width: 640px) 380px, 100vw" label={m.name} position="center top" />
                   </div>
                   <div className="p-5">
-                    <h3 className="h-card">{m.name}</h3>
+                    <h3 className="h-card !text-[clamp(1.625rem,2.6vw,2.125rem)]">{m.name}</h3>
                     {m.role ? <p className="eyebrow mt-1.5 !text-forest">{m.role}</p> : null}
                     {m.bio ? <p className="mt-3">{m.bio}</p> : null}
                   </div>
