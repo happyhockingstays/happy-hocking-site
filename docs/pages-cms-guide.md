@@ -1,6 +1,6 @@
 # Editing the site in Pages CMS
 
-Notes for the Loom walkthrough and the training call. Written for Dave and Natalie.
+How to change the site yourself in Pages CMS (app.pagescms.org). Written for Dave and Natalie.
 
 ## Check a change before it goes live
 
@@ -80,7 +80,7 @@ Full-size photos slow the site down, so shrink them to 2400 pixels wide first.
 The **Upload** button takes one photo at a time, but dragging works for many.
 
 1. In Pages CMS, click **Photos** in the menu and open the folder the photos belong in.
-2. Select the resized photos in Finder and drag them all onto the Pages CMS window.
+2. Select the resized photos in Finder (Mac) or File Explorer (Windows) and drag them all onto the Pages CMS window.
 3. Let go when it says "Drop files here to upload". They upload one after another, so wait until the last one appears.
 
 Each photo saves as its own change, so the preview site rebuilds a few times. That's free and expected.
@@ -97,7 +97,7 @@ On a computer, pointing at a cabin's card (on the Cabins page, the homepage and 
 ## Hide or add a cabin
 
 - **Hide:** open the cabin, turn on **Hide this cabin from the site** and save. Its page and cards disappear. Turn it off to bring it back.
-- **Add:** a new cabin touches a few places beyond its own page: Hospitable, photos, the collection pages and the FAQs. The full checklist is in `docs/adding-a-cabin.md`. The short version: send Cole the Airbnb link, the Dropbox folder of photos and the Hospitable widget code, and he'll build the page in one go. You review it on the preview site before it goes live.
+- **Add:** a new cabin touches a few places beyond its own page: Hospitable, photos, the collection pages and the FAQs. The full checklist is in [Adding a cabin](adding-a-cabin.md). The short version: send Cole the Airbnb link, the Dropbox folder of photos and the Hospitable widget code, and he'll build the page in one go. You review it on the preview site before it goes live.
 
 ## Hospitable widget code
 
@@ -178,4 +178,4 @@ When a guest's review arrives by email:
 
 Post every genuine review. Only skip spam, profanity, personal info or a review from someone who didn't stay. Never copy the guest's private note into Pages CMS.
 
-Stars stay hidden until **Show star ratings** is turned on in **Site settings**. The full walkthrough, the review links for each cabin and the Hospitable message are in `docs/reviews.md`.
+Stars stay hidden until **Show star ratings** is turned on in **Site settings**. The full walkthrough, the review links for each cabin and the Hospitable message are in [Reviews](reviews.md).
