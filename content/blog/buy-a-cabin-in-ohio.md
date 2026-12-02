@@ -107,4 +107,4 @@ Owning a cabin an hour or more from home means someone local has to answer guest
 
 We work as co-hosts, which is different from traditional [short-term rental property management](/blog/short-term-rental-property-management). Many traditional managers collect the booking money, hold it and send you what's left with a statement. With us, your listing stays in your name and its reviews stay yours. Booking payments go straight to you from the booking site, and we bill you for our work. You see every booking and every payout.
 
-Looking at a home now? Tell us about it on the co-hosting page and we'll set up an intro call.
+Looking at a home now or need help finding the right property? Tell us about it on the co-hosting page and we'll set up an intro call.
