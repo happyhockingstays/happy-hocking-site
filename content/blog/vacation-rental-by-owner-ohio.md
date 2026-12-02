@@ -44,16 +44,16 @@ faqs:
     a: >-
       Us. Happy Hocking Stays is a small local team, and we look after every
       cabin ourselves. Before you book, we'll help you pick the right home for
-      your group. During your stay, you reach a real person who knows the cabin.
-      We typically reply within an hour.
+      your group. During your stay, you reach a local team that knows the cabin,
+      and we reply quickly.
 ---
 Searching for a vacation rental by owner in Ohio usually means one thing: you want to deal with real people, not a faceless booking site. When you're planning a trip to the Hocking Hills, you'll find our cabins in a few different places online. So it's fair to ask: does it matter where you book? We think it does, and we want to be completely honest about why. We're a small family-owned business, and booking directly with us is the best way to experience our homes. Here's what it really gets you.
 
 ## What a vacation rental by owner in Ohio really gets you
 
-The thing we're proudest of isn't a feature on a listing. It's that when you book direct, you get us: open, complete communication with a real person who knows every one of these cabins by heart.
+The thing we're proudest of isn't a feature on a listing. It's that when you book direct, you get us: open, complete communication with a local team that knows every one of these cabins by heart.
 
-Before you book, we can help you make sure the cabin truly fits your group. Ask us anything and tell us what you're hoping for. We'll point you to the right home. During your stay, if you need something, you reach an actual person who cares that your trip is everything you hoped. We over-communicate on purpose, so we tend to take care of the little things before you think to ask.
+Before you book, we can help you make sure the cabin truly fits your group. Ask us anything and tell us what you're hoping for. We'll point you to the right home. During your stay, if you need something, you reach a team that cares that your trip is everything you hoped. We over-communicate on purpose, so we tend to take care of the little things before you think to ask.
 
 You don't get that when a booking passes through a faceless booking site. The relationship is the whole point of a small family-owned business, and it's the part we'll never outsource.
 
