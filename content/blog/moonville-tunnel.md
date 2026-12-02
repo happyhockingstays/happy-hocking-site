@@ -6,8 +6,8 @@ description: Moonville Tunnel sits on an old rail bed near Lake Hope. Directions
 date: 2026-11-19
 updated: 2026-11-19
 category: Activities
-cover: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-011.jpg
-coverAlt: The black A-frame at Dunkle Creek with its covered hot tub, our cabin about 35 minutes from the Moonville Tunnel
+cover: /images/stock images/OtherNature/walter-martin-5otcmbdoym8-unsplash.jpg
+coverAlt: Old railroad trestle over a rocky creek in the woods
 faqs:
   - q: Where is Moonville, Ohio?
     a: Moonville, Ohio was a coal town in Vinton County. Its tunnel is inside Zaleski State Forest near Lake Hope State Park, about 10 minutes by car from the Lake Hope park office on State Route 278. From Ash Cave, the drive to the tunnel parking area takes about 40 minutes.

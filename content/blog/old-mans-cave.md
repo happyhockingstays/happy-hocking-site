@@ -6,8 +6,8 @@ description: Old Man's Cave is the hub of Hocking Hills State Park. Here's where
 date: 2026-11-15
 updated: 2026-11-15
 category: Activities
-cover: /images/cabins/lazy-deer-retreat/pool/lazy-deer-retreat-pool-002.jpg
-coverAlt: Pool and deck at Lazy Deer Retreat, our cabin about 5 minutes from Old Man's Cave
+cover: /images/stock images/HockingHills/taylor-wymbvxc8rs-unsplash.jpg
+coverAlt: Upper Falls and the stone arch bridge at Old Man's Cave in Hocking Hills State Park
 faqs:
   - q: How long does it take to hike Old Man's Cave?
     a: Plan on about an hour. The park lists the main trail at 1 mile and rates it moderate, and most of that hour goes to stopping at the waterfalls and the cave itself. Add time if you have kids or a camera with you, or if you keep going toward Broken Rock Falls or Cedar Falls.

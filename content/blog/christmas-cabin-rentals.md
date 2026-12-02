@@ -6,8 +6,8 @@ description: Christmas cabin rentals put the whole family under one roof, with a
 date: 2026-11-15
 updated: 2026-11-15
 category: Seasonal guides
-cover: /images/cabins/loch-llyn/living-room-2/loch-llyn-living-room-2-001.jpg
-coverAlt: Green sectional facing the stone fireplace at Loch Llyn, one of our Christmas cabin rentals in the Hocking Hills
+cover: /images/Photos for Blog/Winter Property Photos/tml04625.jpg
+coverAlt: Front door with a Christmas wreath at The Farm at Nickel Plate after a snowfall
 faqs:
   - q: Is there a minimum stay for Christmas cabin rentals?
     a: Yes. Every stay at our Christmas cabin rentals is at least 2 nights, and holiday dates may need 3. That works in your favor. A third night means one full day when nobody has to pack, drive or check a clock, which is the whole point of going away for the holiday.

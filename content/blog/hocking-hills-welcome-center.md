@@ -6,8 +6,8 @@ description: "The Hocking Hills welcome center, the state park visitor center an
 date: 2026-11-18
 updated: 2026-11-18
 category: Activities
-cover: /images/cabins/lazy-deer-retreat/exterior/lazy-deer-retreat-exterior-001.jpg
-coverAlt: Front of Lazy Deer Retreat with its covered porch, about 5 minutes from the Hocking Hills State Park visitor center
+cover: /images/stock images/HockingHills/riley-crawford-pdvmro42pvg-unsplash.jpg
+coverAlt: Hikers on the gorge trail in Hocking Hills State Park
 faqs:
 - q: Is the Hocking Hills welcome center the same as the visitor center?
   a: No, the Hocking Hills welcome center is run by the county's tourism association, just off US-33 at State Route 664 in Logan. The state park visitor center is run by the Ohio Department of Natural Resources, at the Old Man's Cave parking lot farther south on State Route 664. Both are free, so it's easy to stop at both on your first day.

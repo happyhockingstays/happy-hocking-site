@@ -6,8 +6,8 @@ description: Lake Logan State Park is a calm 400-acre lake just west of Logan, O
 date: 2026-11-15
 updated: 2026-11-15
 category: Activities
-cover: /images/cabins/clouds-reach/pool/clouds-reach-pool-006.jpg
-coverAlt: Clouds Reach from the hillside with its pool and the hills beyond, our cabin about 15 minutes from Lake Logan
+cover: /images/stock images/OtherNature/yogesh-phuyal-zfocm-1p1o-unsplash.jpg
+coverAlt: Wooded shoreline reflected in a calm lake on a summer day
 faqs:
   - q: Is the beach at Lake Logan free?
     a: Yes. The Lake Logan beach is free and open all year. It's a 527-foot sand beach on the north shore, on Lake Logan Road, with restrooms. There are no lifeguards, so swimmers go at their own risk. From Memorial Day to Labor Day, Ohio posts water quality advisories online.

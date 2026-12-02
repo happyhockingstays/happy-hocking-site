@@ -6,8 +6,8 @@ description: "The best Hocking Hills map for each job: the state's free park and
 date: 2026-11-18
 updated: 2026-11-18
 category: Activities
-cover: /images/cabins/loch-llyn/lake/loch-llyn-lake-007.jpg
-coverAlt: Aerial view of the private lake in the woods at Loch Llyn, our cabin in the hills outside Logan
+cover: /images/stock images/OtherNature/ethan-unzicker-qi4u2qxhpoc-unsplash.jpg
+coverAlt: Dirt trail through green woods
 faqs:
 - q: Where can I get a Hocking Hills trail map?
   a: Download the free Hocking Hills State Park trail map as a PDF from the state park's page before you go. For a paper copy, stop at the Hocking Hills Regional Welcome Center on State Route 664 in Logan, where the tourism association's maps are free. You can also ask for one by phone at 1-800-HOCKING.

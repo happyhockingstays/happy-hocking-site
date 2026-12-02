@@ -6,8 +6,8 @@ description: Lake Hope State Park surrounds a 120-acre lake for paddles and elec
 date: 2026-11-18
 updated: 2026-11-18
 category: Activities
-cover: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-008.jpg
-coverAlt: Fire pit and Adirondack chairs in the woods at Dunkle Creek, our A-frame near McArthur and Lake Hope State Park
+cover: /images/stock images/Fall/ashlee-marie-rvfpdfurm-unsplash.jpg
+coverAlt: Lake under a blue sky with fall color on the far shore
 faqs:
   - q: Can you swim at Lake Hope?
     a: Yes. Lake Hope has a 600-foot swimming beach near the dam, and swimming is allowed in its designated areas only. There's a beach house with restrooms, a sun deck and a concession stand. Pets aren't allowed on the beach. Check Ohio's BeachGuard site for water advisories before a swim.

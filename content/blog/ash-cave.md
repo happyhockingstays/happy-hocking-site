@@ -6,8 +6,8 @@ description: Ash Cave is the largest recess cave in Ohio, at the end of a paved 
 date: 2026-11-15
 updated: 2026-11-15
 category: Activities
-cover: /images/cabins/dunkle-creek/exterior/dunkle-creek-exterior-010.jpg
-coverAlt: Dunkle Creek A-frame with its balcony and hot tub deck, our cabin about 15 minutes from Ash Cave
+cover: /images/stock images/Christmas+winter/andrew-harden-5yksg066044-unsplash.jpg
+coverAlt: Frozen waterfall and ice cone under the rim of Ash Cave in winter
 faqs:
   - q: How long is the Ash Cave trail?
     a: The Ash Cave trail is short. The park lists the Gorge Trail at a quarter mile and rates it easy. The Rim Trail is another quarter mile and rated moderate. Walk in on the gorge and back on the rim for a loop of about half a mile. Most people spend 30 to 45 minutes, most of it standing in the cave.
