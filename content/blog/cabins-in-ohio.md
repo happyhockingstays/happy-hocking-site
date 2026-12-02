@@ -1,24 +1,47 @@
 ---
 title: "Cabins in Ohio: where to rent one and what to look for"
-seoTitle: "Cabins in Ohio: where to rent one | Happy Hocking Stays"
 draft: false
-description: "Cabins in Ohio, from the Hocking Hills to Mohican and Amish Country: where to look, how park cabins compare with a private rental and what to check first."
+description: >-
+  Cabins in Ohio, from the Hocking Hills to Mohican and Amish Country: where to
+  look, how park cabins compare with a private rental and what to check first.
 date: 2026-11-18
-updated: 2026-11-18
 category: Cabin guides
 cover: /images/cabins/loch-llyn/pool/loch-llyn-pool-001.jpg
-coverAlt: The pool at Loch Llyn, one of our cabins in Ohio, with the house and woods behind it
+coverAlt: >-
+  The pool at Loch Llyn, one of our cabins in Ohio, with the house and woods
+  behind it
+seoTitle: "Cabins in Ohio: where to rent one | Happy Hocking Stays"
+updated: 2026-11-18
 faqs:
   - q: Where is the best place to rent a cabin in Ohio?
-    a: For a cabin in Ohio, we'd start with the Hocking Hills, about an hour southeast of Columbus. The main trails there run past waterfalls, gorges and caves. Mohican and Amish Country are farther north, and Shawnee State Forest covers the far south. We're biased, of course, since our cabins are in the Hocking Hills.
+    a: >-
+      For a cabin in Ohio, we'd start with the Hocking Hills, about an hour
+      southeast of Columbus. The main trails there run past waterfalls, gorges
+      and caves. Mohican and Amish Country are farther north, and Shawnee State
+      Forest covers the far south. We're biased, of course, since our cabins are
+      in the Hocking Hills.
   - q: Are there cabins for rent in Ohio state parks?
-    a: Yes. Hocking Hills and Mohican state parks both rent cabins, and Hocking Hills State Park books its cabins through the same site as its lodge. Our cabins are whole houses instead, each with a private pool and a hot tub. The pools are open May 15 to October 15 (April 15 to November 30 at Clouds Reach), and the hot tubs all year.
+    a: >-
+      Yes. Hocking Hills and Mohican state parks both rent cabins, and Hocking
+      Hills State Park books its cabins through the same site as its lodge. Our
+      cabins are whole houses instead, each with a private hot tub, and most
+      with a private pool. The pools are open May 15 to October 15 (April 15 to
+      November 30 at Clouds Reach), and the hot tubs all year.
   - q: Is the Hocking Hills or Mohican better for a cabin trip?
-    a: It depends on the trip. The Hocking Hills are about 1 hour 5 minutes from Columbus, and Old Man's Cave, Cedar Falls and Ash Cave fit into 1 day. Mohican is about 1 hour 35 minutes away, and ODNR says tubing on the Mohican River is very popular. For hiking, we'd pick the Hocking Hills. For the river, Mohican.
+    a: >-
+      It depends on the trip. The Hocking Hills are about 1 hour 5 minutes from
+      Columbus, and Old Man's Cave, Cedar Falls and Ash Cave fit into 1 day.
+      Mohican is about 1 hour 35 minutes away, and ODNR says tubing on the
+      Mohican River is very popular. For hiking, we'd pick the Hocking Hills.
+      For the river, Mohican.
   - q: What should I check before booking cabin rentals in Ohio?
-    a: For cabin rentals in Ohio, start with the minimum stay, the check-out time and the cancellation policy. Ours have a 2-night minimum, and holiday and peak-season stays may need 3. Check-out is 11:00 am, or 10:00 am at Loch Llyn and Valhalla Hills. We refund in full up to 60 days before check-in, or 90 days at Loch Llyn and Valhalla Hills.
+    a: >-
+      For cabin rentals in Ohio, start with the minimum stay, the check-out time
+      and the cancellation policy. Ours have a 2-night minimum, and holiday and
+      peak-season stays may need 3. Check-out is 11:00 am, or 10:00 am at Loch
+      Llyn and Valhalla Hills. We refund in full up to 60 days before check-in,
+      or 90 days at Loch Llyn and Valhalla Hills.
 ---
-
 You'll find cabins in Ohio near gorges and waterfalls in the Hocking Hills, river tubing at Mohican, small towns in Amish Country, long trails at Shawnee and a national park in Cuyahoga Valley. For most trips, we'd start in the Hocking Hills, about an hour southeast of Columbus.
 
 Full disclosure: we host cabins in the Hocking Hills.
@@ -26,7 +49,7 @@ Full disclosure: we host cabins in the Hocking Hills.
 ## Where to find cabins in Ohio
 
 | Area | Near | From Columbus | Known for |
-| --- | --- | --- | --- |
+| -------------------- | ------------------- | ------------------------ | ------------------------------------------- |
 | Hocking Hills | Logan | About 1 hour 5 minutes | Gorges, waterfalls and caves |
 | Mohican | Loudonville | About 1 hour 35 minutes | The Clear Fork Gorge and river tubing |
 | Amish Country | Millersburg | About 1 hour 55 minutes | Small towns and back roads |
@@ -83,10 +106,10 @@ If you're planning a reunion or a big friend trip, our guide to [large group cab
 
 ## Our cabins to stay in Ohio, all in the Hocking Hills
 
-Every one of our cabins has a private pool, a hot tub and a fire pit. The pools are open May 15 to October 15, except Clouds Reach's heated pool, which runs April 15 to November 30. The hot tubs are open all year.
+Most of our cabins have a private pool, and all have a hot tub and a fire pit. The pools are open May 15 to October 15, except Clouds Reach's heated pool, which runs April 15 to November 30. The hot tubs are open all year.
 
 | Cabin | Town | Sleeps | Old Man's Cave | What stands out |
-| --- | --- | --- | --- | --- |
+| ------------------------------------------------------------ | ----------- | ------ | -------------- | ------------------------------------ |
 | [Dunkle Creek](/cabins/dunkle-creek) | McArthur | 6 | 30 min | A black A-frame in the woods |
 | [Lazy Deer Retreat](/cabins/lazy-deer-retreat) | Logan | 8 | 5 min | Private sauna and a sport court |
 | [Pickle Hill](/cabins/pickle-hill) | Logan | 10 | 25 min | Indoor pickleball barn |
