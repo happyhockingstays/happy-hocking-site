@@ -24,8 +24,8 @@ story:
 
 
     We came together over a simple idea: guests should arrive to a spotless
-    cabin and a real person who answers their messages. So we look after every
-    home as if it were our own, and we host the way we’d want to be hosted.
+    cabin and hosts who answer their messages. So we look after every home as if
+    it were our own, and we host the way we’d want to be hosted.
 
 
     Ready to stay with us, or have us host your home? Browse our cabins, or tell
@@ -61,9 +61,7 @@ promises:
   items:
     - icon: message
       title: Fast answers
-      text: >-
-        Questions get a quick reply from a real person, before and during your
-        stay.
+      text: Questions get a quick reply, before and during your stay.
     - icon: sparkle
       title: Spotless homes
       text: >-
