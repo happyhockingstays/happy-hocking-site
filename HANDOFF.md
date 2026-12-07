@@ -1,8 +1,17 @@
 # Handoff
 
-Updated Dec 2, 2026 (twelfth session: Natalie's review edits). Before that: Nov 19, eleventh session, Wave 1 week 8. Before that: Nov 16, eighth session, fixes and owner posts from Cole's Nov 16 call with Natalie, in pull request #12. Pull requests #3 to #11 are merged. Read this first in a new session, then `AGENTS.md`. **Everything that's left is in the punch list in `README.md`:** Netlify setup, questions for the clients, what Natalie should review, what they still owe, remaining build work and launch day.
+Updated Dec 7, 2026 (thirteenth session: Natalie's Dec 7 Loom). Before that: Dec 2, twelfth session, Natalie's review edits. Before that: Nov 19, eleventh session, Wave 1 week 8. Before that: Nov 16, eighth session, fixes and owner posts from Cole's Nov 16 call with Natalie, in pull request #12. Pull requests #3 to #11 are merged. Read this first in a new session, then `AGENTS.md`. **Everything that's left is in the punch list in `README.md`:** Netlify setup, questions for the clients, what Natalie should review, what they still owe, remaining build work and launch day.
 
 The kickoff brief, brand guide, listing content, questionnaire and contract are in the "Happy Hocking" Claude project. The brief is `claude/website-build-handoff.md`.
+
+## Thirteenth session (Dec 7): Natalie's Dec 7 Loom
+
+One branch, `natalie-edits-dec-7`, from `main` at e9e5686 (after #19 merged).
+
+- **Cabins page filters:** clicking a filter no longer jumps to the top. The router patches `history.replaceState`, so changing the address directly made it treat each click as a new page and reset the scroll. `update()` now goes through `router.navigate` with `resetScroll: false`. Clicking the group size that's already on turns it back to "Any group size", like the pool and games chips.
+- **Guest guidebooks (new):** a **Guidebooks** collection in Pages CMS (`content/guidebooks/*.yml`). Each entry is a private page at `/guidebooks/<file name>`: the cabin photo, an "Open your guidebook" button, the rest of our cabins and the closing band. noindex in the page and in an `X-Robots-Tag` header, left out of the sitemap, never linked. The PDF is a Google Drive or Dropbox link, not an upload: the Clouds Reach guidebook has the street address and gate code, and this repo is public (Cole's call, Dec 7). It also keeps a 31 MB PDF off the Free plan's bandwidth. Clouds Reach is seeded with the old Wix PDF link, which dies at launch; Natalie swaps in a Drive link (README section 4). The old Wix guidebook address redirects to the new page (`docs/redirects.csv`, kind `guidebook`).
+- **Logo:** no change. The header wordmark is the smoothed vector from Nov 17, served as a plain SVG. At 88px tall on a standard-density screen the small "STAYS" is about 10px, so it looks softer there than on a Retina screen, and the Loom softened it further.
+- Checked: typecheck, build, copy check (no new flags), link check (71 pages), filters in a test browser (scroll stays put, un-toggle works, links like `?group=medium` still work), guidebook page on phone and desktop widths.
 
 ## Twelfth session (Dec 2): Natalie's review edits
 

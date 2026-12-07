@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useRouter } from '@tanstack/react-router'
 import { SearchWidget } from '@/components/Booking'
 import { CabinCard } from '@/components/CabinCard'
 import { Icon } from '@/components/Icon'
@@ -18,11 +19,13 @@ const sizes: { key: Size; label: string }[] = [
  * Every cabin as a big-photo card, with filters for group size, a private pool, and games and sports.
  * The filters live in the web address too, so a filtered view can be linked or shared:
  * /cabins?group=large, /cabins?group=medium, /cabins?group=small, /cabins?pool=1, /cabins?games=1
+ * Clicking the group size that's already on turns it off (back to any group size), like the other chips.
  */
 export function CabinsPage() {
   const [size, setSize] = useState<Size>('all')
   const [pool, setPool] = useState(false)
   const [games, setGames] = useState(false)
+  const router = useRouter()
 
   useEffect(() => {
     const q = new URLSearchParams(window.location.search)
@@ -40,7 +43,9 @@ export function CabinsPage() {
     if (nextPool) q.set('pool', '1')
     if (nextGames) q.set('games', '1')
     const qs = q.toString()
-    window.history.replaceState(null, '', window.location.pathname + (qs ? `?${qs}` : ''))
+    // Update the address through the router with resetScroll off. Changing it directly makes the
+    // router treat it as a new page and jump back to the top (Natalie's Loom, Dec 7).
+    router.navigate({ href: window.location.pathname + (qs ? `?${qs}` : ''), replace: true, resetScroll: false })
   }
   const list = cabins.filter((c) => (size === 'all' || groupSize(c) === size) && (!pool || hasPool(c)) && (!games || c.gamesAndSports))
 
@@ -62,7 +67,7 @@ export function CabinsPage() {
         <div className="container-x">
           <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Filter cabins">
             {sizes.map((s) => (
-              <button key={s.key} type="button" className="chip !px-3.5 !py-2.5 !text-sm" aria-pressed={size === s.key} onClick={() => update(s.key, pool, games)}>
+              <button key={s.key} type="button" className="chip !px-3.5 !py-2.5 !text-sm" aria-pressed={size === s.key} onClick={() => update(size === s.key ? 'all' : s.key, pool, games)}>
                 {s.label}
               </button>
             ))}

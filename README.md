@@ -196,6 +196,7 @@ These were drafted from her questionnaire, the mockup and the Airbnb listings. N
 | The checklist of what they handle for owners | Send to Cole. Replaces the drafted service cards |
 | Her own FAQ list | **Page: FAQs** |
 | A photo of the Hocking Hills they own (a cave, a trail, a waterfall) | **Page: Homepage**, **Hocking Hills photo band**. It shows Loch Llyn's lake for now |
+| Guest guidebooks (added Dec 7): a Google Drive link to each cabin's guidebook PDF, and the old Wix address of each guidebook page | **Guidebooks** (steps in `docs/pages-cms-guide.md`). Clouds Reach points at the old Wix PDF for now, which stops working at launch, so swap in a Drive link before then. Send Cole the other old Wix guidebook addresses so they redirect too (`docs/redirects.csv`, kind `guidebook`) |
 
 ## 5. Build work left (new chat, repo attached)
 
@@ -245,8 +246,9 @@ The Cabins page filters can still be linked (`/cabins?group=large`), but copy sh
 7. In Google Search Console, add happyhocking.com, submit `https://happyhocking.com/sitemap.xml`, and use **Change of address** on the old site's property.
 8. Natalie or Dave turn on the review request message in Hospitable (`docs/reviews.md`).
 9. **Hospitable property URLs:** in Hospitable, **Direct**, the live Direct site, then the property list. Paste each cabin's page into its **URL** field (for example `https://happyhocking.com/cabins/valhalla-hills`). Search results send guests to this address, and Google Vacation Rentals uses it. Hospitable checks that the page loads over https with the matching booking widget, so it only passes once the new site is live.
-10. Send one last test through each form on the real domain.
-11. **Tracking:** GTM turns itself on with the first live deploy on happyhocking.com. Then Cole follows step 5 of `docs/tracking/README.md`: GTM Preview, test each form and button, a Reserve click in a booking widget and the Mailchimp pop-up, publish the container, mark the key events in GA4 and link Search Console.
+10. Check that every guidebook in **Guidebooks** links to Google Drive or Dropbox, not the old Wix site, and that Natalie's Hospitable messages use the new `happyhocking.com/guidebooks/` links.
+11. Send one last test through each form on the real domain.
+12. **Tracking:** GTM turns itself on with the first live deploy on happyhocking.com. Then Cole follows step 5 of `docs/tracking/README.md`: GTM Preview, test each form and button, a Reserve click in a booking widget and the Mailchimp pop-up, publish the container, mark the key events in GA4 and link Search Console.
 
 ## Decided, so nobody re-asks
 

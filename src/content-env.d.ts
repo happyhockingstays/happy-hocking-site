@@ -7,6 +7,7 @@ declare module 'virtual:content' {
     posts: import('./lib/types').PostMeta[]
     cabins: import('./lib/types').CabinSummary[]
     collections: import('./lib/types').Collection[]
+    guidebooks: import('./lib/types').Guidebook[]
     shareImages: string[]
   }
   export default data

@@ -19,6 +19,7 @@ export const POLICIES_FILE = path.join(CONTENT_DIR, 'settings', 'policies.yml')
 export const PAGES_DIR = path.join(CONTENT_DIR, 'pages')
 export const BLOG_DIR = path.join(CONTENT_DIR, 'blog')
 export const COLLECTIONS_DIR = path.join(CONTENT_DIR, 'collections')
+export const GUIDEBOOKS_DIR = path.join(CONTENT_DIR, 'guidebooks')
 export const SHARE_DIR = path.join(ROOT, 'public', 'images', 'share')
 export const SITE_URL = 'https://happyhocking.com'
 
@@ -312,6 +313,37 @@ export function loadPages() {
 
 /* ------------------------------------------------------------ collection pages */
 export const listCollectionFiles = () => listFiles(COLLECTIONS_DIR, '.yml')
+
+/* ------------------------------------------------------------ guidebooks */
+export const listGuidebookFiles = () => listFiles(GUIDEBOOKS_DIR, '.yml')
+
+/**
+ * Guest guidebooks: one private page per cabin, sent to guests before check-in (Natalie, Dec 7).
+ * The file name is the web address (/guidebooks/<file name>). The PDF itself lives in Google Drive
+ * or Dropbox and the page links to it, so nothing with a code or an address lands in this public repo.
+ * A guidebook with no link yet isn't built. The cabin may be hidden from the site: its guests still
+ * need the guidebook, so this reads the cabin file directly.
+ */
+export function loadGuidebooks() {
+  return listGuidebookFiles()
+    .map((file) => {
+      const slug = path.basename(file, '.yml')
+      const d = readYaml(file)
+      const cabin = cabinRef(d.cabin)
+      const c = cabin ? readYaml(path.join(CABINS_DIR, `${cabin}.yml`)) : {}
+      return {
+        slug,
+        cabin,
+        cabinName: str(c.name),
+        heading: str(d.heading),
+        text: str(d.text),
+        pdfLink: str(d.pdfLink),
+        image: img(d.image) || img(c.heroImage),
+        alt: str(d.image ? d.alt : c.heroAlt),
+      }
+    })
+    .filter((g) => /^https?:\/\//.test(g.pdfLink))
+}
 
 /**
  * Cabin collection pages: a short list of cabins that share something (pools, room for a big group,

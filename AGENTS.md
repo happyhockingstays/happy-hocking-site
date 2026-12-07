@@ -85,6 +85,7 @@ The first two come straight from Natalie and are not up for debate.
 | Share images, one per page | `public/images/share/`, made by `scripts/make-share-images.py` |
 | How new posts are researched, written and linked | `docs/blog-writing.md` |
 | Published reviews | `content/reviews/*.yml` |
+| Guest guidebooks: private pages at `/guidebooks/<file name>`, linking to a PDF in Google Drive or Dropbox (never a PDF in this public repo) | `content/guidebooks/*.yml`, `src/pages/GuidebookPage.tsx` |
 | What the clients can edit, and how each field is labeled | `.pages.yml` |
 | Content loading and defaults | `content/lib.mjs`, `content/vite-plugin.mjs` |
 | The one cabin page template | `src/pages/CabinPage.tsx` |
@@ -125,6 +126,7 @@ Tokens are in `src/styles.css`, straight from the brand guide.
 - **Share images:** `seo()` uses `public/images/share/<page>.jpg` when it exists (`/cabins/pickle-hill` is `cabins-pickle-hill.jpg`, a post is `blog-<slug>.jpg`) and falls back to the page's own photo. After adding a page or post, or changing a main photo, cover or headline, run `python3 scripts/make-share-images.py` and commit the new card. It's a one-off tool like the hero video, never part of the build.
 - Use `<Photo src alt />` for photos and `<SiteLink to>` for internal links.
 - Forms post to Netlify Forms through `/__forms.html`. A new form, or a new field on a form, needs a matching entry in `public/__forms.html`, or Netlify drops it. No serverless functions. Guest questions (`contact`) and owner inquiries (`owner-inquiry`) stay separate forms.
+- Guest guidebook pages (`/guidebooks/<slug>`) are private like `/review`: noindex, an `X-Robots-Tag` header in `netlify.toml`, out of the sitemap and never linked. The PDF stays outside the repo (Drive or Dropbox link), because guidebooks carry gate codes and addresses.
 - The private review form lives at `/review`: noindex, out of the sitemap (`scripts/postbuild.mjs`) and never linked in the nav. Nothing publishes from it: a host adds each approved review in Pages CMS. See `docs/reviews.md`.
 - Approved brand headlines (the homepage H1, "Find your happy place", "Happy to help", the co-hosting H1) are fixed in the page code on purpose. Everything else on those pages is in `content/pages`.
 - Sections with nothing to show hide themselves: reviews, owner testimonials, the homepage story band. Don't add empty-state filler.

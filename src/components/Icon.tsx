@@ -2,6 +2,7 @@ import type { ReactNode, SVGProps } from 'react'
 import {
   AirVent,
   ArrowRight,
+  BookOpen,
   Baby,
   Bath,
   BedDouble,
@@ -194,6 +195,7 @@ const icons = {
   star: Star,
   images: Images,
   'arrow-right': ArrowRight,
+  'book-open': BookOpen,
   'chevron-left': ChevronLeft,
   'chevron-right': ChevronRight,
 
