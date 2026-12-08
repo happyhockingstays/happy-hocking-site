@@ -35,6 +35,12 @@
   [headers.values]
     Cache-Control = "public, max-age=86400"
 
+# Guest guidebook pages are private: keep them out of search even if a link gets shared somewhere
+[[headers]]
+  for = "/guidebooks/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 [[headers]]
   for = "/*"
   [headers.values]

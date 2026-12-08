@@ -1,5 +1,5 @@
 import data from 'virtual:content'
-import type { Cabin, CabinSummary, Collection, Pages, PostMeta, Review } from './types'
+import type { Cabin, CabinSummary, Collection, Guidebook, Pages, PostMeta, Review } from './types'
 
 /** Site settings, policies and cabin cards. All of it comes from /content, edited in Pages CMS. */
 export const settings = data.settings
@@ -13,6 +13,9 @@ export const cabinBySlug = (slug: string) => cabins.find((c) => c.slug === slug)
 /** Cabin collection pages (pools, large groups, games, luxury). Linked from the Cabins page and the footer. */
 export const collections: Collection[] = data.collections
 export const collectionBySlug = (slug: string) => collections.find((c) => c.slug === slug)
+/** Guest guidebook pages, sent to guests before check-in. Private: never link to them. */
+export const guidebooks: Guidebook[] = data.guidebooks
+export const guidebookBySlug = (slug: string) => guidebooks.find((g) => g.slug === slug)
 /** Pages that have their own share image in public/images/share. */
 export const shareImages: string[] = data.shareImages
 

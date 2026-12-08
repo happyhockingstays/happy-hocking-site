@@ -520,6 +520,69 @@ content:
         options:
           values: [Direct, Airbnb]
 
+  # ------------------------------------------------------------------ Guidebooks
+  # Private guest guidebook pages (Natalie, Dec 7). The PDF stays in Google Drive or Dropbox: this
+  # repo is public, so a PDF uploaded here would be readable on GitHub forever, codes and address included.
+  - name: guidebooks
+    label: Guidebooks
+    type: collection
+    path: content/guidebooks
+    format: yaml
+    filename:
+      template: "{address}.yml"
+      field: create
+    view:
+      fields: [cabin, pdfLink]
+      primary: cabin
+    description: >-
+      One private page per guidebook, at happyhocking.com/guidebooks/ plus the page address (for example
+      happyhocking.com/guidebooks/clouds-reach). Search engines are kept out and nothing on the site links to it,
+      so only guests you send the link to will find it. The page shows the cabin photo, a button that opens
+      the guidebook and the rest of our cabins.
+    fields:
+      - name: address
+        label: Page address
+        type: string
+        required: true
+        description: >-
+          Set once, when you create the guidebook, and saved as the file name. Lowercase words with hyphens,
+          for example "clouds-reach". To change it later, create a new guidebook and delete the old one,
+          and update the link in your Hospitable message.
+      - name: cabin
+        label: Cabin
+        type: reference
+        required: true
+        options:
+          collection: cabins
+          value: "{path}"
+          label: "{name}"
+      - name: pdfLink
+        label: Link to the guidebook PDF
+        type: string
+        required: true
+        description: >-
+          Upload the PDF to Google Drive (or Dropbox), click Share, set General access to "Anyone with the link"
+          and paste that link here. To update the guidebook later, use Manage versions in Drive (or replace
+          the file in Dropbox) so this link keeps working. Don't upload the PDF here: files saved in Pages CMS
+          can be read by anyone on GitHub, gate codes and address included. The page isn't built until this has a link.
+      - name: heading
+        label: Heading (optional)
+        type: string
+        description: 'Leave empty for "Welcome to" plus the cabin name. Sentence case and no period.'
+      - name: text
+        label: Line under the heading (optional)
+        type: text
+        description: Leave empty for the standard line. About 30 words at most.
+      - name: image
+        label: Photo (optional)
+        type: image
+        description: Leave empty to use the cabin's main photo.
+        options: { media: photos, path: public/images }
+      - name: alt
+        label: Photo description
+        type: string
+        description: What the photo shows, plus the cabin name. Only needed if you set a photo above.
+
   # ------------------------------------------------------------------ Pages
   # The words and photos on the main pages. Headlines that are approved brand lines
   # ("A place for everyone in the Hocking Hills", "Find your happy place") are fixed in the design.

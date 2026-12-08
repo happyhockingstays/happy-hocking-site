@@ -179,3 +179,21 @@ When a guest's review arrives by email:
 Post every genuine review. Only skip spam, profanity, personal info or a review from someone who didn't stay. Never copy the guest's private note into Pages CMS.
 
 Stars stay hidden until **Show star ratings** is turned on in **Site settings**. The full walkthrough, the review links for each cabin and the Hospitable message are in [Reviews](reviews.md).
+
+## Guest guidebooks
+
+Each guidebook gets a private page, for example `happyhocking.com/guidebooks/clouds-reach`. Search engines are kept out, it's left out of the sitemap and nothing on the site links to it, so only guests you send the link to will find it. The page shows the cabin photo, an **Open your guidebook** button and the rest of our cabins.
+
+The PDF stays in Google Drive (or Dropbox), not in Pages CMS. Anything saved in Pages CMS can be read by anyone on GitHub, and old versions stay there even after you delete them, so a gate code or the address would be public for good.
+
+**Add a guidebook**
+
+1. Upload the PDF to Google Drive. Right-click it, **Share**, set **General access** to **Anyone with the link**, then **Copy link**.
+2. In Pages CMS, open **Guidebooks** and click **Add an entry**.
+3. **Page address:** lowercase words with hyphens, for example `clouds-reach`. This becomes the end of the link and can't be changed later without making a new entry.
+4. Pick the cabin, paste the Drive link and save. The page is on the preview in about 2 minutes.
+5. Put `https://happyhocking.com/guidebooks/` plus the page address in your Hospitable message.
+
+**Update a guidebook:** in Google Drive, right-click the PDF, **File information**, **Manage versions**, **Upload new version**. The link stays the same, so nothing changes in Pages CMS or Hospitable.
+
+**Optional fields:** a different heading, line or photo. Leave them empty for "Welcome to" plus the cabin name, the standard line and the cabin's main photo.

@@ -26,6 +26,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as CabinsIndexRouteImport } from './routes/cabins/index'
 import { Route as CabinsSlugRouteImport } from './routes/cabins/$slug'
+import { Route as GuidebooksSlugRouteImport } from './routes/guidebooks/$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -116,6 +117,11 @@ const CabinsSlugRoute = CabinsSlugRouteImport.update({
   path: '/cabins/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GuidebooksSlugRoute = GuidebooksSlugRouteImport.update({
+  id: '/guidebooks/$slug',
+  path: '/guidebooks/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -133,6 +139,7 @@ export interface FileRoutesByFullPath {
   '/search': typeof SearchRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/cabins/$slug': typeof CabinsSlugRoute
+  '/guidebooks/$slug': typeof GuidebooksSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/cabins/': typeof CabinsIndexRoute
 }
@@ -152,6 +159,7 @@ export interface FileRoutesByTo {
   '/search': typeof SearchRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/cabins/$slug': typeof CabinsSlugRoute
+  '/guidebooks/$slug': typeof GuidebooksSlugRoute
   '/blog': typeof BlogIndexRoute
   '/cabins': typeof CabinsIndexRoute
 }
@@ -172,6 +180,7 @@ export interface FileRoutesById {
   '/search': typeof SearchRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/cabins/$slug': typeof CabinsSlugRoute
+  '/guidebooks/$slug': typeof GuidebooksSlugRoute
   '/blog/': typeof BlogIndexRoute
   '/cabins/': typeof CabinsIndexRoute
 }
@@ -193,6 +202,7 @@ export interface FileRouteTypes {
     | '/search'
     | '/blog/$slug'
     | '/cabins/$slug'
+    | '/guidebooks/$slug'
     | '/blog/'
     | '/cabins/'
   fileRoutesByTo: FileRoutesByTo
@@ -212,6 +222,7 @@ export interface FileRouteTypes {
     | '/search'
     | '/blog/$slug'
     | '/cabins/$slug'
+    | '/guidebooks/$slug'
     | '/blog'
     | '/cabins'
   id:
@@ -231,6 +242,7 @@ export interface FileRouteTypes {
     | '/search'
     | '/blog/$slug'
     | '/cabins/$slug'
+    | '/guidebooks/$slug'
     | '/blog/'
     | '/cabins/'
   fileRoutesById: FileRoutesById
@@ -251,6 +263,7 @@ export interface RootRouteChildren {
   SearchRoute: typeof SearchRoute
   BlogSlugRoute: typeof BlogSlugRoute
   CabinsSlugRoute: typeof CabinsSlugRoute
+  GuidebooksSlugRoute: typeof GuidebooksSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   CabinsIndexRoute: typeof CabinsIndexRoute
 }
@@ -376,6 +389,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CabinsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guidebooks/$slug': {
+      id: '/guidebooks/$slug'
+      path: '/guidebooks/$slug'
+      fullPath: '/guidebooks/$slug'
+      preLoaderRoute: typeof GuidebooksSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -395,6 +415,7 @@ const rootRouteChildren: RootRouteChildren = {
   SearchRoute: SearchRoute,
   BlogSlugRoute: BlogSlugRoute,
   CabinsSlugRoute: CabinsSlugRoute,
+  GuidebooksSlugRoute: GuidebooksSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   CabinsIndexRoute: CabinsIndexRoute,
 }

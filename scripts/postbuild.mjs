@@ -1,6 +1,6 @@
 // Runs after `vite build`.
 //  1. Tidies the sitemap: drops trailing-slash duplicates, in-page links (#...), filtered views
-//     of a page (?group=large), the private pages and draft blog posts.
+//     of a page (?group=large), the private pages (review form, guest guidebooks) and draft blog posts.
 //  2. Writes the redirects file from docs/redirects.csv: every page of the old Wix site
 //     (hockinghills-cabinrentals.com) points to its new home, and happyhockingstays.com
 //     forwards to happyhocking.com. The rules only match those domains, so they do nothing
@@ -26,7 +26,7 @@ const out = xml.replace(/\s*<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g, (block
   if (loc.includes('#') || loc.includes('?')) return ''
   const p = new URL(loc).pathname
   if (p !== '/' && p.endsWith('/')) return ''
-  if (PRIVATE.includes(p) || drafts.has(p)) return ''
+  if (PRIVATE.includes(p) || p.startsWith('/guidebooks/') || drafts.has(p)) return ''
   return block
 })
 fs.writeFileSync(file, out)

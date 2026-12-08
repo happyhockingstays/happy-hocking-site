@@ -76,6 +76,21 @@ export interface CabinSummary {
   ratingSummary: RatingSummary | null
 }
 
+/** A guest guidebook page (content/guidebooks/<slug>.yml), at /guidebooks/<slug>. Private: noindex and never linked. */
+export interface Guidebook {
+  slug: string
+  /** The cabin's slug, and its name ('' if the cabin file is missing). */
+  cabin: string
+  cabinName: string
+  /** Optional heading and line that replace the defaults. */
+  heading: string
+  text: string
+  /** Google Drive or Dropbox share link to the PDF. */
+  pdfLink: string
+  image: string
+  alt: string
+}
+
 /** A cabin collection page (content/collections/<slug>.yml). The slug is the web address. */
 export interface Collection {
   slug: string

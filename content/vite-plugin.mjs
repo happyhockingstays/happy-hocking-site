@@ -1,6 +1,6 @@
 // Vite plugin for the YAML content in /content (edited in Pages CMS).
 //  - `virtual:content` exports site settings, policies, page copy, published reviews, blog post
-//    summaries, the cabin collection pages and a card-sized summary of every visible cabin.
+//    summaries, the cabin collection pages, the guest guidebooks and a card-sized summary of every visible cabin.
 //  - Each content/blog/*.md file becomes a module exporting the post's HTML (loaded per post).
 //  - Each content/cabins/*.yml file becomes a module exporting the full cabin (loaded per page, so
 //    galleries and long copy are code-split and never land in the shared bundle).
@@ -10,15 +10,18 @@ import {
   BLOG_DIR,
   CABINS_DIR,
   COLLECTIONS_DIR,
+  GUIDEBOOKS_DIR,
   CONTENT_DIR,
   SHARE_DIR,
   cabinSummary,
   listCabinFiles,
   listCollectionFiles,
+  listGuidebookFiles,
   listPostFiles,
   listShareImages,
   loadCabins,
   loadCollections,
+  loadGuidebooks,
   loadPages,
   loadPolicies,
   loadPosts,
@@ -46,6 +49,8 @@ export default function contentPlugin() {
         for (const f of listPostFiles()) this.addWatchFile(f)
         for (const f of listCollectionFiles()) this.addWatchFile(f)
         this.addWatchFile(COLLECTIONS_DIR)
+        for (const f of listGuidebookFiles()) this.addWatchFile(f)
+        this.addWatchFile(GUIDEBOOKS_DIR)
         this.addWatchFile(SHARE_DIR)
         const data = {
           settings: loadSettings(),
@@ -56,6 +61,8 @@ export default function contentPlugin() {
           posts: loadPosts({ includeDrafts: !(process.env.URL || '').includes('happyhocking.com') }),
           cabins: loadCabins().map(cabinSummary),
           collections: loadCollections(),
+          // Private guest guidebook pages (noindex, out of the sitemap, never linked)
+          guidebooks: loadGuidebooks(),
           // Which pages have their own share image (public/images/share/<page>.jpg)
           shareImages: listShareImages(),
         }
