@@ -50,11 +50,9 @@ export const Route = createRootRoute({
       <Outlet />
     </Layout>
   ),
-  notFoundComponent: () => (
-    <Layout>
-      <NotFound />
-    </Layout>
-  ),
+  // Renders inside the root component's <Outlet />, which already has the header and footer.
+  // Wrapping it in <Layout> again showed 2 headers on missing pages (Natalie, Dec 10).
+  notFoundComponent: NotFound,
 })
 
 function RootDocument({ children }: { children: ReactNode }) {
