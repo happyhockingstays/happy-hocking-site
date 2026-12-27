@@ -1,24 +1,43 @@
 ---
 title: "Lake Logan State Park: swimming, boating and fishing"
-seoTitle: Lake Logan State Park guide | Happy Hocking Stays
 draft: false
-description: Lake Logan State Park is a calm 400-acre lake just west of Logan, Ohio. The free beach, marina rentals, fishing and what to know before you go, from local hosts.
+description: >-
+  Lake Logan State Park is a calm 400-acre lake just west of Logan, Ohio. The
+  free beach, marina rentals, fishing and what to know before you go, from local
+  hosts.
 date: 2026-11-15
-updated: 2026-11-15
 category: Activities
 cover: /images/stock images/OtherNature/yogesh-phuyal-zfocm-1p1o-unsplash.jpg
 coverAlt: Wooded shoreline reflected in a calm lake on a summer day
+seoTitle: Lake Logan State Park guide | Happy Hocking Stays
+updated: 2026-11-15
 faqs:
   - q: Is the beach at Lake Logan free?
-    a: Yes. The Lake Logan beach is free and open all year. It's a 527-foot sand beach on the north shore, on Lake Logan Road, with restrooms. There are no lifeguards, so swimmers go at their own risk. From Memorial Day to Labor Day, Ohio posts water quality advisories online.
+    a: >-
+      Yes. The Lake Logan beach is free and open all year. It's a 527-foot sand
+      beach on the north shore, on Lake Logan Road, with restrooms. There are no
+      lifeguards, so swimmers go at their own risk. From Memorial Day to Labor
+      Day, Ohio posts water quality advisories online.
   - q: What can you rent at Lake Logan Marina?
-    a: Lake Logan Marina rents pontoon boats from the marina, and kayaks, paddleboards and pedal boats from its Beach House, about a mile away. Pontoons include fuel and life jackets and have a 2-hour minimum. Reserve online, bring a driver's license and arrive 15 minutes early. Pontoon captains must be 18 or older.
+    a: >-
+      Lake Logan Marina rents pontoon boats from the marina, and kayaks,
+      paddleboards and pedal boats from its Beach House, about a mile away.
+      Pontoons include fuel and life jackets and have a 2-hour minimum. Reserve
+      online, bring a driver's license and arrive 15 minutes early. Pontoon
+      captains must be 18 or older.
   - q: Can you drink alcohol at Lake Logan?
-    a: No. Lake Logan Marina tells renters that state law prohibits alcohol on state park beaches and lakes, so leave it at the cabin. Food and soft drinks are fine on the water. The marina doesn't allow cooking or grilling on its boats, but Lake Logan's picnic areas have grills.
+    a: >-
+      No. Lake Logan Marina tells renters that state law prohibits alcohol on
+      state park beaches and lakes, so leave it at the cabin. Food and soft
+      drinks are fine on the water. The marina doesn't allow cooking or grilling
+      on its boats, but Lake Logan's picnic areas have grills.
   - q: What fish are in Lake Logan?
-    a: Lake Logan has good numbers of bluegill, crappie, bass, muskie and catfish, according to the state park. Anyone 16 or older needs an Ohio fishing license. You can fish from shore, from a boat you launch yourself or from a rented pontoon, anywhere on the lake except the swimming areas.
+    a: >-
+      Lake Logan has good numbers of bluegill, crappie, bass, muskie and
+      catfish, according to the state park. Anyone 16 or older needs an Ohio
+      fishing license. You can fish from shore, from a boat you launch yourself
+      or from a rented pontoon, anywhere on the lake except the swimming areas.
 ---
-
 Lake Logan State Park is a 400-acre lake in the hills just west of Logan, Ohio, and it's the calm side of a Hocking Hills trip. Motors top out at 10 horsepower, so the water stays quiet for paddlers. There's a free swimming beach, a marina with pontoons and kayaks and good fishing. After a morning on the trails, it's the afternoon.
 
 ## Lake Logan State Park at a glance
@@ -93,7 +112,7 @@ None of our cabins sits on the shore, so we won't call them Lake Logan cabins. B
 | [The Farm at Nickel Plate](/cabins/the-farm-at-nickel-plate) | 22 | 20 min | 10 min |
 | [Loch Llyn](/cabins/loch-llyn) | 29 | 20 min | 15 min |
 
-Want water at the cabin itself? [Loch Llyn](/cabins/loch-llyn) has a private 2-acre lake with kayaks and paddleboards. Every one of our cabins has a hot tub that's open all year, and the pools are open May 15 to October 15, except Clouds Reach's heated pool, open April 15 to November 30.
+Want water at the cabin itself? [Loch Llyn](/cabins/loch-llyn) has a private 2-acre lake with kayaks and paddleboards. Every one of our cabins has a hot tub that's open all year, and the pools are open May 15 to October 15, except Clouds Reach's heated pool, open April 15 to November 30. Rickenbacker Ridge's pool opens May 1.
 
 ## Plan your lake day
 
