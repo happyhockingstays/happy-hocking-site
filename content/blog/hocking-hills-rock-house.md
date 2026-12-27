@@ -1,24 +1,41 @@
 ---
 title: "Hocking Hills Rock House: the trail and the park's only true cave"
-seoTitle: Hocking Hills Rock House trail guide | Happy Hocking Stays
 draft: false
-description: The Hocking Hills Rock House is a 200-foot tunnel in a sandstone cliff, the park's only true cave. The trail, parking, its history and when to go.
+description: >-
+  The Hocking Hills Rock House is a 200-foot tunnel in a sandstone cliff, the
+  park's only true cave. The trail, parking, its history and when to go.
 date: 2026-11-15
-updated: 2026-11-15
 category: Activities
 cover: /images/stock images/HockingHills/amy-baugess-h2efjo5maxi-unsplash.jpg
 coverAlt: Sandstone cliffs and green ferns in a shady Hocking Hills gorge
+seoTitle: Hocking Hills Rock House trail guide | Happy Hocking Stays
+updated: 2026-11-15
 faqs:
   - q: Is Rock House a real cave?
-    a: Yes. Rock House is the only true cave in Hocking Hills State Park. The other famous caves, like Ash Cave and Old Man's Cave, are recess caves, open overhangs under a cliff. Rock House is a closed passage inside the cliff, about 200 feet long, with openings like windows along one side and an opening at each end.
+    a: >-
+      Yes. Rock House is the only true cave in Hocking Hills State Park. The
+      other famous caves, like Ash Cave and Old Man's Cave, are recess caves,
+      open overhangs under a cliff. Rock House is a closed passage inside the
+      cliff, about 200 feet long, with openings like windows along one side and
+      an opening at each end.
   - q: How long is the Rock House trail?
-    a: The Rock House trail is short. The park lists the Rock House area at 1 mile and rates it moderate. On the park's trail map that's 2 pieces, the Gorge Trail at 0.6 mile and the Rim Trail at 0.2 mile, both signed one way with steps. Plan on about an hour, with time to walk through the cave.
+    a: >-
+      The Rock House trail is short. The park lists the Rock House area at 1
+      mile and rates it moderate. On the park's trail map that's 2 pieces, the
+      Gorge Trail at 0.6 mile and the Rim Trail at 0.2 mile, both signed one way
+      with steps. Plan on about an hour, with time to walk through the cave.
   - q: Is it Rock House or Rockhouse?
-    a: The park calls it Rock House, 2 words. You'll also see it written as one word, and a search for Rockhouse in Hocking Hills lands in the same place. It's on State Route 374, and it's the same Rock House either way.
+    a: >-
+      The park calls it Rock House, 2 words. You'll also see it written as one
+      word, and a search for Rockhouse in Hocking Hills lands in the same place.
+      It's on State Route 374, and it's the same Rock House either way.
   - q: Can you go inside Rock House?
-    a: Yes, and you should. The trail climbs into the cave, and you can walk the main passage from end to end. It's dim and cool inside, with light coming through the window openings. The floor is uneven sandstone and often damp, so wear shoes with grip and stay on the marked path in and out.
+    a: >-
+      Yes, and you should. The trail climbs into the cave, and you can walk the
+      main passage from end to end. It's dim and cool inside, with light coming
+      through the window openings. The floor is uneven sandstone and often damp,
+      so wear shoes with grip and stay on the marked path in and out.
 ---
-
 The Hocking Hills Rock House is a tunnel inside a sandstone cliff: a passage about 200 feet long, halfway up a 150-foot rock face, with a row of window-like openings carved by weather. It's the only true cave in Hocking Hills State Park, and a short trail with stone steps takes you up and through it.
 
 It surprises people. Most expect another overhang, and they walk into a room instead.
@@ -84,7 +101,7 @@ Rock House is a short stop, so pair it with another trail nearby. Cantwell Cliff
 
 [Lazy Deer Retreat](/cabins/lazy-deer-retreat) is about 5 minutes from Old Man's Cave, which makes it the easiest base for Rock House and the rest of the trails. It sleeps 8, with a private pool, a hot tub and a sauna. [The Johnny](/cabins/the-johnny), in Laurelville, sleeps 16 and has a private pond with kayaks. [Pickle Hill](/cabins/pickle-hill), 5 minutes from downtown Logan, sleeps 10.
 
-Every one of our cabins has a hot tub that's open all year. Pools are open May 15 to October 15, except Clouds Reach's heated pool, which runs April 15 to November 30.
+Every one of our cabins has a hot tub that's open all year. Pools are open May 15 to October 15, except Clouds Reach's heated pool, which runs April 15 to November 30. Rickenbacker Ridge's pool opens May 1.
 
 ## Plan your visit
 
