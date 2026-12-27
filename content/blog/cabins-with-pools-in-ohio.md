@@ -23,8 +23,9 @@ faqs:
     a: >-
       No, every pool at our cabins is outdoors, so swimming follows the season.
       Clouds Reach's heated saltwater pool has the longest run, April 15 to
-      November 30. The rest are open May 15 to October 15. Outside those dates
-      there's no swimming at our cabins, indoors or out.
+      November 30. Rickenbacker Ridge's pool is open May 1 to October 15, and
+      the rest are open May 15 to October 15. Outside those dates there's no
+      swimming at our cabins, indoors or out.
   - q: Are any of the pools saltwater?
     a: >-
       Yes, Clouds Reach, Pickle Hill and Valhalla Hills have saltwater pools. A
@@ -45,7 +46,7 @@ faqs:
       to your group. Pick an adult to watch the water whenever kids are
       swimming. The Consumer Product Safety Commission calls this person the
       Water Watcher. Pools are open May 15 to October 15, and April 15 to
-      November 30 at Clouds Reach.
+      November 30 at Clouds Reach. Rickenbacker Ridge's pool opens May 1.
 ---
 Cabins with pools in Ohio are open for swimming only part of the year, so start with the dates. Most of our Hocking Hills cabins have their own private outdoor pool, open May 15 to October 15. Clouds Reach's heated saltwater pool runs April 15 to November 30.
 
@@ -66,7 +67,7 @@ You'll find 2 kinds of Ohio rentals with pools. At lodges and resorts, every gue
 | [Dunkle Creek](/cabins/dunkle-creek) | 6 | No | No | May 15 to October 15 |
 | [Lazy Deer Retreat](/cabins/lazy-deer-retreat) | 8 | No | No | May 15 to October 15 |
 | [Pickle Hill](/cabins/pickle-hill) | 10 | No | Yes | May 15 to October 15 |
-| [Rickenbacker Ridge](/cabins/rickenbacker-ridge) | 13 | Yes | No | May 15 to October 15 |
+| [Rickenbacker Ridge](/cabins/rickenbacker-ridge) | 13 | Yes | No | May 1 to October 15  |
 | [Clouds Reach](/cabins/clouds-reach) | 16 | Yes | Yes | April 15 to November 30 |
 | [The Johnny](/cabins/the-johnny) | 16 | No | No | May 15 to October 15 |
 | [The Farm at Nickel Plate](/cabins/the-farm-at-nickel-plate) | 22 | No | No | May 15 to October 15 |
@@ -79,12 +80,13 @@ The hot tubs stay open all year. Our [cabins with private pools](/hocking-hills-
 
 Most of our pools are open May 15 to October 15, and Clouds Reach's runs April 15 to November 30.
 
-- April 15 to May 14: Clouds Reach only
+- April 15 to April 30: Clouds Reach only
+- May 1 to May 14: Clouds Reach and Rickenbacker Ridge
 - May 15 to October 15: every pool
 - October 16 to November 30: Clouds Reach only
 - December 1 to April 14: pools closed, hot tubs open
 
-Clouds Reach (April 15 to November 30) and Rickenbacker Ridge (May 15 to October 15) are heated, so their water is warmer early and late in the season. Only Clouds Reach opens earlier and closes later.
+Clouds Reach (April 15 to November 30) and Rickenbacker Ridge (May 1 to October 15) are heated, so their water is warmer early and late in the season. Only Clouds Reach stays open later than October 15.
 
 Every stay is 2 nights at least, and holiday and peak-season weekends may need 3. Tap a cabin name in the table to see its open dates.
 
