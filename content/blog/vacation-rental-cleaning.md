@@ -93,7 +93,7 @@ That window shapes everything else:
 ### Outside
 
 - **Hot tub:** clear the debris, wipe the waterline and test the water. The [CDC recommends](https://www.cdc.gov/healthy-swimming/prevention/preventing-legionella-from-hot-tubs.html) checking hot tubs with test strips for free chlorine of at least 3 parts per million (or bromine of at least 4) and a pH of 7.0 to 7.8. Close the cover when you're done
-- **Pool:** skim, check the chemicals and straighten the loungers. Our cabin pools are open May 15 to October 15, except Clouds Reach, which is open April 15 to November 30
+- **Pool:** skim, check the chemicals and straighten the loungers. Our cabin pools are open May 15 to October 15, except Clouds Reach, which is open April 15 to November 30, and Rickenbacker Ridge, which opens May 1
 - **Fire pit:** clear the ash once it's cold, and stack fresh firewood
 - **Decks and patios:** sweep, wipe the tables and chairs and pick up anything left in the yard
 - **Grill:** scrape the grates and check the propane
