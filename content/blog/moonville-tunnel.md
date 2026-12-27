@@ -1,26 +1,47 @@
 ---
 title: "Moonville Tunnel: how to get there and what to expect"
-seoTitle: "Moonville Tunnel: how to get there | Happy Hocking Stays"
 draft: false
-description: Moonville Tunnel sits on an old rail bed near Lake Hope. Directions on the gravel roads, parking, trail hours and the story of Moonville, Ohio.
+description: >-
+  Moonville Tunnel sits on an old rail bed near Lake Hope. Directions on the
+  gravel roads, parking, trail hours and the story of Moonville, Ohio.
 date: 2026-11-19
-updated: 2026-11-19
 category: Activities
 cover: /images/stock images/OtherNature/walter-martin-5otcmbdoym8-unsplash.jpg
 coverAlt: Old railroad trestle over a rocky creek in the woods
+seoTitle: "Moonville Tunnel: how to get there | Happy Hocking Stays"
+updated: 2026-11-19
 faqs:
   - q: Where is Moonville, Ohio?
-    a: Moonville, Ohio was a coal town in Vinton County. Its tunnel is inside Zaleski State Forest near Lake Hope State Park, about 10 minutes by car from the Lake Hope park office on State Route 278. From Ash Cave, the drive to the tunnel parking area takes about 40 minutes.
+    a: >-
+      Moonville, Ohio was a coal town in Vinton County. Its tunnel is inside
+      Zaleski State Forest near Lake Hope State Park, about 10 minutes by car
+      from the Lake Hope park office on State Route 278. From Ash Cave, the
+      drive to the tunnel parking area takes about 40 minutes.
   - q: Why was Moonville, Ohio abandoned?
-    a: Moonville, Ohio emptied out after its coal mines closed. The town grew up along the Marietta and Cincinnati Railroad after 1856 and had about 100 residents at its peak, mostly miners. The mines began closing in the early 1900s, and the last family left in 1947.
+    a: >-
+      Moonville, Ohio emptied out after its coal mines closed. The town grew up
+      along the Marietta and Cincinnati Railroad after 1856 and had about 100
+      residents at its peak, mostly miners. The mines began closing in the early
+      1900s, and the last family left in 1947.
   - q: Is the Moonville Tunnel open at night?
-    a: The Moonville Tunnel is open until 11:00 pm. Vinton County opens the trail and its tunnels from 6:00 am to 11:00 pm every day, and Zaleski State Forest around the tunnel keeps the same hours. A visit after 11:00 pm needs a special use permit from the Vinton County Park District.
+    a: >-
+      The Moonville Tunnel is open until 11:00 pm. Vinton County opens the trail
+      and its tunnels from 6:00 am to 11:00 pm every day, and Zaleski State
+      Forest around the tunnel keeps the same hours. A visit after 11:00 pm
+      needs a special use permit from the Vinton County Park District.
   - q: How far is the walk to the Moonville Tunnel?
-    a: ODNR puts the Moonville Tunnel about 100 yards from where you pick up the trail, after you park by the old rail bed and cross Raccoon Creek. If you want a longer walk, the Moonville Rail Trail runs about 10 miles.
+    a: >-
+      ODNR puts the Moonville Tunnel about 100 yards from where you pick up the
+      trail, after you park by the old rail bed and cross Raccoon Creek. If you
+      want a longer walk, the Moonville Rail Trail runs about 10 miles.
   - q: Can you ride a bike or a horse to the Moonville Tunnel?
-    a: Yes, you can ride a bike or a horse to the Moonville Tunnel. Vinton County lists the Moonville Rail Trail for hikers, horseback riders and muscle-powered travel such as bikes, but not for motor vehicles. Zaleski State Forest closes its own bridle trails for winter, so riders can call the Vinton County Park District at 740-596-7013 with questions first.
+    a: >-
+      Yes, you can ride a bike or a horse to the Moonville Tunnel. Vinton County
+      lists the Moonville Rail Trail for hikers, horseback riders and
+      muscle-powered travel such as bikes, but not for motor vehicles. Zaleski
+      State Forest closes its own bridle trails for winter, so riders can call
+      the Vinton County Park District at 740-596-7013 with questions first.
 ---
-
 The Moonville Tunnel is a brick-lined railroad tunnel in Zaleski State Forest, about 10 minutes by car from the [Lake Hope State Park](/blog/lake-hope-state-park) office in Vinton County. It's free to visit and open from 6:00 am to 11:00 pm. You park by the old rail bed and walk in.
 
 The tunnel is one of the few pieces left of Moonville, a coal town that emptied out by 1947. It makes an easy afternoon add-on to a day at Lake Hope or Ash Cave.
@@ -119,7 +140,7 @@ Want more for the weekend? Our guide to [things to do in Hocking Hills for adult
 
 [Dunkle Creek](/cabins/dunkle-creek) is our closest cabin, about 35 minutes from the tunnel and 15 from [Ash Cave](/blog/ash-cave). It's a black A-frame for 6 near McArthur, with a hot tub under the covered deck, a fire pit in the woods and a basement game room with shuffleboard. The pool is open May 15 to October 15.
 
-The rest of our cabins are north of the tunnel, in and around Logan, Laurelville, Sugar Grove and Lancaster. Every one has a private hot tub. The pools are open May 15 to October 15, except at Clouds Reach, where the heated pool runs April 15 to November 30.
+The rest of our cabins are north of the tunnel, in and around Logan, Laurelville, Sugar Grove and Lancaster. Every one has a private hot tub. The pools are open May 15 to October 15, except at Clouds Reach, where the heated pool runs April 15 to November 30. Rickenbacker Ridge's pool opens May 1.
 
 ## Plan your trip
 
