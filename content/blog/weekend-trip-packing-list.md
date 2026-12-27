@@ -1,24 +1,46 @@
 ---
-title: "Weekend trip packing list for a cabin stay"
-seoTitle: Weekend trip packing list for a cabin | Happy Hocking Stays
+title: Weekend trip packing list for a cabin stay
 draft: false
-description: A weekend trip packing list for a cabin in the Hocking Hills. What the cabin already has, what to bring for the trails and the pool, and what to leave at home.
+description: >-
+  A weekend trip packing list for a cabin in the Hocking Hills. What the cabin
+  already has, what to bring for the trails and the pool, and what to leave at
+  home.
 date: 2026-11-15
-updated: 2026-11-15
 category: Tips and tricks
 cover: /images/cabins/valhalla-hills/exterior/valhalla-hills-exterior-015.jpg
-coverAlt: Gravel drive through the woods to Valhalla Hills, one of our Hocking Hills cabins
+coverAlt: >-
+  Gravel drive through the woods to Valhalla Hills, one of our Hocking Hills
+  cabins
+seoTitle: Weekend trip packing list for a cabin | Happy Hocking Stays
+updated: 2026-11-15
 faqs:
   - q: What should I pack for a weekend cabin trip?
-    a: For a weekend cabin trip, pack layers, hiking shoes with grip, a swimsuit for the hot tub, a rain jacket and your groceries. Bring medications, chargers and a flashlight or headlamp. At our cabins, bed linens, bath basics, a full kitchen, a coffee maker and coffee are already there, so leave those at home.
+    a: >-
+      For a weekend cabin trip, pack layers, hiking shoes with grip, a swimsuit
+      for the hot tub, a rain jacket and your groceries. Bring medications,
+      chargers and a flashlight or headlamp. At our cabins, bed linens, bath
+      basics, a full kitchen, a coffee maker and coffee are already there, so
+      leave those at home.
   - q: Do your cabins provide towels and sheets?
-    a: Yes. Every one of our cabins has bed linens, bath and pool towels, extra pillows and blankets, plus shampoo, conditioner and body soap, so you can leave those at home. Every cabin also has a washer and dryer. Loch Llyn adds beach gear for its lake.
+    a: >-
+      Yes. Every one of our cabins has bed linens, bath and pool towels, extra
+      pillows and blankets, plus shampoo, conditioner and body soap, so you can
+      leave those at home. Every cabin also has a washer and dryer. Loch Llyn
+      adds beach gear for its lake.
   - q: What do I need for the Hocking Hills trails?
-    a: Shoes with real grip matter most, because the trails have stone steps and wet sandstone. Bring water, a rain layer and a small first aid kit. In winter, the park recommends ice cleats. Trails open a half hour before sunrise and close a half hour after sunset, so a headlamp helps on short winter days.
+    a: >-
+      Shoes with real grip matter most, because the trails have stone steps and
+      wet sandstone. Bring water, a rain layer and a small first aid kit. In
+      winter, the park recommends ice cleats. Trails open a half hour before
+      sunrise and close a half hour after sunset, so a headlamp helps on short
+      winter days.
   - q: What should I not bring to a cabin rental?
-    a: Leave pets, fireworks, guns and ATVs at home. Our cabins don't allow pets, smoking, parties or events, hunting or fireworks. Fires stay in the fire pit, and glassware stays away from the pool and the hot tub. Skip the extra sheets and towels too, because the cabin already has them.
+    a: >-
+      Leave pets, fireworks, guns and ATVs at home. Our cabins don't allow pets,
+      smoking, parties or events, hunting or fireworks. Fires stay in the fire
+      pit, and glassware stays away from the pool and the hot tub. Skip the
+      extra sheets and towels too, because the cabin already has them.
 ---
-
 A weekend trip packing list for a cabin is shorter than you'd think, because the cabin does a lot of the work. The bed is made, the kitchen is stocked with the basics and the hot tub is warm. What you need is the stuff for the trails, the pool and the evenings. Here's the list we'd send a friend.
 
 We host guests every weekend in the Hocking Hills. These are the things they're glad they brought, and the things they didn't need.
@@ -75,7 +97,7 @@ The kitchen has the tools. You bring the food.
 
 - **Winter:** a warm coat, hat, gloves, ice cleats and a swimsuit for the hot tub
 - **Spring:** a rain jacket, waterproof boots and layers for chilly mornings
-- **Summer:** swimsuits, sunscreen and bug spray. We provide the pool towels. Pools are open May 15 to October 15, and Clouds Reach's heated pool runs April 15 to November 30
+- **Summer:** swimsuits, sunscreen and bug spray. We provide the pool towels. Pools are open May 15 to October 15, Clouds Reach's heated pool runs April 15 to November 30, and Rickenbacker Ridge's opens May 1
 - **Fall:** layers for warm afternoons and cold nights, and a camera for the color
 
 ## What to pack on a weekend trip with kids or a group
