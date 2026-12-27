@@ -1,24 +1,44 @@
 ---
 title: Family reunion games and activities for all ages
-seoTitle: Family reunion games for all ages | Happy Hocking Stays
 draft: false
-description: Family reunion games that work for toddlers to grandparents. Outdoor and indoor games, a family Olympics plan and activities for every age, from cabin hosts.
+description: >-
+  Family reunion games that work for toddlers to grandparents. Outdoor and
+  indoor games, a family Olympics plan and activities for every age, from cabin
+  hosts.
 date: 2026-11-15
-updated: 2026-11-15
 category: Tips and tricks
 cover: /images/cabins/the-farm-at-nickel-plate/sport-court/the-farm-at-nickel-plate-sport-court-002.jpg
-coverAlt: Indoor sport court and basketballs in the sports barn at The Farm at Nickel Plate
+coverAlt: >-
+  Indoor sport court and basketballs in the sports barn at The Farm at Nickel
+  Plate
+seoTitle: Family reunion games for all ages | Happy Hocking Stays
+updated: 2026-11-15
 faqs:
   - q: What are the best family reunion games for all ages?
-    a: The best games for all ages need no athletic skill and very little setup. Cornhole, family trivia, charades and a scavenger hunt all work from age 5 to 85. Mix ages on every team, so the grandparents and the grandkids play together instead of against each other.
+    a: >-
+      The best games for all ages need no athletic skill and very little setup.
+      Cornhole, family trivia, charades and a scavenger hunt all work from age 5
+      to 85. Mix ages on every team, so the grandparents and the grandkids play
+      together instead of against each other.
   - q: What are good family reunion games for adults?
-    a: For adults, the best games are the ones that run late around a table. Try a card game tournament, a family trivia night with questions about your own family or a round of 2 truths and a lie. A ping pong or pickleball bracket works for the competitive ones.
+    a: >-
+      For adults, the best games are the ones that run late around a table. Try
+      a card game tournament, a family trivia night with questions about your
+      own family or a round of 2 truths and a lie. A ping pong or pickleball
+      bracket works for the competitive ones.
   - q: What can a family reunion do when it rains?
-    a: Move the games inside and make them a tournament. Board games, cards, ping pong, pool and foosball can fill an afternoon if you keep a scoreboard. Charades and Pictionary work for a crowd in a living room. A cabin with a game room or an indoor court makes a rainy day easy.
+    a: >-
+      Move the games inside and make them a tournament. Board games, cards, ping
+      pong, pool and foosball can fill an afternoon if you keep a scoreboard.
+      Charades and Pictionary work for a crowd in a living room. A cabin with a
+      game room or an indoor court makes a rainy day easy.
   - q: How do you organize a family Olympics?
-    a: Split the family into 4 to 6 teams, mixing ages on each one. Pick 5 to 8 events, from cornhole to a trivia round. Spread them over the weekend. Keep a scoreboard on the wall, let a kid be the judge and hand out medals at the last dinner. Bring a trophy that travels to next year's winner.
+    a: >-
+      Split the family into 4 to 6 teams, mixing ages on each one. Pick 5 to 8
+      events, from cornhole to a trivia round. Spread them over the weekend.
+      Keep a scoreboard on the wall, let a kid be the judge and hand out medals
+      at the last dinner. Bring a trophy that travels to next year's winner.
 ---
-
 Family reunion games are how 30 relatives who see each other once a year turn into one team again. The best ones need little setup, mix the ages and leave room for trash talk. Here are the games and activities that work at our cabins, outdoors and in, for toddlers to grandparents.
 
 We welcome big families to the Hocking Hills every week, and the games are always what the kids remember. These are the ones that work.
@@ -45,7 +65,7 @@ When the weather's good, these family games for a family reunion get everyone ou
 - **Water balloon toss.** Pairs stand facing each other and step back after every catch. The last pair with a whole balloon wins
 - **Scavenger hunt.** Give teams a list: a pinecone, a feather, a photo with the oldest relative, a photo with the youngest. Kids can write the list
 
-Pool games count, too, when the pool is open. Our cabin pools are open May 15 to October 15, except Clouds Reach, which opens April 15 and closes November 30. Every one of our [cabins with private pools](/hocking-hills-cabins-with-pool) also has a hot tub that's open all year.
+Pool games count, too, when the pool is open. Our cabin pools are open May 15 to October 15, except Clouds Reach, which opens April 15 and closes November 30. Rickenbacker Ridge's pool opens May 1. Every one of our [cabins with private pools](/hocking-hills-cabins-with-pool) also has a hot tub that's open all year.
 
 ## Indoor family reunion games
 
