@@ -19,9 +19,8 @@ faqs:
       If you're searching for cabins in Columbus, Ohio with hot tubs, look about
       an hour southeast of the city. Every one of our Hocking Hills cabins has a
       private hot tub that's open all year, and most have a pool that's open in
-      season.
-      The closest, Valhalla Hills near Lancaster, is about 45 minutes from
-      Columbus.
+      season. The closest, Valhalla Hills near Lancaster, is about 45 minutes
+      from Columbus.
   - q: What is the closest cabin to Columbus?
     a: >-
       Valhalla Hills is our closest cabin to Columbus, about 45 minutes away on
@@ -103,7 +102,7 @@ Our guide to [weekend getaways from Columbus, Ohio](/blog/weekend-getaways-from-
 
 There isn't a wrong season, only different ones.
 
-- **Spring:** the waterfalls run full and the trails are quiet. Pools open May 15, and the heated pool at Clouds Reach opens April 15.
+- **Spring:** the waterfalls run full and the trails are quiet. Pools open May 15, and the heated pool at Clouds Reach opens April 15. Rickenbacker Ridge's pool opens May 1.
 - **Summer:** pool season. The gorges stay shaded and cool on hot days.
 - **Fall:** the color peaks in mid to late October in most years, and weekends book early.
 - **Winter:** the quietest time of year. The hot tubs are open, 3 cabins have a sauna and the waterfalls freeze when it's cold enough.
