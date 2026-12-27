@@ -1,26 +1,52 @@
 ---
 title: "Cabin rentals with a hot tub: what to look for in Ohio"
-seoTitle: Cabin rentals with a hot tub in Ohio | Happy Hocking Stays
 draft: false
-description: Cabin rentals with a hot tub, judged by privacy, seats and winter use, plus hot tub safety basics and our Ohio cabins with private hot tubs.
+description: >-
+  Cabin rentals with a hot tub, judged by privacy, seats and winter use, plus
+  hot tub safety basics and our Ohio cabins with private hot tubs.
 date: 2026-11-18
-updated: 2026-11-18
 category: Cabin guides
 cover: /images/cabins/loch-llyn/exterior/loch-llyn-exterior-002.jpg
-coverAlt: Loch Llyn's 8-person hot tub under the covered patio, looking out at the woods, one of our cabin rentals with a hot tub
+coverAlt: >-
+  Loch Llyn's 8-person hot tub under the covered patio, looking out at the
+  woods, one of our cabin rentals with a hot tub
+seoTitle: Cabin rentals with a hot tub in Ohio | Happy Hocking Stays
+updated: 2026-11-18
 faqs:
   - q: Are your hot tubs private?
-    a: Yes. Every hot tub at our cabins is private to your group, with no other guests and no shared hours. You rent the whole house, so the hot tub, the pool and the fire pit are yours for the stay. The pools are open May 15 to October 15, or April 15 to November 30 at Clouds Reach.
+    a: >-
+      Yes. Every hot tub at our cabins is private to your group, with no other
+      guests and no shared hours. You rent the whole house, so the hot tub, the
+      pool and the fire pit are yours for the stay. The pools are open May 15 to
+      October 15, or April 15 to November 30 at Clouds Reach. Rickenbacker
+      Ridge's pool opens May 1.
   - q: How hot should a hot tub be?
-    a: A hot tub should be no hotter than 104°F. That's the limit the CDC gives for hot tub water. The Consumer Product Safety Commission calls 100°F safe for a healthy adult. It says pregnant women should stay at 100°F or below. Don't drink alcohol before or during a soak.
+    a: >-
+      A hot tub should be no hotter than 104°F. That's the limit the CDC gives
+      for hot tub water. The Consumer Product Safety Commission calls 100°F safe
+      for a healthy adult. It says pregnant women should stay at 100°F or below.
+      Don't drink alcohol before or during a soak.
   - q: Can kids use a hot tub?
-    a: The CDC says children under 5 shouldn't use hot tubs at all. The Consumer Product Safety Commission suggests special caution with young children. At our cabins, the pool is the better pick for kids in summer. Most of our pools are open May 15 to October 15. The one at Clouds Reach runs April 15 to November 30.
+    a: >-
+      The CDC says children under 5 shouldn't use hot tubs at all. The Consumer
+      Product Safety Commission suggests special caution with young children. At
+      our cabins, the pool is the better pick for kids in summer. Most of our
+      pools are open May 15 to October 15. The one at Clouds Reach runs April 15
+      to November 30.
   - q: Which of your hot tubs are under a roof?
-    a: Dunkle Creek and Loch Llyn. Dunkle Creek's sits under the covered deck, with curtains and a view of the meadow, and Loch Llyn's 8-person hot tub is under the covered patio. At Valhalla Hills, the deck above covers part of the hot tub, so you can still see the sky. The rest are open-air, and every one runs all year.
+    a: >-
+      Dunkle Creek and Loch Llyn. Dunkle Creek's sits under the covered deck,
+      with curtains and a view of the meadow, and Loch Llyn's 8-person hot tub
+      is under the covered patio. At Valhalla Hills, the deck above covers part
+      of the hot tub, so you can still see the sky. The rest are open-air, and
+      every one runs all year.
   - q: Which of your cabins has the biggest hot tub?
-    a: Loch Llyn and Valhalla Hills each have an 8-person hot tub, the largest seat count we list. Both sleep 29, so the whole group can take turns. At Valhalla Hills, it's on the stone patio near the saltwater pool, which is open May 15 to October 15.
+    a: >-
+      Loch Llyn and Valhalla Hills each have an 8-person hot tub, the largest
+      seat count we list. Both sleep 29, so the whole group can take turns. At
+      Valhalla Hills, it's on the stone patio near the saltwater pool, which is
+      open May 15 to October 15.
 ---
-
 In cabin rentals with a hot tub, check 3 things before the photos: the hot tub is private, it seats most of your group and it runs all year. Every one of our Hocking Hills cabins has a private hot tub, open in every season, for groups of 6 to 29. After that, check the pool dates.
 
 ## What to look for in cabin rentals with a hot tub
@@ -43,7 +69,7 @@ Every one of our cabins has a private hot tub, open all year. For a snowy weeken
 | [Dunkle Creek](/cabins/dunkle-creek) | 6 | 4 | Under the covered deck | May 15 to October 15 |
 | [Lazy Deer Retreat](/cabins/lazy-deer-retreat) | 8 | 5 to 6 | On the deck by the pool | May 15 to October 15 |
 | [Pickle Hill](/cabins/pickle-hill) | 10 | 5 to 6 | On the deck beside the house | May 15 to October 15 |
-| [Rickenbacker Ridge](/cabins/rickenbacker-ridge) | 13 | 6 | On the patio beside the house | May 15 to October 15, heated |
+| [Rickenbacker Ridge](/cabins/rickenbacker-ridge) | 13 | 6 | On the patio beside the house | May 1 to October 15, heated |
 | [Clouds Reach](/cabins/clouds-reach) | 16 | 4 to 5 | Set into the deck beside the house | April 15 to November 30, heated |
 | [The Johnny](/cabins/the-johnny) | 16 | 5 to 6 | On the lawn beside the cabin | May 15 to October 15 |
 | [The Farm at Nickel Plate](/cabins/the-farm-at-nickel-plate) | 22 | 6 | On the patio by the pool | May 15 to October 15 |
@@ -92,6 +118,6 @@ On a clear night, look up. Clouds Reach has big dark skies and a three-seasons r
 
 ## Book a cabin rental with a hot tub
 
-When you compare cabin rentals with a hot tub, start with the seat count and the hours. Ours are private and open all year. The pools add summer swims from May 15 to October 15 (April 15 to November 30 at Clouds Reach).
+When you compare cabin rentals with a hot tub, start with the seat count and the hours. Ours are private and open all year. The pools add summer swims from May 15 to October 15 (April 15 to November 30 at Clouds Reach). Rickenbacker Ridge's pool opens May 1.
 
 Pick the hot tub size that fits your group, then check dates on our [Hocking Hills cabin rentals](/cabins) page. Book direct and skip the booking-site service fees.
