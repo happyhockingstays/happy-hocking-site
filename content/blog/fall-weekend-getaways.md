@@ -29,8 +29,9 @@ faqs:
     a: >-
       At Clouds Reach, yes. Its saltwater pool is heated to about 88°F and open
       April 15 to November 30, so you can swim while the leaves turn. Our other
-      pools are open May 15 to October 15. Every hot tub is open all year, which
-      is the best seat in the house on a crisp October night.
+      pools are open May 15 to October 15. Rickenbacker Ridge's pool opens May
+      1. Every hot tub is open all year, which is the best seat in the house on
+      a crisp October night.
   - q: What are the best fall things to do in Ohio's Hocking Hills?
     a: >-
       Hike to the overlooks while the color is up, spend an afternoon at a local
