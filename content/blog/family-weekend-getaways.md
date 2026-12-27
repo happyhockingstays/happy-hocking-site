@@ -1,24 +1,45 @@
 ---
 title: "Family weekend getaways: trip ideas for a full house"
-seoTitle: "Family weekend getaways: trip ideas | Happy Hocking Stays"
 draft: false
-description: "Family weekend getaways that fit 2 nights: pools, easy trails, lakes, stargazing and game rooms, with real examples from our Hocking Hills cabins."
+description: >-
+  Family weekend getaways that fit 2 nights: pools, easy trails, lakes,
+  stargazing and game rooms, with real examples from our Hocking Hills cabins.
 date: 2026-11-18
-updated: 2026-11-18
 category: Tips and tricks
 cover: /images/cabins/the-farm-at-nickel-plate/exterior/the-farm-at-nickel-plate-exterior-004.jpg
-coverAlt: Fire pit and swing set at The Farm at Nickel Plate, a cabin for 22 with room for the whole family
+coverAlt: >-
+  Fire pit and swing set at The Farm at Nickel Plate, a cabin for 22 with room
+  for the whole family
+seoTitle: "Family weekend getaways: trip ideas | Happy Hocking Stays"
+updated: 2026-11-18
 faqs:
-- q: What are good family vacation ideas for a weekend?
-  a: "Good family vacation ideas for a weekend are close to home and easy on the planning: a cabin with a pool, an easy state park trail, a lake day, a stargazing night or a game-room weekend for rain. Keep the drive short enough to leave after school on Friday, and pick a house that fits everyone."
-- q: How far should you drive for a family weekend getaway?
-  a: "For 2 nights, aim for a drive you can do after school or work on Friday, so you don't lose a day on the road. The Hocking Hills are about an hour from Columbus and 2.5 hours from Cincinnati. Check-in at our cabins is 4:00 pm, so a midafternoon start still gets you there for dinner."
-- q: What should a family look for in a weekend cabin?
-  a: Look for beds that fit your crew (bunk rooms, a crib) and something to do when it rains, like a game room or indoor court. Check the pool dates too. Most of our pools are open May 15 to October 15, and Clouds Reach's heated pool runs April 15 to November 30.
-- q: What are good spring vacation ideas for families?
-  a: In spring, the Ash Cave waterfall runs best, especially after rain. The John Glenn Astronomy Park starts its free Friday and Saturday programs in early March. Clouds Reach's heated saltwater pool opens April 15, a month before the other pools. The Lake Logan beach is open all year if the kids want to dig in the sand.
+  - q: What are good family vacation ideas for a weekend?
+    a: >-
+      Good family vacation ideas for a weekend are close to home and easy on the
+      planning: a cabin with a pool, an easy state park trail, a lake day, a
+      stargazing night or a game-room weekend for rain. Keep the drive short
+      enough to leave after school on Friday, and pick a house that fits
+      everyone.
+  - q: How far should you drive for a family weekend getaway?
+    a: >-
+      For 2 nights, aim for a drive you can do after school or work on Friday,
+      so you don't lose a day on the road. The Hocking Hills are about an hour
+      from Columbus and 2.5 hours from Cincinnati. Check-in at our cabins is
+      4:00 pm, so a midafternoon start still gets you there for dinner.
+  - q: What should a family look for in a weekend cabin?
+    a: >-
+      Look for beds that fit your crew (bunk rooms, a crib) and something to do
+      when it rains, like a game room or indoor court. Check the pool dates too.
+      Most of our pools are open May 15 to October 15, and Clouds Reach's heated
+      pool runs April 15 to November 30.
+  - q: What are good spring vacation ideas for families?
+    a: >-
+      In spring, the Ash Cave waterfall runs best, especially after rain. The
+      John Glenn Astronomy Park starts its free Friday and Saturday programs in
+      early March. Clouds Reach's heated saltwater pool opens April 15, a month
+      before the other pools. The Lake Logan beach is open all year if the kids
+      want to dig in the sand.
 ---
-
 Family weekend getaways work best close to home, in 1 house that sleeps everyone, with a plan for rain. Good family trip ideas for 2 nights: a cabin with a pool, an easy state park trail, a lake day, stargazing, a game room or a court. Each one comes with a real example from our Hocking Hills cabins, which sleep 6 to 29.
 
 ## What makes good family weekend getaways
@@ -39,7 +60,7 @@ Pick 1 or 2 of these vacation ideas for families and build the weekend around th
 
 Most of our cabin pools are open May 15 to October 15. Compare all our [cabins with private pools](/hocking-hills-cabins-with-pool).
 
-At Clouds Reach, the saltwater pool is heated to about 88°F and open April 15 to November 30. Rickenbacker Ridge's pool is heated to about 82°F and open May 15 to October 15.
+At Clouds Reach, the saltwater pool is heated to about 88°F and open April 15 to November 30. Rickenbacker Ridge's pool is heated to about 82°F and open May 1 to October 15.
 
 ### An easy trail in a state park
 
