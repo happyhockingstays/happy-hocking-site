@@ -24,7 +24,7 @@ faqs:
     a: >-
       2 are. The saltwater pool at Clouds Reach is heated to about 88°F and open
       April 15 to November 30. The pool at Rickenbacker Ridge is heated to about
-      82°F and open May 15 to October 15. The other pools aren't heated.
+      82°F and open May 1 to October 15. The other pools aren't heated.
   - q: What is there to do in the Hocking Hills in summer?
     a: >-
       Hike the shaded gorges at Old Man's Cave, Cedar Falls and Ash Cave, paddle
@@ -47,7 +47,7 @@ Summer is prime outdoor season here. The weather is warm and inviting, made for 
 
 It's close, too. The Hocking Hills are about an hour from Columbus, 2.5 hours from Cincinnati and 3.5 from Cleveland, so a Friday-to-Sunday trip doesn't lose a day to the drive. Our guide to [weekend getaways from Columbus, Ohio](/blog/weekend-getaways-from-columbus-ohio) has a 2-night plan.
 
-Coming in late spring? The pools open May 15, the waterfalls are still running full from the spring rains and the crowds haven't arrived yet.
+Coming in late spring? The pools open May 15 (May 1 at Rickenbacker Ridge), the waterfalls are still running full from the spring rains and the crowds haven't arrived yet.
 
 ![Pool and loungers at The Johnny with the cabin behind](/images/cabins/the-johnny/pool/the-johnny-pool-002.jpg "Cool off in your own pool after a day on the trails")
 
@@ -66,7 +66,7 @@ For a longer list, our guide to [things to do in Hocking Hills for adults](/blog
 
 Skip the hotel. A cabin gives you space to spread out, private amenities and the freedom to set your own schedule. Here's what guests love most about summer stays:
 
-- **Your own pool.** These are all [cabins with private pools](/hocking-hills-cabins-with-pool), open May 15 to October 15. At [Clouds Reach](/cabins/clouds-reach) it's heated and open April 15 to November 30, and at [Rickenbacker Ridge](/cabins/rickenbacker-ridge) it's heated to about 82°F
+- **Your own pool.** These are all [cabins with private pools](/hocking-hills-cabins-with-pool), open May 15 to October 15. At [Clouds Reach](/cabins/clouds-reach) it's heated and open April 15 to November 30, and at [Rickenbacker Ridge](/cabins/rickenbacker-ridge) it's heated to about 82°F and open May 1 to October 15
 - **Outdoor spaces.** Decks, fire pits and outdoor seating for long summer evenings. Grill dinner while the sun sets over the hills, then gather around the fire as the stars come out
 - **Room to play.** [Pickle Hill](/cabins/pickle-hill) has a regulation pickleball court in its own barn, and [The Farm at Nickel Plate](/cabins/the-farm-at-nickel-plate) has a sports barn for basketball, pickleball and soccer. See our [pickleball getaways](/blog/pickleball-getaways) guide for more
 - **Comfortable interiors.** After a full day exploring, come home to air conditioning, a full kitchen and a comfy bed. No camping gear required
