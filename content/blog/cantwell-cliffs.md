@@ -1,24 +1,43 @@
 ---
 title: "Cantwell Cliffs: the least crowded Hocking Hills trail"
-seoTitle: Cantwell Cliffs trail guide | Happy Hocking Stays
 draft: false
-description: Cantwell Cliffs is the farthest north of the Hocking Hills trail areas, a 150-foot horseshoe of sandstone with narrow passages below. The trail, parking and history.
+description: >-
+  Cantwell Cliffs is the farthest north of the Hocking Hills trail areas, a
+  150-foot horseshoe of sandstone with narrow passages below. The trail, parking
+  and history.
 date: 2026-11-15
-updated: 2026-11-15
 category: Activities
 cover: /images/stock images/Christmas+winter/andrew-harden-y1zlfvn0cta-unsplash.jpg
 coverAlt: Snowy trail through hemlocks below sandstone cliffs in the Hocking Hills
+seoTitle: Cantwell Cliffs trail guide | Happy Hocking Stays
+updated: 2026-11-15
 faqs:
   - q: How long is the Cantwell Cliffs trail?
-    a: The trail is about 2 miles, and the park rates it difficult. It isn't long, but it drops from the rim to the valley floor on stone steps, squeezes between huge blocks of rock and climbs back out. Plan on an hour to 90 minutes, and more if you stop for photos under the cliff.
+    a: >-
+      The trail is about 2 miles, and the park rates it difficult. It isn't
+      long, but it drops from the rim to the valley floor on stone steps,
+      squeezes between huge blocks of rock and climbs back out. Plan on an hour
+      to 90 minutes, and more if you stop for photos under the cliff.
   - q: Where is Cantwell Cliffs?
-    a: It's the farthest north of the Hocking Hills State Park areas, on State Route 374 near Rockbridge. It's about 20 minutes from downtown Logan and about 25 minutes from Old Man's Cave. Parking, picnic tables, grills and restrooms are at the trailhead, along with a shelter house you can reserve.
+    a: >-
+      It's the farthest north of the Hocking Hills State Park areas, on State
+      Route 374 near Rockbridge. It's about 20 minutes from downtown Logan and
+      about 25 minutes from Old Man's Cave. Parking, picnic tables, grills and
+      restrooms are at the trailhead, along with a shelter house you can
+      reserve.
   - q: Is Cantwell Cliffs good for kids?
-    a: It works best for older kids and steady adults. The park rates it difficult, with steep stone steps and narrow passages, and it isn't suited to strollers. For young kids, start with the paved quarter-mile trail to Ash Cave, then come back here when everyone's ready for a scramble.
+    a: >-
+      It works best for older kids and steady adults. The park rates it
+      difficult, with steep stone steps and narrow passages, and it isn't suited
+      to strollers. For young kids, start with the paved quarter-mile trail to
+      Ash Cave, then come back here when everyone's ready for a scramble.
   - q: What is the Fat Woman's Squeeze at Cantwell Cliffs?
-    a: It's the nickname for the tightest of the narrow passages between fallen blocks of sandstone and the main cliff. State geologists recorded the name decades ago. Most adults fit through by turning sideways. Take off a big backpack first, and go slow on the damp rock.
+    a: >-
+      It's the nickname for the tightest of the narrow passages between fallen
+      blocks of sandstone and the main cliff. State geologists recorded the name
+      decades ago. Most adults fit through by turning sideways. Take off a big
+      backpack first, and go slow on the damp rock.
 ---
-
 Cantwell Cliffs is the farthest north of the Hocking Hills State Park areas, and usually the quietest. It's a sandstone cliff about 150 feet high, curved like a horseshoe, with a recess cave under the rim and a trail that winds through narrow gaps between fallen blocks of rock. If you've done Old Man's Cave and want something with fewer people and more scramble, this is the one.
 
 ## Cantwell Cliffs at a glance
@@ -90,7 +109,7 @@ For more ideas, see our guide to [things to do in Hocking Hills for adults](/blo
 
 Downtown Logan is about 20 minutes away, so our cabins near town are an easy drive. [Pickle Hill](/cabins/pickle-hill) is about 5 minutes from downtown Logan and sleeps 10, with a regulation pickleball court in its own barn. [Rickenbacker Ridge](/cabins/rickenbacker-ridge), in Sugar Grove between Logan and Lancaster, sleeps 13 on 20 wooded acres with a heated pool. [Clouds Reach](/cabins/clouds-reach) sleeps 16, with a heated saltwater pool that's open April 15 to November 30.
 
-Every one of our cabins has a private hot tub that's open all year, which is exactly where you'll want to be after the climb out of the valley. The other pools are open May 15 to October 15.
+Every one of our cabins has a private hot tub that's open all year, which is exactly where you'll want to be after the climb out of the valley. The other pools are open May 15 to October 15. Rickenbacker Ridge's pool opens May 1.
 
 ## Plan your hike
 
