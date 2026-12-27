@@ -26,7 +26,8 @@ faqs:
       Hills State Park books its cabins through the same site as its lodge. Our
       cabins are whole houses instead, each with a private hot tub, and most
       with a private pool. The pools are open May 15 to October 15 (April 15 to
-      November 30 at Clouds Reach), and the hot tubs all year.
+      November 30 at Clouds Reach), and the hot tubs all year. Rickenbacker
+      Ridge's pool opens May 1.
   - q: Is the Hocking Hills or Mohican better for a cabin trip?
     a: >-
       It depends on the trip. The Hocking Hills are about 1 hour 5 minutes from
@@ -106,7 +107,7 @@ If you're planning a reunion or a big friend trip, our guide to [large group cab
 
 ## Our cabins to stay in Ohio, all in the Hocking Hills
 
-Most of our cabins have a private pool, and all have a hot tub and a fire pit. The pools are open May 15 to October 15, except Clouds Reach's heated pool, which runs April 15 to November 30. The hot tubs are open all year.
+Most of our cabins have a private pool, and all have a hot tub and a fire pit. The pools are open May 15 to October 15, except Clouds Reach's heated pool, which runs April 15 to November 30. Rickenbacker Ridge's pool opens May 1. The hot tubs are open all year.
 
 | Cabin | Town | Sleeps | Old Man's Cave | What stands out |
 | ------------------------------------------------------------ | ----------- | ------ | -------------- | ------------------------------------ |
